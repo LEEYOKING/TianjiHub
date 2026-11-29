@@ -1325,6 +1325,9 @@ function MarginBadge({ data }: { data: ReportData }) {
   const today = new Date(Date.now() + 8 * 3600 * 1000);
   const todayStr = `${today.getUTCFullYear()}-${String(today.getUTCMonth() + 1).padStart(2, '0')}-${String(today.getUTCDate()).padStart(2, '0')}`;
   const isStale = last.date < todayStr;
+  // 净流入为负时整块转绿 + 向下箭头(原来固定红色向上,负数也一样,容易看反)
+  const isUp = (diff ?? 0) >= 0;
+  const tone = isUp ? COLOR_UP : COLOR_DOWN;
   return (
     <div
       style={{
@@ -1332,8 +1335,8 @@ function MarginBadge({ data }: { data: ReportData }) {
         alignItems: 'center',
         gap: 4,
         padding: '3px 10px',
-        background: 'rgba(255, 77, 79, 0.08)',
-        color: '#ff4d4f',
+        background: isUp ? 'rgba(255, 77, 79, 0.08)' : 'rgba(14, 205, 112, 0.10)',
+        color: tone,
         borderRadius: 4,
         fontSize: 12,
         fontWeight: 500,
@@ -1349,7 +1352,7 @@ function MarginBadge({ data }: { data: ReportData }) {
         {diff > 0 ? '+' : ''}
         {diff.toFixed(2)}亿元
       </span>
-      <span style={{ fontSize: 14, lineHeight: 1 }}>↑</span>
+      <span style={{ fontSize: 14, lineHeight: 1 }}>{isUp ? '↑' : '↓'}</span>
     </div>
   );
 }
