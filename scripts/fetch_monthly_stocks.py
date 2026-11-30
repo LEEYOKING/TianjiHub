@@ -7,9 +7,10 @@
     不含全市场逐日收盘，无法算区间累计。
 
 做法：
-  逐只个股拉腾讯日线，覆盖「本月前的最后一个交易日 → 本月末」，
+  逐只个股拉新浪日线，覆盖「本月前的最后一个交易日 → 本月末」，
   按每日涨跌幅复利算区间累计；日均 = 几何均值；上涨天数 = 日涨幅 > 0 的天数。
-  成交额 = 收盘价 × 成交量 × 100（单只有 ±25% 误差，榜单排名不受影响）。
+  成交额 = 收盘价 × 成交量（新浪 volume 统一是「股」，无需按板块换算）。
+  注意：新浪日线为**不复权**，含送转的个股区间涨幅会与前复权口径（同花顺/东财）有差异。
 
 月末定格：文件按月命名，进入下个月后自然不再更新，等于自动冻结。
 
@@ -58,19 +59,20 @@ def sina_stock_codes():
     return codes
 
 
-def tencent_daily(sym, end_date, n=45):
-    url = f'https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param={sym},day,,{end_date},{n},qfq'
+def sina_daily(sym, n=40):
+    """新浪日线：volume 统一是「股」（沪深主板/创业板/科创板一致），成交额 = 收盘 × volume。"""
+    url = (
+        'https://money.finance.sina.com.cn/quotes_service/api/json_v2.php/'
+        f'CN_MarketData.getKLineData?symbol={sym}&scale=240&ma=no&datalen={n}'
+    )
     try:
-        j = json.loads(http_get(url, 'https://gu.qq.com/').decode('utf-8', 'ignore'))
-        node = (j.get('data') or {}).get(sym) or {}
-        rows = node.get('qfqday') or node.get('day') or []
+        rows = json.loads(http_get(url).decode('utf-8', 'ignore'))
         out = []
         for r in rows:
-            if len(r) >= 6:
-                try:
-                    out.append((str(r[0]), float(r[2]), float(r[5])))
-                except (TypeError, ValueError):
-                    pass
+            try:
+                out.append((str(r['day']), float(r['close']), float(r['volume'])))
+            except (KeyError, TypeError, ValueError):
+                pass
         return out
     except Exception:
         return []
@@ -90,7 +92,7 @@ def main():
 
     def work(item):
         sym, name = item
-        return sym, name, tencent_daily(sym, end)
+        return sym, name, sina_daily(sym)
 
     with cf.ThreadPoolExecutor(max_workers=12) as ex:
         for i, (sym, name, kls) in enumerate(ex.map(work, pairs), 1):
@@ -118,9 +120,10 @@ def main():
                 days += 1
                 if pct > 0:
                     up_days += 1
-                amt_sum += c * kls[j][2] * 100
+                amt_sum += c * kls[j][2]
             if days < 5:
                 continue
+            # 新浪 volume 统一为「股」，成交额 = 收盘价 × 成交量（无需再按板块换算单位）
             avg_amt = amt_sum / days / 1e8
             if avg_amt < MIN_AVG_AMT:
                 continue
