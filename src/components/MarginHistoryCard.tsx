@@ -151,6 +151,8 @@ export function MarginHistoryCard({ data }: Props) {
           data: balances,
           smooth: true,
           symbol: 'none',
+          // 图例色块取的是 itemStyle.color，只设 lineStyle 会让图例回退到默认调色板
+          itemStyle: { color: BLUE },
           lineStyle: { color: BLUE, width: 2 },
           areaStyle: { color: 'rgba(80,162,254,0.08)' },
           xAxisIndex: 0,
@@ -162,6 +164,7 @@ export function MarginHistoryCard({ data }: Props) {
           data: closes,
           smooth: true,
           symbol: 'none',
+          itemStyle: { color: ORANGE },
           lineStyle: { color: ORANGE, width: 1.5 },
           xAxisIndex: 0,
           yAxisIndex: 1,
