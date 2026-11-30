@@ -386,10 +386,10 @@ export default function CalendarRankings({ kind }: { kind: 'week' | 'month' }) {
             gap: 14,
             marginTop: 14,
           }}>
-          <Card title="本月个股涨幅榜 TOP30" hint="日均成交额 ≥ 2 亿">
+          <Card title="本月个股涨幅榜 TOP30" hint="日均成交额 ≥ 2 亿 · 不复权">
             <StockRankTable rows={stockRank?.up || []} tone="up" />
           </Card>
-          <Card title="本月个股跌幅榜 TOP30" hint="日均成交额 ≥ 2 亿">
+          <Card title="本月个股跌幅榜 TOP30" hint="日均成交额 ≥ 2 亿 · 不复权">
             <StockRankTable rows={stockRank?.down || []} tone="down" />
           </Card>
         </div>
