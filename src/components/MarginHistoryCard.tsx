@@ -57,9 +57,21 @@ export function MarginHistoryCard({ data }: Props) {
     return {
       animation: false,
       grid: [
-        { top: 8, right: 50, left: 50, bottom: '52%' },
+        { top: 28, right: 50, left: 50, bottom: '52%' },
         { top: '52%', right: 50, left: 50, bottom: 22 },
       ],
+      // 两条线原来没有任何图例,蓝/黄各代表什么全靠猜 —— 补图例并标明右轴
+      legend: {
+        data: ['融资余额', '沪指'],
+        top: 4,
+        left: 56,
+        itemWidth: 12,
+        itemHeight: 8,
+        itemGap: 16,
+        icon: 'roundRect' as const,
+        textStyle: { color: '#6b7280', fontSize: 11 },
+        formatter: (name: string) => (name === '沪指' ? '沪指（右轴）' : `${name}（左轴）`),
+      },
       tooltip: {
         trigger: 'axis' as const,
         axisPointer: { type: 'cross' as const, link: { xAxisIndex: 'all' } },
@@ -75,9 +87,9 @@ export function MarginHistoryCard({ data }: Props) {
           const sh = closes[i] != null ? closes[i]?.toFixed(2) : '-'
           const diffColor = (diffs[i] || 0) > 0 ? RED : GREEN
           return `<div style="font-weight:600;color:#111827;margin-bottom:4px">${d}</div>
-            融资余额: <b>${bal}亿</b><br/>
-            融资净流入: <b style="color:${diffColor}">${(diffs[i] || 0) > 0 ? '+' : ''}${diff}亿</b><br/>
-            沪指: <b>${sh}</b>`
+            <span style="color:${BLUE}">●</span> 融资余额（左轴）: <b>${bal}亿</b><br/>
+            <span style="color:${ORANGE}">●</span> 沪指（右轴）: <b>${sh}</b><br/>
+            <span style="color:${diffColor}">●</span> 融资净流入: <b style="color:${diffColor}">${(diffs[i] || 0) > 0 ? '+' : ''}${diff}亿</b>`
         },
       },
       xAxis: [
@@ -145,7 +157,7 @@ export function MarginHistoryCard({ data }: Props) {
           yAxisIndex: 0,
         },
         {
-          name: '收盘价',
+          name: '沪指',
           type: 'line' as const,
           data: closes,
           smooth: true,
