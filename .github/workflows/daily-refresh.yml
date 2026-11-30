@@ -79,6 +79,14 @@ jobs:
         timeout-minutes: 20
         run: NO_PROXY="*" no_proxy="*" python3 scripts/fetch_real_data.py
 
+      # 个股月榜归档 public/monthly/{YYYY-MM}.json（日历月榜页下半部分的 TOP30）
+      # 逐只个股日线复利，约 90s；文件按月命名，跨月后不再更新 = 自动定格。
+      - name: 生成个股月榜归档
+        if: steps.plan.outputs.mode == 'postclose'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: NO_PROXY="*" no_proxy="*" python3 scripts/fetch_monthly_stocks.py
+
       # ★抓完立刻提交（2026-11-20 事故的根因修复）
       # 原来只在最后一步提交，中间任何步骤挂住/被杀，已经抓到的行情就一起丢掉。
       # 这里先把行情主体落库，后面的手术台/轮动/日历各自追加提交。
@@ -179,6 +187,7 @@ jobs:
           [ -f public/rotation.json ] && git add public/rotation.json || true
           # 日历回溯归档(按日分片 + index.json)
           [ -d public/calendar ] && git add public/calendar || true
+          [ -d public/monthly ] && git add public/monthly || true
           if git diff --cached --quiet; then
             echo "无数据变化,跳过提交"
             exit 0

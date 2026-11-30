@@ -93,6 +93,97 @@ function RankTable({ rows, tone }: { rows: PeriodRankRow[]; tone: 'up' | 'down' 
   )
 }
 
+interface StockRankRow {
+  code: string
+  name: string
+  cumPct: number
+  avgPct: number
+  upDays: number
+  days: number
+  avgAmt: number
+}
+
+// 个股月榜：数据来自脚本预生成的 public/monthly/{YYYY-MM}.json（TOP30）
+function StockRankTable({ rows, tone }: { rows: StockRankRow[]; tone: 'up' | 'down' }) {
+  if (!rows.length) {
+    return (
+      <div style={{ fontSize: 12, color: '#C9CDD4', padding: '14px 0' }}>该区间暂无个股月榜数据</div>
+    )
+  }
+  const dayLabel = tone === 'up' ? '上涨天数' : '下跌天数'
+  return (
+    <div style={{ overflowX: 'auto' }}>
+      <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: 460 }}>
+        <thead>
+          <tr>
+            {['#', '名称', '区间累计', '日均', dayLabel, '日均成交额'].map((h, i) => (
+              <th
+                key={h}
+                style={{
+                  padding: '7px 8px',
+                  fontSize: 12,
+                  color: '#86909C',
+                  fontWeight: 500,
+                  textAlign: i <= 1 ? 'left' : 'center',
+                  whiteSpace: 'nowrap',
+                }}>
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r, i) => (
+            <tr key={r.code} style={{ borderTop: '1px solid #F2F3F5' }}>
+              <td style={{ padding: '7px 8px', fontSize: 12, color: '#C9CDD4', width: 26 }}>
+                {i + 1}
+              </td>
+              <td
+                style={{
+                  padding: '7px 8px',
+                  fontSize: 13,
+                  color: COLOR_TEXT,
+                  fontWeight: 500,
+                  whiteSpace: 'nowrap',
+                }}>
+                {r.name}
+                <span style={{ marginLeft: 6, fontSize: 11, color: '#C9CDD4' }}>{r.code}</span>
+              </td>
+              <td
+                style={{
+                  padding: '7px 8px',
+                  fontSize: 13,
+                  textAlign: 'center',
+                  fontWeight: 700,
+                  color: tone === 'up' ? COLOR_UP : COLOR_DOWN,
+                }}>
+                {fmtPct(r.cumPct)}
+              </td>
+              <td
+                style={{
+                  padding: '7px 8px',
+                  fontSize: 12,
+                  textAlign: 'center',
+                  color: pctColor(r.avgPct),
+                }}>
+                {fmtPct(r.avgPct)}
+              </td>
+              <td
+                style={{ padding: '7px 8px', fontSize: 12, textAlign: 'center', color: '#4E5969' }}>
+                {tone === 'up' ? r.upDays : r.days - r.upDays}/{r.days}
+              </td>
+              <td
+                style={{ padding: '7px 8px', fontSize: 12, textAlign: 'center', color: '#86909C' }}>
+                {r.avgAmt.toFixed(0)}亿
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
 function Card({
   title,
   hint,
@@ -151,6 +242,31 @@ export default function CalendarRankings({ kind }: { kind: 'week' | 'month' }) {
     })
     return n ? (nav - 1) * 100 : null
   }, [data, bucket])
+
+  // 个股月榜（仅月视图）：脚本按月预生成 TOP30，月末自动定格
+  const monthKey = kind === 'month' && bucket ? bucket.from.slice(0, 7) : ''
+  const [stockRank, setStockRank] = useState<{ up: StockRankRow[]; down: StockRankRow[] } | null>(
+    null,
+  )
+  useEffect(() => {
+    if (!monthKey) {
+      setStockRank(null)
+      return
+    }
+    let dead = false
+    fetch(`/monthly/${monthKey}.json`, { cache: 'force-cache' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => {
+        if (dead) return
+        setStockRank(j && Array.isArray(j.up) && j.up.length ? { up: j.up, down: j.down || [] } : null)
+      })
+      .catch(() => {
+        if (!dead) setStockRank(null)
+      })
+    return () => {
+      dead = true
+    }
+  }, [monthKey])
 
   if (loading)
     return (
@@ -260,6 +376,24 @@ export default function CalendarRankings({ kind }: { kind: 'week' | 'month' }) {
           <RankTable rows={bottom} tone="down" />
         </Card>
       </div>
+
+      {/* 个股月榜：只在月视图出现；数据由 scripts/fetch_monthly_stocks.py 按月生成 */}
+      {kind === 'month' && (
+        <div
+          style={{
+            display: 'grid',
+            gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr',
+            gap: 14,
+            marginTop: 14,
+          }}>
+          <Card title="本月个股涨幅榜 TOP30" hint="日均成交额 ≥ 2 亿">
+            <StockRankTable rows={stockRank?.up || []} tone="up" />
+          </Card>
+          <Card title="本月个股跌幅榜 TOP30" hint="日均成交额 ≥ 2 亿">
+            <StockRankTable rows={stockRank?.down || []} tone="down" />
+          </Card>
+        </div>
+      )}
     </div>
   )
 }
