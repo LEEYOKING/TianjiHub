@@ -239,6 +239,20 @@ def build(boards: list, days: int, throttle: float, workers: int) -> int:
         print(f'    失败示例: {fail[:5]}')
         return 1
 
+    # 2026-12-01 事故：同花顺板块日线对「当日」数据的发布有延迟 —— 行业 90 个、概念 294 个
+    # 整批还没有当日 K 线，地域虽然有一条但 open=high=low=close 是占位值。这种半成品日期
+    # 一旦写进归档，日历的板块涨幅榜就只剩地域、而且全是负数（用户截图反馈的就是这个）。
+    # 处理：从末尾往前剔除覆盖率 < 90% 的日期，lastTradeDate 自动回退到上一个完整交易日；
+    # 次日的全量重建会把这一天补回来（同花顺隔天就有数据）。
+    if data and boards:
+        while dates:
+            d = dates[-1]
+            have = sum(1 for v in data.values() if v.get('pct', {}).get(d) is not None)
+            if have >= len(boards) * 0.9:
+                break
+            print(f'  ⚠ {d} 板块日线覆盖 {have}/{len(boards)}，视为当日数据未发布，从归档末尾剔除')
+            dates = dates[:-1]
+
     suspect: list = []
     sectors = []
     for b in boards:

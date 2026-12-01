@@ -176,6 +176,15 @@ jobs:
           fi
           exit $rc
 
+      # 同花顺板块日线对「当日」数据的发布有延迟（实测 12-01 收盘后行业/概念整批没有当日 K 线，
+      # 地域只有占位值）→ 当天的板块榜会只剩地域且全是负数。每天回补最近 3 个交易日，
+      # 次日把前一天覆盖成完整数据；个股榜不受影响（build_one 保留原 stocks）。
+      - name: 回补最近三日板块榜（同花顺 T+1 发布日线）
+        if: steps.plan.outputs.mode == 'postclose'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: NO_PROXY="*" no_proxy="*" python3 scripts/fetch_calendar.py --backfill 3
+
       - name: 提交并推送
         # 早晨补抓档不设交易日门槛(假期工作日也要提交);其余档由 plan 的 mode 决定
         if: steps.plan.outputs.mode != 'skip'
