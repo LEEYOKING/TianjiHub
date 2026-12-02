@@ -274,6 +274,17 @@ export default function Overview({ data }: { data: ReportData }) {
   const [volRange, setVolRange] = useState(7);
   const [udRange, setUdRange] = useState(7);
   const [ldRange, setLdRange] = useState(7);
+  // 首屏挂载时 ECharts 拿到的还是空/半成品数据,之后走的是 update 动画,所以看不到入场效果;
+  // 第一帧后翻转一次 key,让三张图以完整数据重新挂载 —— 等价于用户手动切一次区间,
+  // 从而稳定复现「从左到右画出来」的进场动画。
+  const [chartsWarm, setChartsWarm] = useState(false);
+  const hasHistory = history.length > 0;
+  useEffect(() => {
+    if (!hasHistory || chartsWarm) return;
+    // 等数据真正到位再翻转,确保重挂载时拿到的是完整序列
+    const t = setTimeout(() => setChartsWarm(true), 60);
+    return () => clearTimeout(t);
+  }, [hasHistory, chartsWarm]);
 
   // 公共动画:从左到右渐入展开(用户 #3)
   // 用户 #13 反馈:曲线图动画速度 ×1.5(原 1500ms → 1000ms)
@@ -290,7 +301,7 @@ export default function Overview({ data }: { data: ReportData }) {
       show: true,
       position: 'top' as const,
       distance: 8,
-      formatter: (p: any) => `峰值 ${Number(p.value).toFixed(digits)}${unit}`,
+      formatter: (p: any) => `${Number(p.value).toFixed(digits)}${unit}`,
       color: COLOR_UP,
       fontSize: 11,
       fontWeight: 600 as const,
@@ -758,7 +769,7 @@ export default function Overview({ data }: { data: ReportData }) {
             title="成交量(亿)"
             right={<RangeTabs value={volRange} onChange={setVolRange} options={RANGE_OPTIONS_3} />}>
             <ReactECharts
-              key={volRange}
+              key={`${volRange}-${chartsWarm}`}
               option={volChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
@@ -772,7 +783,7 @@ export default function Overview({ data }: { data: ReportData }) {
             title="涨/跌家数"
             right={<RangeTabs value={udRange} onChange={setUdRange} options={RANGE_OPTIONS_3} />}>
             <ReactECharts
-              key={udRange}
+              key={`${udRange}-${chartsWarm}`}
               option={udChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
@@ -788,7 +799,7 @@ export default function Overview({ data }: { data: ReportData }) {
               <RangeTabs value={ldRange} onChange={setLdRange} options={RANGE_OPTIONS_LIMIT} />
             }>
             <ReactECharts
-              key={ldRange}
+              key={`${ldRange}-${chartsWarm}`}
               option={ldChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
