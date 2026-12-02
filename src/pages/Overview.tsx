@@ -290,7 +290,7 @@ export default function Overview({ data }: { data: ReportData }) {
       show: true,
       position: 'top' as const,
       distance: 8,
-      formatter: (p: any) => `${Number(p.value).toFixed(digits)}${unit}`,
+      formatter: (p: any) => `峰值 ${Number(p.value).toFixed(digits)}${unit}`,
       color: COLOR_UP,
       fontSize: 11,
       fontWeight: 600 as const,
@@ -762,7 +762,7 @@ export default function Overview({ data }: { data: ReportData }) {
               option={volChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
-              lazyUpdate={false}
+              lazyUpdate={true}
             />
           </Card>
         </div>
@@ -776,7 +776,7 @@ export default function Overview({ data }: { data: ReportData }) {
               option={udChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
-              lazyUpdate={false}
+              lazyUpdate={true}
             />
           </Card>
         </div>
@@ -792,7 +792,7 @@ export default function Overview({ data }: { data: ReportData }) {
               option={ldChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
-              lazyUpdate={false}
+              lazyUpdate={true}
             />
           </Card>
         </div>
