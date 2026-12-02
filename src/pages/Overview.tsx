@@ -762,7 +762,7 @@ export default function Overview({ data }: { data: ReportData }) {
               option={volChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
-              lazyUpdate={true}
+              lazyUpdate={false}
             />
           </Card>
         </div>
@@ -776,7 +776,7 @@ export default function Overview({ data }: { data: ReportData }) {
               option={udChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
-              lazyUpdate={true}
+              lazyUpdate={false}
             />
           </Card>
         </div>
@@ -792,7 +792,7 @@ export default function Overview({ data }: { data: ReportData }) {
               option={ldChart}
               style={{ height: 360, width: '100%' }}
               notMerge={true}
-              lazyUpdate={true}
+              lazyUpdate={false}
             />
           </Card>
         </div>
