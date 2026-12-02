@@ -280,9 +280,31 @@ export default function Overview({ data }: { data: ReportData }) {
   // 放在组件外：引用稳定，useMemo 依赖里无需重复声明
 
   // 1. 成交量折线图
+  // 红色主线峰值标记：把当前所选区间内的最高点固定标出来（纯视觉，不动数据）
+  // — 成交量单位是万亿；家数类单位为「家」，digits/unit 由调用方指定
+  const peakMark = (unit = '', digits = 0) => ({
+    symbol: 'circle',
+    symbolSize: 11,
+    itemStyle: { color: COLOR_UP, borderColor: '#fff', borderWidth: 2 },
+    label: {
+      show: true,
+      position: 'top' as const,
+      distance: 8,
+      formatter: (p: any) => `峰值 ${Number(p.value).toFixed(digits)}${unit}`,
+      color: COLOR_UP,
+      fontSize: 11,
+      fontWeight: 600 as const,
+      backgroundColor: 'rgba(255,255,255,0.95)',
+      borderColor: 'rgba(255,77,79,0.35)',
+      borderWidth: 1,
+      borderRadius: 4,
+      padding: [3, 6],
+    },
+    data: [{ type: 'max' as const, name: '峰值' }],
+  })
+
   const volChart = useMemo(() => {
-    const hist = history.slice(-volRange);
-    const dates = hist.map((h: HistoryPoint) => {
+    const hist = history.slice(-volRange);    const dates = hist.map((h: HistoryPoint) => {
       const d = new Date(h.date);
       return `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     });
@@ -321,6 +343,7 @@ export default function Overview({ data }: { data: ReportData }) {
           smooth: true,
           lineStyle: { color: COLOR_UP, width: 3 },
           itemStyle: { color: COLOR_UP, borderColor: '#fff', borderWidth: 2 },
+          markPoint: peakMark('万亿', 2),
           areaStyle: {
             color: {
               type: 'linear',
@@ -407,6 +430,7 @@ export default function Overview({ data }: { data: ReportData }) {
           smooth: true,
           lineStyle: { color: COLOR_UP, width: 3 },
           itemStyle: { color: COLOR_UP, borderColor: '#fff', borderWidth: 2 },
+          markPoint: peakMark(),
         },
         {
           name: '下跌家数',
@@ -635,6 +659,7 @@ export default function Overview({ data }: { data: ReportData }) {
           smooth: true,
           lineStyle: { color: COLOR_UP, width: 3 },
           itemStyle: { color: COLOR_UP, borderColor: '#fff', borderWidth: 2 },
+          markPoint: peakMark(),
         },
         {
           name: '跌停家数',
