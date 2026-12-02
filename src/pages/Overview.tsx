@@ -285,9 +285,6 @@ export default function Overview({ data }: { data: ReportData }) {
   const peakMark = (unit = '', digits = 0) => ({
     symbol: 'circle',
     symbolSize: 11,
-    // 峰值数值固定标注：不参与入场动画，避免页面加载时随数据刷新反复跳动
-    animation: false,
-    silent: true,
     itemStyle: { color: COLOR_UP, borderColor: '#fff', borderWidth: 2 },
     label: {
       show: true,
@@ -764,7 +761,7 @@ export default function Overview({ data }: { data: ReportData }) {
               key={volRange}
               option={volChart}
               style={{ height: 360, width: '100%' }}
-              notMerge={false}
+              notMerge={true}
               lazyUpdate={true}
             />
           </Card>
@@ -778,7 +775,7 @@ export default function Overview({ data }: { data: ReportData }) {
               key={udRange}
               option={udChart}
               style={{ height: 360, width: '100%' }}
-              notMerge={false}
+              notMerge={true}
               lazyUpdate={true}
             />
           </Card>
@@ -794,7 +791,7 @@ export default function Overview({ data }: { data: ReportData }) {
               key={ldRange}
               option={ldChart}
               style={{ height: 360, width: '100%' }}
-              notMerge={false}
+              notMerge={true}
               lazyUpdate={true}
             />
           </Card>
