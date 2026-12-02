@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02 18:06:31",
+    "generatedAt": "2026-12-02 19:56:04",
     "tradeDate": "20261202",
     "tradeDateSlash": "26/12/02",
     "nextTradeDate": "2026-12-03",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261202",
     "tradeDateSlash": "26/12/02",
-    "generatedAt": "2026-12-02 18:06",
+    "generatedAt": "2026-12-02 19:56",
     "marketTurnover": 18350.1,
     "turnoverDiff": -826.46,
     "marketTemperature": {
@@ -5604,10 +5604,10 @@
         "max_boards": 6,
         "broken_rate": "25%",
         "broken_count": 29,
-        "yest_perf": "+2.3%",
-        "yest_perf_value": 2.3,
-        "promote_rate": "13%",
-        "promote_rate_value": 0.13043478260869565,
+        "yest_perf": "+2.5%",
+        "yest_perf_value": 2.53,
+        "promote_rate": "14%",
+        "promote_rate_value": 0.13636363636363635,
         "limit_ratio": "85.0"
       },
       "dimension_scores": {
@@ -26640,7 +26640,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-02 16:27:24",
+      "generatedAt": "2026-12-02 18:21:17",
       "tradeDate": "20261202",
       "tradeDateSlash": "26/12/02"
     },
