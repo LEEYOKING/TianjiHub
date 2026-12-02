@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-02 20:18:39",
+    "generatedAt": "2026-12-03 01:05:14",
     "tradeDate": "20261202",
     "tradeDateSlash": "26/12/02",
     "nextTradeDate": "2026-12-03",
@@ -5591,30 +5591,30 @@
   "marketOverview": {
     "tradeDate": "20261202",
     "tradeDateSlash": "26/12/02",
-    "generatedAt": "2026-12-02 20:18",
+    "generatedAt": "2026-12-03 01:05",
     "marketTurnover": 18350.1,
     "turnoverDiff": -826.46,
     "marketTemperature": {
-      "temperature": 78,
-      "status": "高温一致",
-      "statusDesc": "主升浪,赚钱效应强",
+      "temperature": 83,
+      "status": "极度沸点",
+      "statusDesc": "高潮,随时面临退潮分歧",
       "details": {
         "limit_up": 85,
         "limit_down": 1,
         "max_boards": 6,
         "broken_rate": "25%",
         "broken_count": 29,
-        "yest_perf": "+2.5%",
-        "yest_perf_value": 2.53,
-        "promote_rate": "14%",
-        "promote_rate_value": 0.13636363636363635,
+        "yest_perf": "+11.7%",
+        "yest_perf_value": 11.65,
+        "promote_rate": "8%",
+        "promote_rate_value": 0.0821917808219178,
         "limit_ratio": "85.0"
       },
       "dimension_scores": {
         "涨跌停对比": 15,
         "连板高度": 8,
         "炸板率": 5,
-        "昨日涨停今日": 5,
+        "昨日涨停今日": 10,
         "晋级率": -5
       }
     },
@@ -7774,7 +7774,7 @@
       "sz128142"
     ],
     "mainCapitalFlow20d": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "total_net_inflow": -170.26,
       "industries": [
         {
@@ -16936,148 +16936,6 @@
       }
     },
     {
-      "code": "000525",
-      "name": "红太阳",
-      "closePrice": 5.18,
-      "changePercent": 9.98,
-      "turnover": 0,
-      "netBuy": 2.02,
-      "buyAmount": 7.37,
-      "sellAmount": 5.35,
-      "reason": "1家机构买卖, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "华泰证券股份有限公司深圳彩田路证券营业部",
-            "buyAmount": 0.7,
-            "sellAmount": 0.0,
-            "netAmount": 0.69
-          },
-          {
-            "direction": "buy",
-            "seat": "国泰海通证券股份有限公司杭州文一西路证券营业部",
-            "buyAmount": 0.21,
-            "sellAmount": 0.0,
-            "netAmount": 0.21
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "深股通专用",
-            "buyAmount": 1.04,
-            "sellAmount": 1.25,
-            "netAmount": -0.21
-          },
-          {
-            "direction": "sell",
-            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
-            "buyAmount": 0.13,
-            "sellAmount": 0.15,
-            "netAmount": -0.02
-          },
-          {
-            "direction": "sell",
-            "seat": "广发证券股份有限公司广州黄埔大道证券营业部",
-            "buyAmount": 0.55,
-            "sellAmount": 0.57,
-            "netAmount": -0.01
-          },
-          {
-            "direction": "sell",
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "buyAmount": 0.12,
-            "sellAmount": 0.12,
-            "netAmount": 0.0
-          },
-          {
-            "direction": "sell",
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "buyAmount": 0.76,
-            "sellAmount": 0.38,
-            "netAmount": 0.38
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "000525",
-          "name": "红太阳",
-          "reason": "1家机构买卖, 成功率"
-        },
-        "tags": [
-          "普通"
-        ],
-        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
-        "structured_buy_list": [
-          {
-            "seat": "华泰证券股份有限公司深圳彩田路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 69000000.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司杭州文一西路证券营业部",
-            "name": "杭州系",
-            "type": "一线游资",
-            "style": "题材挖掘",
-            "icon": "🌟",
-            "net_amount": 21000000.0
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "深股通专用",
-            "name": "北向资金",
-            "type": "外资",
-            "style": "配置型",
-            "icon": "🌐",
-            "net_amount": -21000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
-            "name": "拉萨天团-东环",
-            "type": "散户集中营",
-            "style": "高频量化/抢帽子",
-            "icon": "👥",
-            "net_amount": -2000000.0
-          },
-          {
-            "seat": "广发证券股份有限公司广州黄埔大道证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -1000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 0.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "name": "章盟主",
-            "type": "一线游资",
-            "style": "点火打板",
-            "icon": "🔥",
-            "net_amount": 38000000.0
-          }
-        ],
-        "force_distribution": {
-          "普通营业部": 76.7,
-          "一线游资": 23.3
-        }
-      }
-    },
-    {
       "code": "000062",
       "name": "深圳华强",
       "closePrice": 23.72,
@@ -17611,6 +17469,148 @@
         "force_distribution": {
           "普通营业部": 91.1,
           "散户集中营": 8.9
+        }
+      }
+    },
+    {
+      "code": "000525",
+      "name": "红太阳",
+      "closePrice": 5.18,
+      "changePercent": 9.98,
+      "turnover": 0,
+      "netBuy": 1.19,
+      "buyAmount": 6.19,
+      "sellAmount": 5.0,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "华泰证券股份有限公司深圳彩田路证券营业部",
+            "buyAmount": 0.7,
+            "sellAmount": 0.0,
+            "netAmount": 0.69
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司杭州文一西路证券营业部",
+            "buyAmount": 0.21,
+            "sellAmount": 0.0,
+            "netAmount": 0.21
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "深股通专用",
+            "buyAmount": 1.04,
+            "sellAmount": 1.25,
+            "netAmount": -0.21
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "buyAmount": 0.13,
+            "sellAmount": 0.15,
+            "netAmount": -0.02
+          },
+          {
+            "direction": "sell",
+            "seat": "广发证券股份有限公司广州黄埔大道证券营业部",
+            "buyAmount": 0.55,
+            "sellAmount": 0.57,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.12,
+            "netAmount": 0.0
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "buyAmount": 0.76,
+            "sellAmount": 0.38,
+            "netAmount": 0.38
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "000525",
+          "name": "红太阳",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "华泰证券股份有限公司深圳彩田路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 69000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司杭州文一西路证券营业部",
+            "name": "杭州系",
+            "type": "一线游资",
+            "style": "题材挖掘",
+            "icon": "🌟",
+            "net_amount": 21000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "深股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -21000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "name": "拉萨天团-东环",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -2000000.0
+          },
+          {
+            "seat": "广发证券股份有限公司广州黄埔大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": 38000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 76.7,
+          "一线游资": 23.3
         }
       }
     },
@@ -24197,102 +24197,6 @@
       }
     },
     {
-      "code": "301052",
-      "name": "果麦文化",
-      "closePrice": 45.93,
-      "changePercent": 0.68,
-      "turnover": 0,
-      "netBuy": -0.27,
-      "buyAmount": 40.23,
-      "sellAmount": 40.5,
-      "reason": "104家机构买卖, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
-            "buyAmount": 0.12,
-            "sellAmount": 0.08,
-            "netAmount": 0.04
-          },
-          {
-            "direction": "buy",
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "buyAmount": 0.13,
-            "sellAmount": 0.13,
-            "netAmount": 0.0
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 1.81,
-            "sellAmount": 2.48,
-            "netAmount": -0.67
-          },
-          {
-            "direction": "sell",
-            "seat": "中泰证券股份有限公司深圳科苑南路证券营业部",
-            "buyAmount": 0.01,
-            "sellAmount": 0.18,
-            "netAmount": -0.17
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "301052",
-          "name": "果麦文化",
-          "reason": "104家机构买卖, 成功率"
-        },
-        "tags": [
-          "普通"
-        ],
-        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
-        "structured_buy_list": [
-          {
-            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
-            "name": "拉萨天团-1",
-            "type": "散户集中营",
-            "style": "高频量化/抢帽子",
-            "icon": "👥",
-            "net_amount": 4000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "name": "拉萨天团-金融城",
-            "type": "散户集中营",
-            "style": "高频量化/抢帽子",
-            "icon": "👥",
-            "net_amount": 0.0
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -67000000.00000001
-          },
-          {
-            "seat": "中泰证券股份有限公司深圳科苑南路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -17000000.0
-          }
-        ],
-        "force_distribution": {
-          "散户集中营": 100.0
-        }
-      }
-    },
-    {
       "code": "002105",
       "name": "信隆健康",
       "closePrice": 5.15,
@@ -24536,10 +24440,10 @@
       "closePrice": 16.36,
       "changePercent": 1.87,
       "turnover": 0,
-      "netBuy": -0.33,
-      "buyAmount": 1.48,
-      "sellAmount": 1.82,
-      "reason": "9家机构买入, 成功率",
+      "netBuy": -0.3,
+      "buyAmount": 1.32,
+      "sellAmount": 1.63,
+      "reason": "8家机构买入, 成功率",
       "isMockSeats": false,
       "details": {
         "buys": [
@@ -24621,7 +24525,7 @@
         "stock_info": {
           "code": "920196",
           "name": "南方乳业",
-          "reason": "9家机构买入, 成功率"
+          "reason": "8家机构买入, 成功率"
         },
         "tags": [
           "普通"
@@ -26206,6 +26110,102 @@
       }
     },
     {
+      "code": "301052",
+      "name": "果麦文化",
+      "closePrice": 45.93,
+      "changePercent": 0.68,
+      "turnover": 0,
+      "netBuy": -2.15,
+      "buyAmount": 35.62,
+      "sellAmount": 37.76,
+      "reason": "94家机构买卖, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.08,
+            "netAmount": 0.04
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.13,
+            "sellAmount": 0.13,
+            "netAmount": 0.0
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 1.81,
+            "sellAmount": 2.48,
+            "netAmount": -0.67
+          },
+          {
+            "direction": "sell",
+            "seat": "中泰证券股份有限公司深圳科苑南路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.18,
+            "netAmount": -0.17
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "301052",
+          "name": "果麦文化",
+          "reason": "94家机构买卖, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 4000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 0.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -67000000.00000001
+          },
+          {
+            "seat": "中泰证券股份有限公司深圳科苑南路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -17000000.0
+          }
+        ],
+        "force_distribution": {
+          "散户集中营": 100.0
+        }
+      }
+    },
+    {
       "code": "002947",
       "name": "恒铭达",
       "closePrice": 53.08,
@@ -26640,7 +26640,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-02 20:11:52",
+      "generatedAt": "2026-12-02 20:34:46",
       "tradeDate": "20261202",
       "tradeDateSlash": "26/12/02"
     },
