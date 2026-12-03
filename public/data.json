@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03 18:06:28",
+    "generatedAt": "2026-12-03 20:49:38",
     "tradeDate": "20261203",
     "tradeDateSlash": "26/12/03",
     "nextTradeDate": "2026-12-04",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261203",
     "tradeDateSlash": "26/12/03",
-    "generatedAt": "2026-12-03 18:06",
+    "generatedAt": "2026-12-03 20:49",
     "marketTurnover": 16444.44,
     "turnoverDiff": -1905.66,
     "marketTemperature": {
@@ -11089,15 +11089,15 @@
   "sectors": [
     {
       "name": "化学原料",
-      "changePercent": 3.46,
-      "stockCount": 65,
-      "upCount": 59,
+      "changePercent": 3.51,
+      "stockCount": 59,
+      "upCount": 53,
       "downCount": 6,
-      "totalTurnover": 155.86,
-      "netInflow": 5.91,
+      "totalTurnover": 145.77,
+      "netInflow": -3.1,
       "leaderName": "迪尔化工",
       "leaderChangePercent": 29.9,
-      "leaderCode": "920304",
+      "leaderCode": "",
       "topStocks": [
         "迪尔化工",
         "金浦钛业"
@@ -11106,278 +11106,166 @@
     },
     {
       "name": "化学制品",
-      "changePercent": 3.1,
-      "stockCount": 186,
-      "upCount": 159,
-      "downCount": 27,
-      "totalTurnover": 404.27,
-      "netInflow": 17.41,
-      "leaderName": "保利联合",
-      "leaderChangePercent": 10.01,
-      "leaderCode": "002037",
+      "changePercent": 3.06,
+      "stockCount": 184,
+      "upCount": 158,
+      "downCount": 26,
+      "totalTurnover": 393.11,
+      "netInflow": -16.96,
+      "leaderName": "正丹股份",
+      "leaderChangePercent": 20.04,
+      "leaderCode": "",
       "topStocks": [
-        "保利联合",
+        "正丹股份",
         "兴欣新材"
       ],
       "limitUpCount": 22
     },
     {
       "name": "软件开发",
-      "changePercent": 2.97,
-      "stockCount": 135,
-      "upCount": 112,
+      "changePercent": 3.04,
+      "stockCount": 139,
+      "upCount": 116,
       "downCount": 23,
-      "totalTurnover": 677.78,
-      "netInflow": -0.63,
-      "leaderName": "格尔软件",
-      "leaderChangePercent": 9.99,
-      "leaderCode": "603232",
+      "totalTurnover": 665.97,
+      "netInflow": 18.95,
+      "leaderName": "纬德信息",
+      "leaderChangePercent": 20.02,
+      "leaderCode": "",
       "topStocks": [
-        "格尔软件",
+        "纬德信息",
         "直真科技"
       ],
       "limitUpCount": 8
     },
     {
       "name": "贵金属",
-      "changePercent": 2.93,
-      "stockCount": 13,
-      "upCount": 13,
+      "changePercent": 2.75,
+      "stockCount": 14,
+      "upCount": 14,
       "downCount": 0,
-      "totalTurnover": 134.65,
-      "netInflow": 8.36,
+      "totalTurnover": 171.5,
+      "netInflow": 13.27,
       "leaderName": "晓程科技",
       "leaderChangePercent": 5.87,
-      "leaderCode": "300139",
+      "leaderCode": "",
       "topStocks": [
         "晓程科技"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "电子化学品Ⅱ",
-      "changePercent": 2.49,
-      "stockCount": 37,
-      "upCount": 32,
-      "downCount": 5,
-      "totalTurnover": 345.96,
-      "netInflow": 13.57,
-      "leaderName": "华特气体",
-      "leaderChangePercent": 17.67,
-      "leaderCode": "688268",
+      "name": "电子化学品",
+      "changePercent": 2.59,
+      "stockCount": 44,
+      "upCount": 36,
+      "downCount": 8,
+      "totalTurnover": 436.82,
+      "netInflow": -19.52,
+      "leaderName": "中船特气",
+      "leaderChangePercent": 20.0,
+      "leaderCode": "",
       "topStocks": [
-        "华特气体"
+        "中船特气"
       ],
       "limitUpCount": 0
     },
     {
       "name": "农化制品",
-      "changePercent": 2.15,
-      "stockCount": 61,
-      "upCount": 52,
+      "changePercent": 2.18,
+      "stockCount": 60,
+      "upCount": 51,
       "downCount": 9,
-      "totalTurnover": 114.99,
-      "netInflow": 1.37,
-      "leaderName": "六国化工",
-      "leaderChangePercent": 9.93,
-      "leaderCode": "600470",
+      "totalTurnover": 114.24,
+      "netInflow": 2.2,
+      "leaderName": "雅本化学",
+      "leaderChangePercent": 11.28,
+      "leaderCode": "",
       "topStocks": [
-        "六国化工",
+        "雅本化学",
         "红太阳"
       ],
       "limitUpCount": 3
     },
     {
       "name": "计算机设备",
-      "changePercent": 2.01,
-      "stockCount": 87,
-      "upCount": 63,
-      "downCount": 24,
-      "totalTurnover": 293.27,
-      "netInflow": -0.45,
-      "leaderName": "电科网安",
-      "leaderChangePercent": 10.02,
-      "leaderCode": "002268",
+      "changePercent": 2.11,
+      "stockCount": 81,
+      "upCount": 58,
+      "downCount": 23,
+      "totalTurnover": 283.4,
+      "netInflow": -0.4,
+      "leaderName": "三未信安",
+      "leaderChangePercent": 20.0,
+      "leaderCode": "",
       "topStocks": [
-        "电科网安"
+        "三未信安"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "地面兵装Ⅱ",
-      "changePercent": 1.99,
-      "stockCount": 12,
-      "upCount": 12,
-      "downCount": 0,
-      "totalTurnover": 40.42,
-      "netInflow": 2.08,
-      "leaderName": "光电股份",
-      "leaderChangePercent": 4.29,
-      "leaderCode": "600184",
-      "topStocks": [
-        "光电股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "农业综合Ⅱ",
-      "changePercent": 1.92,
-      "stockCount": 3,
-      "upCount": 3,
-      "downCount": 0,
-      "totalTurnover": 1.24,
-      "netInflow": 0.11,
-      "leaderName": "辉隆股份",
-      "leaderChangePercent": 3.23,
-      "leaderCode": "002556",
-      "topStocks": [
-        "辉隆股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "教育",
-      "changePercent": 1.88,
-      "stockCount": 16,
-      "upCount": 12,
-      "downCount": 4,
-      "totalTurnover": 29.32,
-      "netInflow": 0.31,
-      "leaderName": "国脉科技",
+      "name": "服装家纺",
+      "changePercent": 1.84,
+      "stockCount": 73,
+      "upCount": 65,
+      "downCount": 8,
+      "totalTurnover": 85.41,
+      "netInflow": 7.63,
+      "leaderName": "*ST棒杰",
       "leaderChangePercent": 10.03,
-      "leaderCode": "002093",
+      "leaderCode": "",
       "topStocks": [
-        "国脉科技"
-      ],
-      "limitUpCount": 1
-    },
-    {
-      "name": "造纸",
-      "changePercent": 1.75,
-      "stockCount": 26,
-      "upCount": 20,
-      "downCount": 6,
-      "totalTurnover": 32.6,
-      "netInflow": -0.21,
-      "leaderName": "ST晨鸣B",
-      "leaderChangePercent": 9.76,
-      "leaderCode": "200488",
-      "topStocks": [
-        "ST晨鸣B"
+        "*ST棒杰"
       ],
       "limitUpCount": 0
     },
     {
       "name": "化学纤维",
-      "changePercent": 1.75,
-      "stockCount": 27,
-      "upCount": 22,
+      "changePercent": 1.8,
+      "stockCount": 29,
+      "upCount": 24,
       "downCount": 5,
-      "totalTurnover": 35.76,
-      "netInflow": 1.14,
+      "totalTurnover": 46.12,
+      "netInflow": 0.41,
       "leaderName": "神马股份",
       "leaderChangePercent": 9.91,
-      "leaderCode": "600810",
+      "leaderCode": "",
       "topStocks": [
         "神马股份"
       ],
       "limitUpCount": 1
     },
     {
-      "name": "服装家纺",
-      "changePercent": 1.73,
-      "stockCount": 58,
-      "upCount": 51,
-      "downCount": 7,
-      "totalTurnover": 59.22,
-      "netInflow": -0.88,
-      "leaderName": "奥康国际",
-      "leaderChangePercent": 9.07,
-      "leaderCode": "603001",
-      "topStocks": [
-        "奥康国际"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "饰品",
-      "changePercent": 1.73,
-      "stockCount": 16,
-      "upCount": 14,
-      "downCount": 2,
-      "totalTurnover": 25.61,
-      "netInflow": 0.54,
-      "leaderName": "金一文化",
-      "leaderChangePercent": 5.56,
-      "leaderCode": "002721",
-      "topStocks": [
-        "金一文化"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "军工电子Ⅱ",
-      "changePercent": 1.67,
-      "stockCount": 59,
-      "upCount": 46,
+      "name": "军工电子",
+      "changePercent": 1.72,
+      "stockCount": 60,
+      "upCount": 47,
       "downCount": 13,
-      "totalTurnover": 222.99,
-      "netInflow": -7.21,
+      "totalTurnover": 209.48,
+      "netInflow": -1.63,
       "leaderName": "合众思壮",
       "leaderChangePercent": 10.06,
-      "leaderCode": "002383",
+      "leaderCode": "",
       "topStocks": [
         "合众思壮"
       ],
-      "limitUpCount": 0
+      "limitUpCount": 1
     },
     {
       "name": "多元金融",
-      "changePercent": 1.64,
-      "stockCount": 25,
-      "upCount": 21,
+      "changePercent": 1.61,
+      "stockCount": 26,
+      "upCount": 22,
       "downCount": 4,
-      "totalTurnover": 41.39,
-      "netInflow": 1.39,
+      "totalTurnover": 42.2,
+      "netInflow": 4.01,
       "leaderName": "新力金融",
       "leaderChangePercent": 6.39,
-      "leaderCode": "600318",
+      "leaderCode": "",
       "topStocks": [
         "新力金融"
       ],
       "limitUpCount": 0
-    },
-    {
-      "name": "林业Ⅱ",
-      "changePercent": 1.62,
-      "stockCount": 4,
-      "upCount": 3,
-      "downCount": 1,
-      "totalTurnover": 6.59,
-      "netInflow": 0.08,
-      "leaderName": "*ST景谷",
-      "leaderChangePercent": 2.58,
-      "leaderCode": "600265",
-      "topStocks": [
-        "*ST景谷"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "渔业",
-      "changePercent": 1.55,
-      "stockCount": 7,
-      "upCount": 5,
-      "downCount": 2,
-      "totalTurnover": 25.11,
-      "netInflow": -1.44,
-      "leaderName": "獐子岛",
-      "leaderChangePercent": 10.0,
-      "leaderCode": "002069",
-      "topStocks": [
-        "獐子岛"
-      ],
-      "limitUpCount": 1
     },
     {
       "name": "黑色家电",
@@ -11386,864 +11274,1267 @@
       "upCount": 6,
       "downCount": 3,
       "totalTurnover": 80.45,
-      "netInflow": -7.2,
+      "netInflow": 0.37,
       "leaderName": "极米科技",
       "leaderChangePercent": 8.15,
-      "leaderCode": "688696",
+      "leaderCode": "",
       "topStocks": [
         "极米科技"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "体育Ⅱ",
-      "changePercent": 1.44,
-      "stockCount": 3,
-      "upCount": 3,
-      "downCount": 0,
-      "totalTurnover": 1.75,
-      "netInflow": -0.01,
-      "leaderName": "中体产业",
-      "leaderChangePercent": 1.48,
-      "leaderCode": "600158",
+      "name": "造纸",
+      "changePercent": 1.47,
+      "stockCount": 24,
+      "upCount": 18,
+      "downCount": 6,
+      "totalTurnover": 32.42,
+      "netInflow": -2.82,
+      "leaderName": "ST晨鸣",
+      "leaderChangePercent": 10.26,
+      "leaderCode": "",
       "topStocks": [
-        "中体产业"
+        "ST晨鸣"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "航天装备Ⅱ",
-      "changePercent": 1.38,
-      "stockCount": 9,
-      "upCount": 6,
+      "name": "综合",
+      "changePercent": 1.41,
+      "stockCount": 18,
+      "upCount": 15,
       "downCount": 3,
-      "totalTurnover": 46.92,
-      "netInflow": -1.81,
-      "leaderName": "新余国科",
-      "leaderChangePercent": 12.77,
-      "leaderCode": "300722",
+      "totalTurnover": 30.62,
+      "netInflow": -0.82,
+      "leaderName": "亚联发展",
+      "leaderChangePercent": 9.9,
+      "leaderCode": "",
       "topStocks": [
-        "新余国科"
+        "亚联发展"
       ],
       "limitUpCount": 0
     },
     {
       "name": "电池",
-      "changePercent": 1.26,
-      "stockCount": 107,
-      "upCount": 89,
-      "downCount": 18,
-      "totalTurnover": 393.73,
-      "netInflow": 4.28,
+      "changePercent": 1.35,
+      "stockCount": 106,
+      "upCount": 90,
+      "downCount": 16,
+      "totalTurnover": 390.47,
+      "netInflow": -1.52,
       "leaderName": "紫竹高科",
       "leaderChangePercent": 10.0,
-      "leaderCode": "002058",
+      "leaderCode": "",
       "topStocks": [
         "紫竹高科"
       ],
       "limitUpCount": 1
     },
     {
-      "name": "IT服务Ⅱ",
-      "changePercent": 1.25,
-      "stockCount": 135,
-      "upCount": 87,
-      "downCount": 48,
-      "totalTurnover": 805.32,
-      "netInflow": -12.93,
-      "leaderName": "东华软件",
-      "leaderChangePercent": 9.99,
-      "leaderCode": "002065",
-      "topStocks": [
-        "东华软件",
-        "常山北明"
-      ],
-      "limitUpCount": 6
-    },
-    {
-      "name": "综合Ⅱ",
-      "changePercent": 1.24,
-      "stockCount": 21,
-      "upCount": 17,
+      "name": "教育",
+      "changePercent": 1.34,
+      "stockCount": 15,
+      "upCount": 11,
       "downCount": 4,
-      "totalTurnover": 29.82,
-      "netInflow": 2.27,
-      "leaderName": "亚联发展",
-      "leaderChangePercent": 9.9,
-      "leaderCode": "002316",
+      "totalTurnover": 26.83,
+      "netInflow": -1.06,
+      "leaderName": "*ST开元",
+      "leaderChangePercent": 5.88,
+      "leaderCode": "",
       "topStocks": [
-        "亚联发展"
+        "*ST开元",
+        "国脉科技"
       ],
       "limitUpCount": 1
     },
     {
-      "name": "橡胶",
-      "changePercent": 1.19,
-      "stockCount": 22,
+      "name": "橡胶制品",
+      "changePercent": 1.29,
+      "stockCount": 21,
       "upCount": 17,
-      "downCount": 5,
-      "totalTurnover": 28.12,
-      "netInflow": 0.66,
+      "downCount": 4,
+      "totalTurnover": 27.75,
+      "netInflow": -0.94,
       "leaderName": "永东股份",
       "leaderChangePercent": 4.55,
-      "leaderCode": "002753",
+      "leaderCode": "",
       "topStocks": [
         "永东股份"
       ],
       "limitUpCount": 0
     },
     {
+      "name": "IT服务",
+      "changePercent": 1.24,
+      "stockCount": 127,
+      "upCount": 83,
+      "downCount": 44,
+      "totalTurnover": 813.54,
+      "netInflow": -55.8,
+      "leaderName": "中亦科技",
+      "leaderChangePercent": 19.99,
+      "leaderCode": "",
+      "topStocks": [
+        "中亦科技"
+      ],
+      "limitUpCount": 0
+    },
+    {
       "name": "工业金属",
-      "changePercent": 1.18,
-      "stockCount": 56,
-      "upCount": 50,
+      "changePercent": 1.17,
+      "stockCount": 54,
+      "upCount": 48,
       "downCount": 6,
-      "totalTurnover": 193.1,
-      "netInflow": 4.85,
-      "leaderName": "株冶集团",
-      "leaderChangePercent": 4.22,
-      "leaderCode": "600961",
+      "totalTurnover": 155.28,
+      "netInflow": 3.64,
+      "leaderName": "盛达资源",
+      "leaderChangePercent": 5.61,
+      "leaderCode": "",
       "topStocks": [
-        "株冶集团"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "专业工程",
-      "changePercent": 1.14,
-      "stockCount": 38,
-      "upCount": 33,
-      "downCount": 5,
-      "totalTurnover": 43.09,
-      "netInflow": 0.62,
-      "leaderName": "罗曼股份",
-      "leaderChangePercent": 10.01,
-      "leaderCode": "605289",
-      "topStocks": [
-        "罗曼股份"
-      ],
-      "limitUpCount": 1
-    },
-    {
-      "name": "汽车服务",
-      "changePercent": 1.14,
-      "stockCount": 8,
-      "upCount": 7,
-      "downCount": 1,
-      "totalTurnover": 8.86,
-      "netInflow": -0.44,
-      "leaderName": "中汽股份",
-      "leaderChangePercent": 3.64,
-      "leaderCode": "301215",
-      "topStocks": [
-        "中汽股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "通信服务",
-      "changePercent": 1.13,
-      "stockCount": 38,
-      "upCount": 26,
-      "downCount": 12,
-      "totalTurnover": 141.58,
-      "netInflow": -2.21,
-      "leaderName": "嘉环科技",
-      "leaderChangePercent": 10.01,
-      "leaderCode": "603206",
-      "topStocks": [
-        "嘉环科技"
-      ],
-      "limitUpCount": 1
-    },
-    {
-      "name": "其他电子Ⅱ",
-      "changePercent": 1.1,
-      "stockCount": 33,
-      "upCount": 18,
-      "downCount": 15,
-      "totalTurnover": 144.48,
-      "netInflow": 3.81,
-      "leaderName": "深圳华强",
-      "leaderChangePercent": 9.99,
-      "leaderCode": "000062",
-      "topStocks": [
-        "深圳华强"
+        "盛达资源"
       ],
       "limitUpCount": 0
     },
     {
       "name": "电网设备",
-      "changePercent": 1.09,
-      "stockCount": 137,
-      "upCount": 107,
+      "changePercent": 1.07,
+      "stockCount": 134,
+      "upCount": 104,
       "downCount": 30,
-      "totalTurnover": 193.65,
-      "netInflow": -2.54,
+      "totalTurnover": 182.16,
+      "netInflow": 0.11,
       "leaderName": "神马电力",
       "leaderChangePercent": 5.83,
-      "leaderCode": "603530",
+      "leaderCode": "",
       "topStocks": [
         "神马电力"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "工程咨询服务Ⅱ",
-      "changePercent": 1.04,
-      "stockCount": 44,
-      "upCount": 32,
-      "downCount": 12,
-      "totalTurnover": 32.58,
-      "netInflow": 0.12,
-      "leaderName": "尤安设计",
-      "leaderChangePercent": 9.0,
-      "leaderCode": "300983",
+      "name": "其他电子",
+      "changePercent": 1.06,
+      "stockCount": 34,
+      "upCount": 19,
+      "downCount": 15,
+      "totalTurnover": 148.26,
+      "netInflow": 2.39,
+      "leaderName": "百邦科技",
+      "leaderChangePercent": 10.4,
+      "leaderCode": "",
       "topStocks": [
-        "尤安设计"
+        "百邦科技",
+        "深圳华强"
       ],
-      "limitUpCount": 0
+      "limitUpCount": 2
     },
     {
-      "name": "通信设备",
+      "name": "通信服务",
       "changePercent": 1.01,
-      "stockCount": 93,
-      "upCount": 54,
-      "downCount": 39,
-      "totalTurnover": 1189.56,
-      "netInflow": -32.65,
-      "leaderName": "恒宝股份",
-      "leaderChangePercent": 9.99,
-      "leaderCode": "002104",
+      "stockCount": 43,
+      "upCount": 26,
+      "downCount": 17,
+      "totalTurnover": 176.49,
+      "netInflow": -8.89,
+      "leaderName": "国脉科技",
+      "leaderChangePercent": 10.03,
+      "leaderCode": "",
       "topStocks": [
-        "恒宝股份",
-        "大唐电信"
-      ],
-      "limitUpCount": 5
-    },
-    {
-      "name": "家居用品",
-      "changePercent": 1.0,
-      "stockCount": 74,
-      "upCount": 56,
-      "downCount": 18,
-      "totalTurnover": 45.98,
-      "netInflow": -1.06,
-      "leaderName": "箭牌家居",
-      "leaderChangePercent": 9.98,
-      "leaderCode": "001322",
-      "topStocks": [
-        "箭牌家居"
+        "国脉科技",
+        "嘉环科技"
       ],
       "limitUpCount": 1
     },
     {
+      "name": "专用设备",
+      "changePercent": 1.0,
+      "stockCount": 199,
+      "upCount": 143,
+      "downCount": 56,
+      "totalTurnover": 302.08,
+      "netInflow": -5.73,
+      "leaderName": "天鹅股份",
+      "leaderChangePercent": 10.03,
+      "leaderCode": "",
+      "topStocks": [
+        "天鹅股份",
+        "金自天正"
+      ],
+      "limitUpCount": 4
+    },
+    {
       "name": "医疗器械",
-      "changePercent": 0.99,
-      "stockCount": 139,
-      "upCount": 111,
+      "changePercent": 1.0,
+      "stockCount": 140,
+      "upCount": 112,
       "downCount": 28,
-      "totalTurnover": 101.37,
-      "netInflow": -0.73,
+      "totalTurnover": 100.79,
+      "netInflow": 0.91,
       "leaderName": "辰光医疗",
       "leaderChangePercent": 6.83,
-      "leaderCode": "920300",
+      "leaderCode": "",
       "topStocks": [
         "辰光医疗"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "玻璃玻纤",
-      "changePercent": 0.94,
-      "stockCount": 15,
-      "upCount": 12,
-      "downCount": 3,
-      "totalTurnover": 117.33,
-      "netInflow": -1.33,
-      "leaderName": "宏和科技",
-      "leaderChangePercent": 4.16,
-      "leaderCode": "603256",
+      "name": "通信设备",
+      "changePercent": 0.99,
+      "stockCount": 92,
+      "upCount": 55,
+      "downCount": 37,
+      "totalTurnover": 1196.35,
+      "netInflow": -12.91,
+      "leaderName": "国盾量子",
+      "leaderChangePercent": 20.0,
+      "leaderCode": "",
       "topStocks": [
-        "宏和科技"
+        "国盾量子",
+        "大唐电信"
       ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "专用设备",
-      "changePercent": 0.92,
-      "stockCount": 204,
-      "upCount": 145,
-      "downCount": 59,
-      "totalTurnover": 300.6,
-      "netInflow": -0.43,
-      "leaderName": "兰石重装",
-      "leaderChangePercent": 9.98,
-      "leaderCode": "603169",
-      "topStocks": [
-        "兰石重装",
-        "金自天正"
-      ],
-      "limitUpCount": 4
-    },
-    {
-      "name": "个护用品",
-      "changePercent": 0.9,
-      "stockCount": 13,
-      "upCount": 9,
-      "downCount": 4,
-      "totalTurnover": 13.65,
-      "netInflow": 3.0,
-      "leaderName": "依依股份",
-      "leaderChangePercent": 3.91,
-      "leaderCode": "001206",
-      "topStocks": [
-        "依依股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "小家电",
-      "changePercent": 0.89,
-      "stockCount": 23,
-      "upCount": 16,
-      "downCount": 7,
-      "totalTurnover": 78.27,
-      "netInflow": -3.47,
-      "leaderName": "北鼎股份",
-      "leaderChangePercent": 7.65,
-      "leaderCode": "300824",
-      "topStocks": [
-        "北鼎股份"
-      ],
-      "limitUpCount": 0
+      "limitUpCount": 5
     },
     {
       "name": "包装印刷",
-      "changePercent": 0.89,
-      "stockCount": 46,
-      "upCount": 36,
-      "downCount": 10,
-      "totalTurnover": 56.34,
-      "netInflow": -4.98,
+      "changePercent": 0.98,
+      "stockCount": 44,
+      "upCount": 35,
+      "downCount": 9,
+      "totalTurnover": 68.67,
+      "netInflow": 0.26,
       "leaderName": "上海艾录",
       "leaderChangePercent": 10.21,
-      "leaderCode": "301062",
+      "leaderCode": "",
       "topStocks": [
         "上海艾录"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "轨交设备Ⅱ",
-      "changePercent": 0.85,
-      "stockCount": 30,
-      "upCount": 24,
-      "downCount": 6,
-      "totalTurnover": 30.0,
-      "netInflow": 0.08,
+      "name": "小家电",
+      "changePercent": 0.96,
+      "stockCount": 25,
+      "upCount": 18,
+      "downCount": 7,
+      "totalTurnover": 79.6,
+      "netInflow": 3.25,
+      "leaderName": "北鼎股份",
+      "leaderChangePercent": 7.65,
+      "leaderCode": "",
+      "topStocks": [
+        "北鼎股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "轨交设备",
+      "changePercent": 0.87,
+      "stockCount": 29,
+      "upCount": 22,
+      "downCount": 7,
+      "totalTurnover": 23.69,
+      "netInflow": 0.68,
       "leaderName": "ST朗进",
       "leaderChangePercent": 3.75,
-      "leaderCode": "300594",
+      "leaderCode": "",
       "topStocks": [
         "ST朗进"
       ],
       "limitUpCount": 0
     },
     {
+      "name": "非金属材料",
+      "changePercent": 0.84,
+      "stockCount": 17,
+      "upCount": 14,
+      "downCount": 3,
+      "totalTurnover": 31.48,
+      "netInflow": -0.23,
+      "leaderName": "龙高股份",
+      "leaderChangePercent": 2.83,
+      "leaderCode": "",
+      "topStocks": [
+        "龙高股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "塑料制品",
+      "changePercent": 0.79,
+      "stockCount": 76,
+      "upCount": 54,
+      "downCount": 22,
+      "totalTurnover": 182.04,
+      "netInflow": -9.0,
+      "leaderName": "博菲电气",
+      "leaderChangePercent": 10.01,
+      "leaderCode": "",
+      "topStocks": [
+        "博菲电气"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "家居用品",
+      "changePercent": 0.79,
+      "stockCount": 96,
+      "upCount": 72,
+      "downCount": 24,
+      "totalTurnover": 65.79,
+      "netInflow": -1.87,
+      "leaderName": "箭牌家居",
+      "leaderChangePercent": 9.98,
+      "leaderCode": "",
+      "topStocks": [
+        "箭牌家居"
+      ],
+      "limitUpCount": 1
+    },
+    {
       "name": "风电设备",
-      "changePercent": 0.8,
-      "stockCount": 31,
+      "changePercent": 0.79,
+      "stockCount": 32,
       "upCount": 21,
-      "downCount": 10,
-      "totalTurnover": 36.19,
-      "netInflow": -1.03,
+      "downCount": 11,
+      "totalTurnover": 38.27,
+      "netInflow": 0.0,
       "leaderName": "电气风电",
       "leaderChangePercent": 5.78,
-      "leaderCode": "688660",
+      "leaderCode": "",
       "topStocks": [
         "电气风电"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "通用设备",
-      "changePercent": 0.77,
-      "stockCount": 254,
-      "upCount": 159,
-      "downCount": 95,
-      "totalTurnover": 594.56,
-      "netInflow": 3.42,
-      "leaderName": "先锋电子",
-      "leaderChangePercent": 9.98,
-      "leaderCode": "002767",
-      "topStocks": [
-        "先锋电子",
-        "国机精工"
-      ],
-      "limitUpCount": 4
-    },
-    {
-      "name": "塑料",
-      "changePercent": 0.76,
-      "stockCount": 76,
-      "upCount": 53,
-      "downCount": 23,
-      "totalTurnover": 182.59,
-      "netInflow": -6.58,
-      "leaderName": "博菲电气",
-      "leaderChangePercent": 10.01,
-      "leaderCode": "001255",
-      "topStocks": [
-        "博菲电气"
-      ],
-      "limitUpCount": 1
-    },
-    {
-      "name": "其他电源设备Ⅱ",
-      "changePercent": 0.75,
-      "stockCount": 36,
-      "upCount": 23,
+      "name": "其他电源设备",
+      "changePercent": 0.78,
+      "stockCount": 35,
+      "upCount": 22,
       "downCount": 13,
-      "totalTurnover": 74.97,
-      "netInflow": -0.2,
+      "totalTurnover": 74.23,
+      "netInflow": 0.39,
       "leaderName": "绿能慧充",
       "leaderChangePercent": 10.1,
-      "leaderCode": "600212",
+      "leaderCode": "",
       "topStocks": [
         "绿能慧充"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "物流",
-      "changePercent": 0.71,
-      "stockCount": 44,
-      "upCount": 32,
-      "downCount": 12,
-      "totalTurnover": 39.78,
-      "netInflow": -0.66,
-      "leaderName": "天顺股份",
-      "leaderChangePercent": 5.83,
-      "leaderCode": "002800",
-      "topStocks": [
-        "天顺股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "贸易Ⅱ",
-      "changePercent": 0.69,
-      "stockCount": 15,
+      "name": "贸易",
+      "changePercent": 0.76,
+      "stockCount": 14,
       "upCount": 11,
-      "downCount": 4,
-      "totalTurnover": 12.62,
-      "netInflow": 0.0,
+      "downCount": 3,
+      "totalTurnover": 12.28,
+      "netInflow": 0.16,
       "leaderName": "凯瑞德",
       "leaderChangePercent": 3.01,
-      "leaderCode": "002072",
+      "leaderCode": "",
       "topStocks": [
         "凯瑞德"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "非金属材料Ⅱ",
-      "changePercent": 0.68,
-      "stockCount": 16,
-      "upCount": 13,
-      "downCount": 3,
-      "totalTurnover": 32.35,
-      "netInflow": 0.38,
-      "leaderName": "齐鲁华信",
-      "leaderChangePercent": 4.64,
-      "leaderCode": "920832",
-      "topStocks": [
-        "齐鲁华信"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "水泥",
-      "changePercent": 0.68,
-      "stockCount": 20,
-      "upCount": 15,
-      "downCount": 5,
-      "totalTurnover": 16.67,
-      "netInflow": -0.34,
-      "leaderName": "四方新材",
-      "leaderChangePercent": 3.3,
-      "leaderCode": "605122",
-      "topStocks": [
-        "四方新材"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "特钢Ⅱ",
-      "changePercent": 0.67,
-      "stockCount": 11,
-      "upCount": 8,
-      "downCount": 3,
-      "totalTurnover": 12.26,
-      "netInflow": 0.13,
-      "leaderName": "广大特材",
-      "leaderChangePercent": 3.73,
-      "leaderCode": "688186",
-      "topStocks": [
-        "广大特材"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "光学光电子",
-      "changePercent": 0.67,
-      "stockCount": 94,
-      "upCount": 58,
-      "downCount": 36,
-      "totalTurnover": 291.74,
-      "netInflow": 0.69,
-      "leaderName": "华映科技",
-      "leaderChangePercent": 10.06,
-      "leaderCode": "000536",
-      "topStocks": [
-        "华映科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
       "name": "能源金属",
-      "changePercent": 0.66,
-      "stockCount": 12,
-      "upCount": 10,
-      "downCount": 2,
-      "totalTurnover": 87.36,
-      "netInflow": 1.16,
-      "leaderName": "盛新锂能",
-      "leaderChangePercent": 2.15,
-      "leaderCode": "002240",
+      "changePercent": 0.76,
+      "stockCount": 14,
+      "upCount": 11,
+      "downCount": 3,
+      "totalTurnover": 98.37,
+      "netInflow": -0.25,
+      "leaderName": "博迁新材",
+      "leaderChangePercent": 3.56,
+      "leaderCode": "",
       "topStocks": [
-        "盛新锂能"
+        "博迁新材"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "农产品加工",
-      "changePercent": 0.65,
-      "stockCount": 22,
-      "upCount": 13,
-      "downCount": 9,
-      "totalTurnover": 70.4,
-      "netInflow": -5.6,
-      "leaderName": "安德利",
-      "leaderChangePercent": 10.01,
-      "leaderCode": "605198",
+      "name": "物流",
+      "changePercent": 0.75,
+      "stockCount": 47,
+      "upCount": 35,
+      "downCount": 12,
+      "totalTurnover": 42.7,
+      "netInflow": -1.28,
+      "leaderName": "天顺股份",
+      "leaderChangePercent": 5.83,
+      "leaderCode": "",
       "topStocks": [
-        "安德利"
+        "天顺股份"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "房地产开发",
-      "changePercent": 0.64,
-      "stockCount": 75,
-      "upCount": 50,
+      "name": "通用设备",
+      "changePercent": 0.71,
+      "stockCount": 251,
+      "upCount": 159,
+      "downCount": 92,
+      "totalTurnover": 553.53,
+      "netInflow": -22.15,
+      "leaderName": "昆船智能",
+      "leaderChangePercent": 20.0,
+      "leaderCode": "",
+      "topStocks": [
+        "昆船智能",
+        "先锋电子"
+      ],
+      "limitUpCount": 4
+    },
+    {
+      "name": "军工装备",
+      "changePercent": 0.69,
+      "stockCount": 81,
+      "upCount": 56,
       "downCount": 25,
-      "totalTurnover": 107.25,
-      "netInflow": 1.8,
+      "totalTurnover": 249.01,
+      "netInflow": -0.97,
+      "leaderName": "新余国科",
+      "leaderChangePercent": 12.77,
+      "leaderCode": "",
+      "topStocks": [
+        "新余国科"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "房地产",
+      "changePercent": 0.67,
+      "stockCount": 76,
+      "upCount": 51,
+      "downCount": 25,
+      "totalTurnover": 116.34,
+      "netInflow": -8.4,
       "leaderName": "荣丰控股",
       "leaderChangePercent": 10.0,
-      "leaderCode": "000668",
+      "leaderCode": "",
       "topStocks": [
         "荣丰控股"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "环境治理",
-      "changePercent": 0.63,
-      "stockCount": 103,
-      "upCount": 76,
-      "downCount": 27,
-      "totalTurnover": 83.5,
-      "netInflow": -0.83,
-      "leaderName": "津膜科技",
-      "leaderChangePercent": 4.59,
-      "leaderCode": "300334",
-      "topStocks": [
-        "津膜科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "其他家电Ⅱ",
-      "changePercent": 0.62,
-      "stockCount": 3,
-      "upCount": 2,
-      "downCount": 1,
-      "totalTurnover": 1.34,
-      "netInflow": 0.01,
-      "leaderName": "荣泰健康",
-      "leaderChangePercent": 1.7,
-      "leaderCode": "603579",
-      "topStocks": [
-        "荣泰健康"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "旅游零售Ⅱ",
-      "changePercent": 0.57,
-      "stockCount": 2,
-      "upCount": 1,
-      "downCount": 1,
-      "totalTurnover": 8.66,
-      "netInflow": -0.17,
-      "leaderName": "珠免集团",
-      "leaderChangePercent": 1.44,
-      "leaderCode": "600185",
-      "topStocks": [
-        "珠免集团"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "装修建材",
-      "changePercent": 0.56,
-      "stockCount": 37,
-      "upCount": 25,
-      "downCount": 12,
-      "totalTurnover": 30.87,
-      "netInflow": 0.43,
+      "name": "建筑材料",
+      "changePercent": 0.65,
+      "stockCount": 68,
+      "upCount": 48,
+      "downCount": 20,
+      "totalTurnover": 146.86,
+      "netInflow": -4.91,
       "leaderName": "法狮龙",
       "leaderChangePercent": 6.33,
-      "leaderCode": "605318",
+      "leaderCode": "",
       "topStocks": [
         "法狮龙"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "商用车",
-      "changePercent": 0.56,
-      "stockCount": 14,
-      "upCount": 11,
-      "downCount": 3,
-      "totalTurnover": 24.67,
-      "netInflow": -0.12,
-      "leaderName": "东风股份",
-      "leaderChangePercent": 1.75,
-      "leaderCode": "600006",
+      "name": "建筑装饰",
+      "changePercent": 0.6,
+      "stockCount": 138,
+      "upCount": 96,
+      "downCount": 42,
+      "totalTurnover": 162.93,
+      "netInflow": -9.71,
+      "leaderName": "罗曼股份",
+      "leaderChangePercent": 10.01,
+      "leaderCode": "",
       "topStocks": [
-        "东风股份"
+        "罗曼股份"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "炼化及贸易",
-      "changePercent": 0.47,
-      "stockCount": 30,
-      "upCount": 20,
-      "downCount": 10,
-      "totalTurnover": 70.82,
-      "netInflow": -4.33,
+      "name": "环境治理",
+      "changePercent": 0.6,
+      "stockCount": 105,
+      "upCount": 76,
+      "downCount": 29,
+      "totalTurnover": 102.14,
+      "netInflow": -5.81,
+      "leaderName": "凯美特气",
+      "leaderChangePercent": 10.04,
+      "leaderCode": "",
+      "topStocks": [
+        "凯美特气"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "光学光电子",
+      "changePercent": 0.51,
+      "stockCount": 103,
+      "upCount": 64,
+      "downCount": 39,
+      "totalTurnover": 314.05,
+      "netInflow": -9.97,
+      "leaderName": "华映科技",
+      "leaderChangePercent": 10.06,
+      "leaderCode": "",
+      "topStocks": [
+        "华映科技"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "石油加工贸易",
+      "changePercent": 0.48,
+      "stockCount": 27,
+      "upCount": 18,
+      "downCount": 9,
+      "totalTurnover": 59.9,
+      "netInflow": -5.54,
       "leaderName": "大庆华科",
       "leaderChangePercent": 4.46,
-      "leaderCode": "000985",
+      "leaderCode": "",
       "topStocks": [
         "大庆华科"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "酒店餐饮",
-      "changePercent": 0.47,
-      "stockCount": 10,
-      "upCount": 8,
-      "downCount": 2,
-      "totalTurnover": 10.45,
-      "netInflow": 0.14,
-      "leaderName": "西安饮食",
-      "leaderChangePercent": 1.98,
-      "leaderCode": "000721",
-      "topStocks": [
-        "西安饮食"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "纺织制造",
-      "changePercent": 0.43,
-      "stockCount": 31,
-      "upCount": 24,
-      "downCount": 7,
-      "totalTurnover": 37.24,
-      "netInflow": -1.31,
-      "leaderName": "富春染织",
-      "leaderChangePercent": 4.42,
-      "leaderCode": "605189",
-      "topStocks": [
-        "富春染织"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "旅游及景区",
-      "changePercent": 0.4,
-      "stockCount": 26,
-      "upCount": 23,
-      "downCount": 3,
-      "totalTurnover": 16.9,
-      "netInflow": -0.29,
-      "leaderName": "曲江文旅",
-      "leaderChangePercent": 2.43,
-      "leaderCode": "600706",
-      "topStocks": [
-        "曲江文旅"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "中药Ⅱ",
-      "changePercent": 0.37,
-      "stockCount": 63,
-      "upCount": 46,
-      "downCount": 17,
-      "totalTurnover": 61.25,
-      "netInflow": -0.65,
-      "leaderName": "ST金花",
-      "leaderChangePercent": 3.88,
-      "leaderCode": "600080",
-      "topStocks": [
-        "ST金花"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "化学制药",
-      "changePercent": 0.36,
-      "stockCount": 157,
-      "upCount": 104,
-      "downCount": 53,
-      "totalTurnover": 240.68,
-      "netInflow": -2.3,
-      "leaderName": "北大医药",
-      "leaderChangePercent": 10.09,
-      "leaderCode": "000788",
-      "topStocks": [
-        "北大医药"
-      ],
-      "limitUpCount": 1
-    },
-    {
-      "name": "专业服务",
-      "changePercent": 0.35,
-      "stockCount": 32,
-      "upCount": 21,
+      "name": "医药商业",
+      "changePercent": 0.45,
+      "stockCount": 30,
+      "upCount": 19,
       "downCount": 11,
-      "totalTurnover": 41.04,
-      "netInflow": -3.07,
+      "totalTurnover": 26.71,
+      "netInflow": -1.37,
+      "leaderName": "润达医疗",
+      "leaderChangePercent": 4.2,
+      "leaderCode": "",
+      "topStocks": [
+        "润达医疗"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "汽车服务及其他",
+      "changePercent": 0.43,
+      "stockCount": 26,
+      "upCount": 20,
+      "downCount": 6,
+      "totalTurnover": 29.32,
+      "netInflow": -1.71,
+      "leaderName": "钱江摩托",
+      "leaderChangePercent": 7.54,
+      "leaderCode": "",
+      "topStocks": [
+        "钱江摩托"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "汽车整车",
+      "changePercent": 0.43,
+      "stockCount": 22,
+      "upCount": 15,
+      "downCount": 7,
+      "totalTurnover": 64.41,
+      "netInflow": -0.63,
+      "leaderName": "东风股份",
+      "leaderChangePercent": 1.75,
+      "leaderCode": "",
+      "topStocks": [
+        "东风股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "其他社会服务",
+      "changePercent": 0.4,
+      "stockCount": 40,
+      "upCount": 26,
+      "downCount": 14,
+      "totalTurnover": 47.62,
+      "netInflow": -1.67,
       "leaderName": "兰生股份",
       "leaderChangePercent": 6.85,
-      "leaderCode": "600826",
+      "leaderCode": "",
       "topStocks": [
         "兰生股份"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "基础建设",
-      "changePercent": 0.34,
-      "stockCount": 42,
-      "upCount": 24,
-      "downCount": 18,
-      "totalTurnover": 34.48,
-      "netInflow": -0.58,
-      "leaderName": "ST棕榈",
-      "leaderChangePercent": 6.31,
-      "leaderCode": "002431",
+      "name": "旅游及酒店",
+      "changePercent": 0.39,
+      "stockCount": 34,
+      "upCount": 28,
+      "downCount": 6,
+      "totalTurnover": 28.04,
+      "netInflow": -0.67,
+      "leaderName": "曲江文旅",
+      "leaderChangePercent": 2.43,
+      "leaderCode": "",
       "topStocks": [
-        "ST棕榈"
+        "曲江文旅"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "食品加工",
-      "changePercent": 0.31,
-      "stockCount": 27,
-      "upCount": 16,
+      "name": "中药",
+      "changePercent": 0.39,
+      "stockCount": 64,
+      "upCount": 47,
+      "downCount": 17,
+      "totalTurnover": 62.01,
+      "netInflow": -1.72,
+      "leaderName": "ST金花",
+      "leaderChangePercent": 3.88,
+      "leaderCode": "",
+      "topStocks": [
+        "ST金花"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "钢铁",
+      "changePercent": 0.38,
+      "stockCount": 37,
+      "upCount": 25,
+      "downCount": 12,
+      "totalTurnover": 48.85,
+      "netInflow": -1.12,
+      "leaderName": "杭钢股份",
+      "leaderChangePercent": 2.91,
+      "leaderCode": "",
+      "topStocks": [
+        "杭钢股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "纺织制造",
+      "changePercent": 0.33,
+      "stockCount": 31,
+      "upCount": 24,
+      "downCount": 7,
+      "totalTurnover": 37.8,
+      "netInflow": -2.51,
+      "leaderName": "富春染织",
+      "leaderChangePercent": 4.42,
+      "leaderCode": "",
+      "topStocks": [
+        "富春染织"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "化学制药",
+      "changePercent": 0.29,
+      "stockCount": 157,
+      "upCount": 104,
+      "downCount": 53,
+      "totalTurnover": 241.84,
+      "netInflow": -10.57,
+      "leaderName": "北大医药",
+      "leaderChangePercent": 10.09,
+      "leaderCode": "",
+      "topStocks": [
+        "北大医药"
+      ],
+      "limitUpCount": 1
+    },
+    {
+      "name": "证券",
+      "changePercent": 0.26,
+      "stockCount": 41,
+      "upCount": 26,
+      "downCount": 15,
+      "totalTurnover": 140.82,
+      "netInflow": -4.46,
+      "leaderName": "国盛证券",
+      "leaderChangePercent": 5.0,
+      "leaderCode": "",
+      "topStocks": [
+        "国盛证券"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "光伏设备",
+      "changePercent": 0.24,
+      "stockCount": 71,
+      "upCount": 35,
+      "downCount": 36,
+      "totalTurnover": 147.09,
+      "netInflow": -3.92,
+      "leaderName": "明冠新材",
+      "leaderChangePercent": 6.91,
+      "leaderCode": "",
+      "topStocks": [
+        "明冠新材"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "农产品加工",
+      "changePercent": 0.23,
+      "stockCount": 37,
+      "upCount": 22,
+      "downCount": 15,
+      "totalTurnover": 89.39,
+      "netInflow": -6.88,
+      "leaderName": "佳沃食品",
+      "leaderChangePercent": 3.88,
+      "leaderCode": "",
+      "topStocks": [
+        "佳沃食品"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "机场航运",
+      "changePercent": 0.2,
+      "stockCount": 13,
+      "upCount": 10,
+      "downCount": 3,
+      "totalTurnover": 21.15,
+      "netInflow": 1.33,
+      "leaderName": "海航控股",
+      "leaderChangePercent": 0.86,
+      "leaderCode": "",
+      "topStocks": [
+        "海航控股"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "生物制品",
+      "changePercent": 0.19,
+      "stockCount": 55,
+      "upCount": 34,
+      "downCount": 21,
+      "totalTurnover": 102.2,
+      "netInflow": -2.1,
+      "leaderName": "天广实",
+      "leaderChangePercent": 29.33,
+      "leaderCode": "",
+      "topStocks": [
+        "天广实"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "电力",
+      "changePercent": 0.18,
+      "stockCount": 96,
+      "upCount": 58,
+      "downCount": 38,
+      "totalTurnover": 182.22,
+      "netInflow": -8.42,
+      "leaderName": "廊坊发展",
+      "leaderChangePercent": 3.3,
+      "leaderCode": "",
+      "topStocks": [
+        "廊坊发展"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "汽车零部件",
+      "changePercent": 0.09,
+      "stockCount": 273,
+      "upCount": 158,
+      "downCount": 115,
+      "totalTurnover": 425.53,
+      "netInflow": -19.47,
+      "leaderName": "ST云动",
+      "leaderChangePercent": 10.13,
+      "leaderCode": "",
+      "topStocks": [
+        "ST云动"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "自动化设备",
+      "changePercent": 0.09,
+      "stockCount": 101,
+      "upCount": 45,
+      "downCount": 56,
+      "totalTurnover": 412.41,
+      "netInflow": -18.14,
+      "leaderName": "频准激光",
+      "leaderChangePercent": 14.71,
+      "leaderCode": "",
+      "topStocks": [
+        "频准激光"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "白色家电",
+      "changePercent": 0.07,
+      "stockCount": 44,
+      "upCount": 27,
+      "downCount": 17,
+      "totalTurnover": 119.17,
+      "netInflow": -7.82,
+      "leaderName": "TCL智家",
+      "leaderChangePercent": 2.84,
+      "leaderCode": "",
+      "topStocks": [
+        "TCL智家"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "燃气",
+      "changePercent": 0.07,
+      "stockCount": 25,
+      "upCount": 15,
+      "downCount": 10,
+      "totalTurnover": 31.81,
+      "netInflow": -1.49,
+      "leaderName": "九丰能源",
+      "leaderChangePercent": 2.84,
+      "leaderCode": "",
+      "topStocks": [
+        "九丰能源"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "种植业与林业",
+      "changePercent": 0.07,
+      "stockCount": 29,
+      "upCount": 18,
       "downCount": 11,
-      "totalTurnover": 22.7,
-      "netInflow": -0.38,
+      "totalTurnover": 39.98,
+      "netInflow": -4.14,
+      "leaderName": "辉隆股份",
+      "leaderChangePercent": 3.23,
+      "leaderCode": "",
+      "topStocks": [
+        "辉隆股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "食品加工制造",
+      "changePercent": 0.06,
+      "stockCount": 65,
+      "upCount": 33,
+      "downCount": 32,
+      "totalTurnover": 104.31,
+      "netInflow": -2.48,
       "leaderName": "青海春天",
       "leaderChangePercent": 6.47,
-      "leaderCode": "600381",
+      "leaderCode": "",
       "topStocks": [
         "青海春天"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "医药商业",
-      "changePercent": 0.3,
-      "stockCount": 28,
+      "name": "银行",
+      "changePercent": 0.02,
+      "stockCount": 33,
       "upCount": 18,
-      "downCount": 10,
-      "totalTurnover": 23.18,
-      "netInflow": -0.34,
-      "leaderName": "达嘉维康",
-      "leaderChangePercent": 3.3,
-      "leaderCode": "301126",
+      "downCount": 15,
+      "totalTurnover": 283.63,
+      "netInflow": -16.7,
+      "leaderName": "沪农商行",
+      "leaderChangePercent": 1.99,
+      "leaderCode": "",
       "topStocks": [
-        "达嘉维康"
+        "沪农商行"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "乘用车",
-      "changePercent": 0.3,
-      "stockCount": 9,
-      "upCount": 5,
-      "downCount": 4,
-      "totalTurnover": 36.44,
-      "netInflow": -1.14,
-      "leaderName": "长  安Ｂ",
-      "leaderChangePercent": 1.09,
-      "leaderCode": "200625",
-      "topStocks": [
-        "长  安Ｂ"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "广告营销",
-      "changePercent": 0.28,
-      "stockCount": 29,
+      "name": "美容护理",
+      "changePercent": 0.02,
+      "stockCount": 34,
       "upCount": 19,
-      "downCount": 10,
-      "totalTurnover": 91.04,
-      "netInflow": -4.05,
-      "leaderName": "国旅联合",
-      "leaderChangePercent": 3.07,
-      "leaderCode": "600358",
+      "downCount": 15,
+      "totalTurnover": 29.87,
+      "netInflow": -4.19,
+      "leaderName": "依依股份",
+      "leaderChangePercent": 3.91,
+      "leaderCode": "",
       "topStocks": [
-        "国旅联合"
+        "依依股份"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "非白酒",
-      "changePercent": 0.27,
-      "stockCount": 18,
-      "upCount": 8,
-      "downCount": 10,
-      "totalTurnover": 13.12,
-      "netInflow": -0.0,
+      "name": "环保设备",
+      "changePercent": 0.0,
+      "stockCount": 30,
+      "upCount": 19,
+      "downCount": 11,
+      "totalTurnover": 35.2,
+      "netInflow": 0.55,
+      "leaderName": "碧兴物联",
+      "leaderChangePercent": 3.67,
+      "leaderCode": "",
+      "topStocks": [
+        "碧兴物联"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "养殖业",
+      "changePercent": -0.01,
+      "stockCount": 35,
+      "upCount": 17,
+      "downCount": 18,
+      "totalTurnover": 60.18,
+      "netInflow": -1.81,
+      "leaderName": "獐子岛",
+      "leaderChangePercent": 10.0,
+      "leaderCode": "",
+      "topStocks": [
+        "獐子岛"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "电机",
+      "changePercent": -0.08,
+      "stockCount": 26,
+      "upCount": 14,
+      "downCount": 12,
+      "totalTurnover": 35.82,
+      "netInflow": -2.85,
+      "leaderName": "华瑞股份",
+      "leaderChangePercent": 4.89,
+      "leaderCode": "",
+      "topStocks": [
+        "华瑞股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "小金属",
+      "changePercent": -0.1,
+      "stockCount": 29,
+      "upCount": 17,
+      "downCount": 12,
+      "totalTurnover": 236.27,
+      "netInflow": -6.56,
+      "leaderName": "中国铀业",
+      "leaderChangePercent": 3.63,
+      "leaderCode": "",
+      "topStocks": [
+        "中国铀业"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "工程机械",
+      "changePercent": -0.1,
+      "stockCount": 35,
+      "upCount": 17,
+      "downCount": 18,
+      "totalTurnover": 66.96,
+      "netInflow": 0.57,
+      "leaderName": "厦工股份",
+      "leaderChangePercent": 3.49,
+      "leaderCode": "",
+      "topStocks": [
+        "厦工股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "公路铁路运输",
+      "changePercent": -0.13,
+      "stockCount": 32,
+      "upCount": 10,
+      "downCount": 22,
+      "totalTurnover": 44.38,
+      "netInflow": -4.18,
+      "leaderName": "大众交通",
+      "leaderChangePercent": 3.8,
+      "leaderCode": "",
+      "topStocks": [
+        "大众交通"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "饮料制造",
+      "changePercent": -0.14,
+      "stockCount": 46,
+      "upCount": 20,
+      "downCount": 26,
+      "totalTurnover": 72.9,
+      "netInflow": -0.15,
+      "leaderName": "安德利",
+      "leaderChangePercent": 10.01,
+      "leaderCode": "",
+      "topStocks": [
+        "安德利"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "互联网电商",
+      "changePercent": -0.29,
+      "stockCount": 17,
+      "upCount": 9,
+      "downCount": 8,
+      "totalTurnover": 35.43,
+      "netInflow": -3.99,
       "leaderName": "ST通葡",
       "leaderChangePercent": 5.34,
-      "leaderCode": "600365",
+      "leaderCode": "",
       "topStocks": [
         "ST通葡"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "消费电子",
+      "changePercent": -0.31,
+      "stockCount": 95,
+      "upCount": 47,
+      "downCount": 48,
+      "totalTurnover": 338.17,
+      "netInflow": -9.75,
+      "leaderName": "惠威科技",
+      "leaderChangePercent": 4.25,
+      "leaderCode": "",
+      "topStocks": [
+        "惠威科技"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "零售",
+      "changePercent": -0.33,
+      "stockCount": 63,
+      "upCount": 30,
+      "downCount": 33,
+      "totalTurnover": 117.51,
+      "netInflow": -7.81,
+      "leaderName": "供销大集",
+      "leaderChangePercent": 10.08,
+      "leaderCode": "",
+      "topStocks": [
+        "供销大集"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "港口航运",
+      "changePercent": -0.35,
+      "stockCount": 35,
+      "upCount": 14,
+      "downCount": 21,
+      "totalTurnover": 52.64,
+      "netInflow": -5.47,
+      "leaderName": "中谷物流",
+      "leaderChangePercent": 1.74,
+      "leaderCode": "",
+      "topStocks": [
+        "中谷物流"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "煤炭开采加工",
+      "changePercent": -0.39,
+      "stockCount": 27,
+      "upCount": 12,
+      "downCount": 15,
+      "totalTurnover": 82.32,
+      "netInflow": -6.73,
+      "leaderName": "新集能源",
+      "leaderChangePercent": 2.02,
+      "leaderCode": "",
+      "topStocks": [
+        "新集能源"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "半导体",
+      "changePercent": -0.39,
+      "stockCount": 190,
+      "upCount": 75,
+      "downCount": 115,
+      "totalTurnover": 2055.26,
+      "netInflow": -88.09,
+      "leaderName": "国芯科技",
+      "leaderChangePercent": 17.91,
+      "leaderCode": "",
+      "topStocks": [
+        "国芯科技",
+        "中船特气"
+      ],
+      "limitUpCount": 1
+    },
+    {
+      "name": "医疗服务",
+      "changePercent": -0.39,
+      "stockCount": 53,
+      "upCount": 28,
+      "downCount": 25,
+      "totalTurnover": 166.49,
+      "netInflow": -12.47,
+      "leaderName": "光正眼科",
+      "leaderChangePercent": 3.67,
+      "leaderCode": "",
+      "topStocks": [
+        "光正眼科"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "油气开采及服务",
+      "changePercent": -0.41,
+      "stockCount": 15,
+      "upCount": 5,
+      "downCount": 10,
+      "totalTurnover": 27.29,
+      "netInflow": -2.97,
+      "leaderName": "贝肯能源",
+      "leaderChangePercent": 1.77,
+      "leaderCode": "",
+      "topStocks": [
+        "贝肯能源"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "文化传媒",
+      "changePercent": -0.57,
+      "stockCount": 81,
+      "upCount": 45,
+      "downCount": 36,
+      "totalTurnover": 299.83,
+      "netInflow": -21.12,
+      "leaderName": "人民网",
+      "leaderChangePercent": 3.62,
+      "leaderCode": "",
+      "topStocks": [
+        "人民网"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "保险",
+      "changePercent": -0.59,
+      "stockCount": 5,
+      "upCount": 1,
+      "downCount": 4,
+      "totalTurnover": 40.52,
+      "netInflow": -5.1,
+      "leaderName": "中国人保",
+      "leaderChangePercent": 0.14,
+      "leaderCode": "",
+      "topStocks": [
+        "中国人保"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "白酒",
+      "changePercent": -0.62,
+      "stockCount": 17,
+      "upCount": 6,
+      "downCount": 11,
+      "totalTurnover": 109.3,
+      "netInflow": 1.28,
+      "leaderName": "洋河股份",
+      "leaderChangePercent": 0.82,
+      "leaderCode": "",
+      "topStocks": [
+        "洋河股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "游戏",
+      "changePercent": -0.72,
+      "stockCount": 23,
+      "upCount": 6,
+      "downCount": 17,
+      "totalTurnover": 53.57,
+      "netInflow": -3.64,
+      "leaderName": "名臣健康",
+      "leaderChangePercent": 2.17,
+      "leaderCode": "",
+      "topStocks": [
+        "名臣健康"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "厨卫电器",
+      "changePercent": -0.81,
+      "stockCount": 9,
+      "upCount": 4,
+      "downCount": 5,
+      "totalTurnover": 14.23,
+      "netInflow": -1.73,
+      "leaderName": "浙江美大",
+      "leaderChangePercent": 1.64,
+      "leaderCode": "",
+      "topStocks": [
+        "浙江美大"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "金属新材料",
+      "changePercent": -0.87,
+      "stockCount": 34,
+      "upCount": 15,
+      "downCount": 19,
+      "totalTurnover": 78.94,
+      "netInflow": -4.45,
+      "leaderName": "中洲特材",
+      "leaderChangePercent": 3.99,
+      "leaderCode": "",
+      "topStocks": [
+        "中洲特材"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "元件",
+      "changePercent": -1.12,
+      "stockCount": 62,
+      "upCount": 19,
+      "downCount": 43,
+      "totalTurnover": 933.03,
+      "netInflow": -41.33,
+      "leaderName": "泰晶科技",
+      "leaderChangePercent": 9.99,
+      "leaderCode": "",
+      "topStocks": [
+        "泰晶科技"
+      ],
+      "limitUpCount": 1
+    },
+    {
+      "name": "影视院线",
+      "changePercent": -2.2,
+      "stockCount": 20,
+      "upCount": 4,
+      "downCount": 16,
+      "totalTurnover": 91.0,
+      "netInflow": -7.33,
+      "leaderName": "北京文化",
+      "leaderChangePercent": 3.53,
+      "leaderCode": "",
+      "topStocks": [
+        "北京文化"
       ],
       "limitUpCount": 0
     }
@@ -12996,7 +13287,7 @@
       "closePrice": 20.4,
       "changePercent": 20.0,
       "turnover": 5.49,
-      "volumeMultiple": 4.8,
+      "volumeMultiple": 5.3,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13007,7 +13298,7 @@
       "closePrice": 41.34,
       "changePercent": 20.0,
       "turnover": 8.14,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 7.4,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13018,7 +13309,7 @@
       "closePrice": 413.06,
       "changePercent": 20.0,
       "turnover": 25.13,
-      "volumeMultiple": 6.5,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13029,7 +13320,7 @@
       "closePrice": 20.71,
       "changePercent": 19.99,
       "turnover": 5.85,
-      "volumeMultiple": 10.5,
+      "volumeMultiple": 10.6,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13040,7 +13331,7 @@
       "closePrice": 30.2,
       "changePercent": 16.02,
       "turnover": 11.61,
-      "volumeMultiple": 5.9,
+      "volumeMultiple": 6.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13062,7 +13353,7 @@
       "closePrice": 14.17,
       "changePercent": 10.96,
       "turnover": 2.69,
-      "volumeMultiple": 6.5,
+      "volumeMultiple": 6.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13073,7 +13364,7 @@
       "closePrice": 15.56,
       "changePercent": 10.2,
       "turnover": 4.92,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": false
     }
@@ -13086,7 +13377,7 @@
       "closePrice": 20.4,
       "changePercent": 20.0,
       "turnover": 5.49,
-      "volumeMultiple": 4.8,
+      "volumeMultiple": 5.3,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 20.0
@@ -13098,7 +13389,7 @@
       "closePrice": 41.34,
       "changePercent": 20.0,
       "turnover": 8.14,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 7.4,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 20.0
@@ -13110,7 +13401,7 @@
       "closePrice": 413.06,
       "changePercent": 20.0,
       "turnover": 25.13,
-      "volumeMultiple": 6.5,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 20.0
@@ -13122,7 +13413,7 @@
       "closePrice": 20.71,
       "changePercent": 19.99,
       "turnover": 5.85,
-      "volumeMultiple": 10.5,
+      "volumeMultiple": 10.6,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 19.99
@@ -13134,7 +13425,7 @@
       "closePrice": 30.2,
       "changePercent": 16.02,
       "turnover": 11.61,
-      "volumeMultiple": 5.9,
+      "volumeMultiple": 6.9,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 16.02
@@ -13158,7 +13449,7 @@
       "closePrice": 14.17,
       "changePercent": 10.96,
       "turnover": 2.69,
-      "volumeMultiple": 6.5,
+      "volumeMultiple": 6.6,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 10.96
@@ -13170,7 +13461,7 @@
       "closePrice": 15.56,
       "changePercent": 10.2,
       "turnover": 4.92,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 10.2
@@ -13184,7 +13475,7 @@
       "closePrice": 28.33,
       "changePercent": 8.25,
       "turnover": 65.24,
-      "volumeMultiple": 15.4,
+      "volumeMultiple": 15.5,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 8.25
@@ -13208,7 +13499,7 @@
       "closePrice": 21.1,
       "changePercent": 7.11,
       "turnover": 16.79,
-      "volumeMultiple": 4.8,
+      "volumeMultiple": 4.6,
       "isNewHigh": false,
       "isLimitUp": false,
       "breakoutPercent": 7.11
@@ -13220,7 +13511,7 @@
       "closePrice": 9.05,
       "changePercent": 6.85,
       "turnover": 1.65,
-      "volumeMultiple": 2.9,
+      "volumeMultiple": 2.3,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 6.85
@@ -13232,7 +13523,7 @@
       "closePrice": 123.7,
       "changePercent": 6.76,
       "turnover": 111.68,
-      "volumeMultiple": 2.2,
+      "volumeMultiple": 2.5,
       "isNewHigh": false,
       "isLimitUp": false,
       "breakoutPercent": 6.76
@@ -13244,7 +13535,7 @@
       "closePrice": 5.1,
       "changePercent": 6.47,
       "turnover": 2.55,
-      "volumeMultiple": 8.8,
+      "volumeMultiple": 7.2,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 6.47
@@ -13258,7 +13549,7 @@
       "closePrice": 20.4,
       "changePercent": 20.0,
       "turnover": 5.49,
-      "volumeMultiple": 4.8,
+      "volumeMultiple": 5.3,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13269,7 +13560,7 @@
       "closePrice": 41.34,
       "changePercent": 20.0,
       "turnover": 8.14,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 7.4,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13280,7 +13571,7 @@
       "closePrice": 413.06,
       "changePercent": 20.0,
       "turnover": 25.13,
-      "volumeMultiple": 6.5,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13291,7 +13582,7 @@
       "closePrice": 20.71,
       "changePercent": 19.99,
       "turnover": 5.85,
-      "volumeMultiple": 10.5,
+      "volumeMultiple": 10.6,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13302,7 +13593,7 @@
       "closePrice": 30.2,
       "changePercent": 16.02,
       "turnover": 11.61,
-      "volumeMultiple": 5.9,
+      "volumeMultiple": 6.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13324,7 +13615,7 @@
       "closePrice": 14.17,
       "changePercent": 10.96,
       "turnover": 2.69,
-      "volumeMultiple": 6.5,
+      "volumeMultiple": 6.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13335,7 +13626,7 @@
       "closePrice": 15.56,
       "changePercent": 10.2,
       "turnover": 4.92,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13346,7 +13637,7 @@
       "closePrice": 6.78,
       "changePercent": 10.06,
       "turnover": 1.09,
-      "volumeMultiple": 0.5,
+      "volumeMultiple": 0.4,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13368,7 +13659,7 @@
       "closePrice": 12.6,
       "changePercent": 10.04,
       "turnover": 12.69,
-      "volumeMultiple": 10.5,
+      "volumeMultiple": 9.3,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13379,7 +13670,7 @@
       "closePrice": 5.7,
       "changePercent": 10.04,
       "turnover": 8.39,
-      "volumeMultiple": 8.0,
+      "volumeMultiple": 7.9,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13390,7 +13681,7 @@
       "closePrice": 15.79,
       "changePercent": 10.03,
       "turnover": 16.1,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 1.0,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13401,7 +13692,7 @@
       "closePrice": 11.08,
       "changePercent": 10.03,
       "turnover": 0.58,
-      "volumeMultiple": 2.6,
+      "volumeMultiple": 2.5,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13412,7 +13703,7 @@
       "closePrice": 15.37,
       "changePercent": 10.02,
       "turnover": 5.24,
-      "volumeMultiple": 1.6,
+      "volumeMultiple": 1.8,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13423,7 +13714,7 @@
       "closePrice": 30.64,
       "changePercent": 10.02,
       "turnover": 7.27,
-      "volumeMultiple": 4.1,
+      "volumeMultiple": 3.8,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13445,7 +13736,7 @@
       "closePrice": 18.47,
       "changePercent": 10.01,
       "turnover": 0.76,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.4,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13456,7 +13747,7 @@
       "closePrice": 37.27,
       "changePercent": 10.01,
       "turnover": 5.92,
-      "volumeMultiple": 0.9,
+      "volumeMultiple": 0.8,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13478,7 +13769,7 @@
       "closePrice": 40.7,
       "changePercent": 10.0,
       "turnover": 7.4,
-      "volumeMultiple": 10.8,
+      "volumeMultiple": 10.9,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13489,7 +13780,7 @@
       "closePrice": 17.61,
       "changePercent": 9.99,
       "turnover": 1.97,
-      "volumeMultiple": 0.6,
+      "volumeMultiple": 0.5,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13500,7 +13791,7 @@
       "closePrice": 26.09,
       "changePercent": 9.99,
       "turnover": 33.15,
-      "volumeMultiple": 5.8,
+      "volumeMultiple": 6.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13511,7 +13802,7 @@
       "closePrice": 22.36,
       "changePercent": 9.99,
       "turnover": 64.44,
-      "volumeMultiple": 9.9,
+      "volumeMultiple": 9.6,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13522,7 +13813,7 @@
       "closePrice": 7.38,
       "changePercent": 9.99,
       "turnover": 6.13,
-      "volumeMultiple": 3.3,
+      "volumeMultiple": 3.2,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13533,7 +13824,7 @@
       "closePrice": 20.49,
       "changePercent": 9.98,
       "turnover": 6.61,
-      "volumeMultiple": 4.7,
+      "volumeMultiple": 4.8,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13544,7 +13835,7 @@
       "closePrice": 13.66,
       "changePercent": 9.98,
       "turnover": 11.31,
-      "volumeMultiple": 1.2,
+      "volumeMultiple": 1.1,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13555,7 +13846,7 @@
       "closePrice": 23.91,
       "changePercent": 9.98,
       "turnover": 14.47,
-      "volumeMultiple": 3.7,
+      "volumeMultiple": 3.8,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13566,7 +13857,7 @@
       "closePrice": 16.42,
       "changePercent": 9.98,
       "turnover": 1.96,
-      "volumeMultiple": 3.3,
+      "volumeMultiple": 3.0,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13577,7 +13868,7 @@
       "closePrice": 7.28,
       "changePercent": 9.97,
       "turnover": 4.74,
-      "volumeMultiple": 3.6,
+      "volumeMultiple": 3.7,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13588,7 +13879,7 @@
       "closePrice": 6.18,
       "changePercent": 9.96,
       "turnover": 7.33,
-      "volumeMultiple": 2.0,
+      "volumeMultiple": 1.8,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13599,7 +13890,7 @@
       "closePrice": 2.34,
       "changePercent": 9.86,
       "turnover": 6.87,
-      "volumeMultiple": 10.6,
+      "volumeMultiple": 12.2,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13610,7 +13901,7 @@
       "closePrice": 17.21,
       "changePercent": 9.83,
       "turnover": 2.0,
-      "volumeMultiple": 8.8,
+      "volumeMultiple": 8.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13621,7 +13912,7 @@
       "closePrice": 28.33,
       "changePercent": 8.25,
       "turnover": 65.24,
-      "volumeMultiple": 15.4,
+      "volumeMultiple": 15.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13643,7 +13934,7 @@
       "closePrice": 21.1,
       "changePercent": 7.11,
       "turnover": 16.79,
-      "volumeMultiple": 4.8,
+      "volumeMultiple": 4.6,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13654,7 +13945,7 @@
       "closePrice": 9.05,
       "changePercent": 6.85,
       "turnover": 1.65,
-      "volumeMultiple": 2.9,
+      "volumeMultiple": 2.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13665,7 +13956,7 @@
       "closePrice": 123.7,
       "changePercent": 6.76,
       "turnover": 111.68,
-      "volumeMultiple": 2.2,
+      "volumeMultiple": 2.5,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13676,7 +13967,7 @@
       "closePrice": 5.1,
       "changePercent": 6.47,
       "turnover": 2.55,
-      "volumeMultiple": 8.8,
+      "volumeMultiple": 7.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13687,7 +13978,7 @@
       "closePrice": 15.66,
       "changePercent": 6.46,
       "turnover": 23.75,
-      "volumeMultiple": 4.2,
+      "volumeMultiple": 4.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13698,7 +13989,7 @@
       "closePrice": 7.21,
       "changePercent": 6.34,
       "turnover": 10.93,
-      "volumeMultiple": 12.2,
+      "volumeMultiple": 12.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13709,7 +14000,7 @@
       "closePrice": 90.7,
       "changePercent": 6.33,
       "turnover": 3.63,
-      "volumeMultiple": 4.1,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13731,7 +14022,7 @@
       "closePrice": 22.77,
       "changePercent": 6.01,
       "turnover": 4.97,
-      "volumeMultiple": 5.4,
+      "volumeMultiple": 5.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13742,7 +14033,7 @@
       "closePrice": 8.89,
       "changePercent": 4.96,
       "turnover": 7.92,
-      "volumeMultiple": 5.9,
+      "volumeMultiple": 6.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13753,7 +14044,7 @@
       "closePrice": 149.29,
       "changePercent": 3.76,
       "turnover": 15.6,
-      "volumeMultiple": 2.5,
+      "volumeMultiple": 2.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13764,7 +14055,7 @@
       "closePrice": 47.63,
       "changePercent": 3.57,
       "turnover": 3.13,
-      "volumeMultiple": 3.3,
+      "volumeMultiple": 2.8,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13775,7 +14066,7 @@
       "closePrice": 10.0,
       "changePercent": 3.09,
       "turnover": 7.68,
-      "volumeMultiple": 10.6,
+      "volumeMultiple": 13.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13786,7 +14077,7 @@
       "closePrice": 15.56,
       "changePercent": 2.98,
       "turnover": 3.97,
-      "volumeMultiple": 6.7,
+      "volumeMultiple": 7.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13797,7 +14088,7 @@
       "closePrice": 14.62,
       "changePercent": 2.96,
       "turnover": 10.59,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13808,7 +14099,7 @@
       "closePrice": 23.08,
       "changePercent": 2.81,
       "turnover": 3.63,
-      "volumeMultiple": 5.1,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13819,7 +14110,7 @@
       "closePrice": 7.82,
       "changePercent": 2.76,
       "turnover": 55.74,
-      "volumeMultiple": 22.4,
+      "volumeMultiple": 22.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13830,7 +14121,7 @@
       "closePrice": 10.75,
       "changePercent": 2.58,
       "turnover": 5.38,
-      "volumeMultiple": 3.9,
+      "volumeMultiple": 4.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13841,7 +14132,7 @@
       "closePrice": 11.62,
       "changePercent": 2.47,
       "turnover": 10.21,
-      "volumeMultiple": 16.7,
+      "volumeMultiple": 17.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13852,7 +14143,7 @@
       "closePrice": 24.96,
       "changePercent": 2.46,
       "turnover": 1.48,
-      "volumeMultiple": 3.7,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13863,7 +14154,7 @@
       "closePrice": 47.2,
       "changePercent": 2.39,
       "turnover": 2.17,
-      "volumeMultiple": 3.1,
+      "volumeMultiple": 1.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13874,7 +14165,7 @@
       "closePrice": 16.13,
       "changePercent": 2.15,
       "turnover": 15.64,
-      "volumeMultiple": 6.4,
+      "volumeMultiple": 5.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13885,7 +14176,7 @@
       "closePrice": 20.85,
       "changePercent": 2.11,
       "turnover": 2.82,
-      "volumeMultiple": 9.6,
+      "volumeMultiple": 10.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13907,7 +14198,7 @@
       "closePrice": 6.64,
       "changePercent": 2.0,
       "turnover": 2.9,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13929,7 +14220,7 @@
       "closePrice": 9.38,
       "changePercent": 1.85,
       "turnover": 1.17,
-      "volumeMultiple": 2.0,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13940,7 +14231,7 @@
       "closePrice": 14.49,
       "changePercent": 1.68,
       "turnover": 27.07,
-      "volumeMultiple": 2.3,
+      "volumeMultiple": 2.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13951,7 +14242,7 @@
       "closePrice": 6.77,
       "changePercent": 1.65,
       "turnover": 16.84,
-      "volumeMultiple": 8.8,
+      "volumeMultiple": 9.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13962,7 +14253,7 @@
       "closePrice": 7.81,
       "changePercent": 1.43,
       "turnover": 3.4,
-      "volumeMultiple": 8.4,
+      "volumeMultiple": 9.0,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13973,7 +14264,7 @@
       "closePrice": 18.06,
       "changePercent": 1.4,
       "turnover": 1.17,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13984,7 +14275,7 @@
       "closePrice": 53.1,
       "changePercent": 1.3,
       "turnover": 29.13,
-      "volumeMultiple": 4.3,
+      "volumeMultiple": 4.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13995,7 +14286,7 @@
       "closePrice": 22.75,
       "changePercent": 1.29,
       "turnover": 11.26,
-      "volumeMultiple": 6.4,
+      "volumeMultiple": 7.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14006,7 +14297,7 @@
       "closePrice": 6.75,
       "changePercent": 1.2,
       "turnover": 2.25,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14028,7 +14319,7 @@
       "closePrice": 12.36,
       "changePercent": 1.06,
       "turnover": 3.04,
-      "volumeMultiple": 2.9,
+      "volumeMultiple": 2.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14039,7 +14330,7 @@
       "closePrice": 40.36,
       "changePercent": 1.05,
       "turnover": 4.0,
-      "volumeMultiple": 8.6,
+      "volumeMultiple": 7.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14061,7 +14352,7 @@
       "closePrice": 90.45,
       "changePercent": 0.77,
       "turnover": 9.13,
-      "volumeMultiple": 2.8,
+      "volumeMultiple": 3.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14083,7 +14374,7 @@
       "closePrice": 60.38,
       "changePercent": 0.72,
       "turnover": 2.65,
-      "volumeMultiple": 1.2,
+      "volumeMultiple": 0.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14116,7 +14407,7 @@
       "closePrice": 82.3,
       "changePercent": 0.67,
       "turnover": 11.07,
-      "volumeMultiple": 2.0,
+      "volumeMultiple": 1.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14127,7 +14418,7 @@
       "closePrice": 30.88,
       "changePercent": 0.59,
       "turnover": 106.51,
-      "volumeMultiple": 8.7,
+      "volumeMultiple": 8.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14138,7 +14429,7 @@
       "closePrice": 23.5,
       "changePercent": 0.43,
       "turnover": 5.79,
-      "volumeMultiple": 2.0,
+      "volumeMultiple": 1.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14149,7 +14440,7 @@
       "closePrice": 78.8,
       "changePercent": 0.25,
       "turnover": 6.03,
-      "volumeMultiple": 2.2,
+      "volumeMultiple": 2.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14171,7 +14462,7 @@
       "closePrice": 6.81,
       "changePercent": 0.15,
       "turnover": 1.77,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14182,7 +14473,7 @@
       "closePrice": 23.0,
       "changePercent": -0.04,
       "turnover": 1.68,
-      "volumeMultiple": 6.4,
+      "volumeMultiple": 6.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14193,7 +14484,7 @@
       "closePrice": 18.04,
       "changePercent": -0.06,
       "turnover": 3.2,
-      "volumeMultiple": 4.7,
+      "volumeMultiple": 4.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14204,7 +14495,7 @@
       "closePrice": 39.98,
       "changePercent": -0.1,
       "turnover": 4.83,
-      "volumeMultiple": 3.3,
+      "volumeMultiple": 2.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14215,7 +14506,7 @@
       "closePrice": 48.54,
       "changePercent": -0.12,
       "turnover": 7.8,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.6,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14226,7 +14517,7 @@
       "closePrice": 26.96,
       "changePercent": -0.15,
       "turnover": 10.18,
-      "volumeMultiple": 5.6,
+      "volumeMultiple": 6.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14259,7 +14550,7 @@
       "closePrice": 522.02,
       "changePercent": -0.19,
       "turnover": 10.49,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14270,7 +14561,7 @@
       "closePrice": 14.75,
       "changePercent": -0.27,
       "turnover": 1.82,
-      "volumeMultiple": 7.4,
+      "volumeMultiple": 7.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14281,7 +14572,7 @@
       "closePrice": 6.95,
       "changePercent": -0.29,
       "turnover": 0.37,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14314,7 +14605,7 @@
       "closePrice": 285.93,
       "changePercent": -0.37,
       "turnover": 2.74,
-      "volumeMultiple": 0.8,
+      "volumeMultiple": 0.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14325,7 +14616,7 @@
       "closePrice": 7.93,
       "changePercent": -0.38,
       "turnover": 3.13,
-      "volumeMultiple": 7.8,
+      "volumeMultiple": 7.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14358,7 +14649,7 @@
       "closePrice": 78.25,
       "changePercent": -1.09,
       "turnover": 80.06,
-      "volumeMultiple": 1.9,
+      "volumeMultiple": 2.2,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14369,7 +14660,7 @@
       "closePrice": 12.59,
       "changePercent": -1.1,
       "turnover": 0.7,
-      "volumeMultiple": 0.6,
+      "volumeMultiple": 0.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14380,7 +14671,7 @@
       "closePrice": 10.98,
       "changePercent": -1.26,
       "turnover": 5.27,
-      "volumeMultiple": 11.6,
+      "volumeMultiple": 12.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14391,7 +14682,7 @@
       "closePrice": 38.0,
       "changePercent": -1.55,
       "turnover": 5.27,
-      "volumeMultiple": 4.0,
+      "volumeMultiple": 3.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14402,7 +14693,7 @@
       "closePrice": 236.9,
       "changePercent": -1.62,
       "turnover": 10.34,
-      "volumeMultiple": 0.9,
+      "volumeMultiple": 1.0,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14424,7 +14715,7 @@
       "closePrice": 45.9,
       "changePercent": -1.84,
       "turnover": 0.65,
-      "volumeMultiple": 1.2,
+      "volumeMultiple": 1.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14435,7 +14726,7 @@
       "closePrice": 154.98,
       "changePercent": -1.84,
       "turnover": 36.2,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 1.2,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14446,7 +14737,7 @@
       "closePrice": 27.36,
       "changePercent": -2.04,
       "turnover": 0.93,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14457,7 +14748,7 @@
       "closePrice": 9.6,
       "changePercent": -2.14,
       "turnover": 12.34,
-      "volumeMultiple": 8.4,
+      "volumeMultiple": 8.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14468,7 +14759,7 @@
       "closePrice": 30.85,
       "changePercent": -2.34,
       "turnover": 19.36,
-      "volumeMultiple": 3.2,
+      "volumeMultiple": 3.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14479,7 +14770,7 @@
       "closePrice": 11.0,
       "changePercent": -2.57,
       "turnover": 4.69,
-      "volumeMultiple": 12.9,
+      "volumeMultiple": 13.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14501,7 +14792,7 @@
       "closePrice": 19.33,
       "changePercent": -3.01,
       "turnover": 5.09,
-      "volumeMultiple": 13.1,
+      "volumeMultiple": 12.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14512,7 +14803,7 @@
       "closePrice": 10.39,
       "changePercent": -3.17,
       "turnover": 22.73,
-      "volumeMultiple": 2.5,
+      "volumeMultiple": 2.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14523,7 +14814,7 @@
       "closePrice": 34.24,
       "changePercent": -3.33,
       "turnover": 30.49,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 0.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14534,7 +14825,7 @@
       "closePrice": 26.5,
       "changePercent": -3.36,
       "turnover": 11.29,
-      "volumeMultiple": 5.8,
+      "volumeMultiple": 6.1,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14545,7 +14836,7 @@
       "closePrice": 4.22,
       "changePercent": -3.43,
       "turnover": 5.77,
-      "volumeMultiple": 29.5,
+      "volumeMultiple": 30.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14567,7 +14858,7 @@
       "closePrice": 24.31,
       "changePercent": -3.76,
       "turnover": 5.9,
-      "volumeMultiple": 2.8,
+      "volumeMultiple": 2.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14589,7 +14880,7 @@
       "closePrice": 12.59,
       "changePercent": -3.89,
       "turnover": 5.38,
-      "volumeMultiple": 3.6,
+      "volumeMultiple": 3.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14600,7 +14891,7 @@
       "closePrice": 6.9,
       "changePercent": -4.03,
       "turnover": 14.46,
-      "volumeMultiple": 31.9,
+      "volumeMultiple": 37.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14611,7 +14902,7 @@
       "closePrice": 25.0,
       "changePercent": -4.51,
       "turnover": 106.85,
-      "volumeMultiple": 2.4,
+      "volumeMultiple": 2.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14633,7 +14924,7 @@
       "closePrice": 11.71,
       "changePercent": -5.18,
       "turnover": 4.07,
-      "volumeMultiple": 10.3,
+      "volumeMultiple": 9.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14644,7 +14935,7 @@
       "closePrice": 4.49,
       "changePercent": -5.27,
       "turnover": 11.93,
-      "volumeMultiple": 9.5,
+      "volumeMultiple": 7.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14655,7 +14946,7 @@
       "closePrice": 4.13,
       "changePercent": -5.28,
       "turnover": 3.9,
-      "volumeMultiple": 5.0,
+      "volumeMultiple": 4.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14666,7 +14957,7 @@
       "closePrice": 9.73,
       "changePercent": -5.81,
       "turnover": 24.55,
-      "volumeMultiple": 14.7,
+      "volumeMultiple": 14.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14677,7 +14968,7 @@
       "closePrice": 7.5,
       "changePercent": -6.48,
       "turnover": 3.79,
-      "volumeMultiple": 18.9,
+      "volumeMultiple": 18.1,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14688,7 +14979,7 @@
       "closePrice": 4.89,
       "changePercent": -6.5,
       "turnover": 18.13,
-      "volumeMultiple": 1.7,
+      "volumeMultiple": 1.4,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14699,7 +14990,7 @@
       "closePrice": 3.61,
       "changePercent": -7.67,
       "turnover": 13.82,
-      "volumeMultiple": 8.8,
+      "volumeMultiple": 9.1,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14710,7 +15001,7 @@
       "closePrice": 17.27,
       "changePercent": -8.67,
       "turnover": 8.46,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 2.2,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14721,7 +15012,7 @@
       "closePrice": 23.21,
       "changePercent": -9.34,
       "turnover": 17.08,
-      "volumeMultiple": 3.4,
+      "volumeMultiple": 2.5,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14732,7 +15023,7 @@
       "closePrice": 4.52,
       "changePercent": -9.96,
       "turnover": 11.12,
-      "volumeMultiple": 6.6,
+      "volumeMultiple": 6.1,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14743,7 +15034,7 @@
       "closePrice": 12.37,
       "changePercent": -9.97,
       "turnover": 2.78,
-      "volumeMultiple": 4.9,
+      "volumeMultiple": 4.6,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14754,7 +15045,7 @@
       "closePrice": 20.39,
       "changePercent": -9.98,
       "turnover": 9.18,
-      "volumeMultiple": 2.6,
+      "volumeMultiple": 2.4,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14765,7 +15056,7 @@
       "closePrice": 14.16,
       "changePercent": -9.98,
       "turnover": 9.78,
-      "volumeMultiple": 3.5,
+      "volumeMultiple": 3.6,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14776,7 +15067,7 @@
       "closePrice": 8.19,
       "changePercent": -10.0,
       "turnover": 6.08,
-      "volumeMultiple": 19.8,
+      "volumeMultiple": 21.6,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14787,7 +15078,7 @@
       "closePrice": 35.19,
       "changePercent": -10.0,
       "turnover": 11.08,
-      "volumeMultiple": 10.4,
+      "volumeMultiple": 12.2,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14798,7 +15089,7 @@
       "closePrice": 20.13,
       "changePercent": -10.01,
       "turnover": 42.52,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14809,7 +15100,7 @@
       "closePrice": 8.16,
       "changePercent": -10.03,
       "turnover": 6.73,
-      "volumeMultiple": 4.7,
+      "volumeMultiple": 5.8,
       "isNewHigh": false,
       "isLimitUp": false
     }
@@ -26057,7 +26348,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-03 17:35:33",
+      "generatedAt": "2026-12-03 18:19:40",
       "tradeDate": "20261203",
       "tradeDateSlash": "26/12/03"
     },
