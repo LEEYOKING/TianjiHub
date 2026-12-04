@@ -300,6 +300,31 @@ def market_summary(data: dict, date: str) -> dict:
     }
 
 
+_TRADE_CAL_CACHE: list[str] | None = None
+
+
+def trade_calendar_dates() -> list[str]:
+    """A 股完整交易日历（含未来日期，用于提前把节假日/周末标成「休市」）。
+
+    akshare 的 tool_trade_date_hist_sina 覆盖到当年年底，包含法定假期与调休安排；
+    海外 Runner 上可能失败，失败时返回空列表（前端退化为只认周末）。
+    只保留「今年年底」之前的日期，避免把 1990 年以来近万个日期塞进 index.json。
+    """
+    global _TRADE_CAL_CACHE
+    if _TRADE_CAL_CACHE is not None:
+        return _TRADE_CAL_CACHE
+    try:
+        import akshare as ak
+        df = ak.tool_trade_date_hist_sina()
+        end = f'{datetime.now(CST).year}-12-31'
+        _TRADE_CAL_CACHE = sorted(str(x) for x in df['trade_date'].tolist() if str(x) <= end)
+        print(f'  交易日历: {len(_TRADE_CAL_CACHE)} 天（含未来，至 {_TRADE_CAL_CACHE[-1]}）')
+    except Exception as e:  # noqa: BLE001
+        print(f'  ! 交易日历获取失败（{e}），本次只写归档内交易日')
+        _TRADE_CAL_CACHE = []
+    return _TRADE_CAL_CACHE
+
+
 def update_index(out_root: str, date: str, entry: dict, trade_dates: list[str] | None = None) -> None:
     path = index_path(out_root)
     idx = load_json(path, None) or {'meta': {'schema': 'calendar-index-v1'}, 'days': []}
@@ -317,7 +342,10 @@ def update_index(out_root: str, date: str, entry: dict, trade_dates: list[str] |
     # 交易日清单：前端用它区分「节假日休市」和「归档缺失」——
     # 有归档区间内、工作日、但不在清单里的日子才是真正的休市
     if trade_dates is not None:
-        meta['tradeDates'] = sorted(set(trade_dates))
+        # 归档内交易日 ∪ 完整交易日历（含未来）→ 前端据此提前标注「休市」
+        first = days[0]['date'] if days else ''
+        merged = sorted({d for d in (set(trade_dates) | set(trade_calendar_dates())) if not first or d >= first})
+        meta['tradeDates'] = merged
     elif (idx.get('meta') or {}).get('tradeDates'):
         meta['tradeDates'] = idx['meta']['tradeDates']
     idx['meta'] = meta

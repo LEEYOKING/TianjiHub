@@ -674,6 +674,12 @@ export default function Calendar() {
   // 交易日清单：有归档窗口内、工作日、但不在清单里 = 真休市（节假日）
   const tradeSet = useMemo(() => new Set(index?.meta.tradeDates || []), [index]);
   const hasTradeList = !!index?.meta.tradeDates?.length;
+  // 清单最后一天：超过它说明日历只覆盖到过去（akshare 未取到时），
+  // 未来的工作日无法判断，不能一律当休市
+  const tradeListMax = useMemo(() => {
+    const arr = index?.meta.tradeDates || [];
+    return arr.length ? arr[arr.length - 1] : '';
+  }, [index]);
 
   // 当前月份的交易天数：优先用真实交易日清单，缺失时退回已归档天数
   const monthTradeCount = useMemo(() => {
@@ -989,10 +995,11 @@ export default function Calendar() {
                       const tone = heatTone(info);
                       const wd = weekdayOf(y!, m!, d);
                       const weekend = wd >= 5;
-                      // 休市 = 无归档 且（不在交易日清单里 且 不晚于最后归档日）
-                      // 节假日与周末同样处理；清单缺失时退化为「只认周末」
+                      // 休市 = 周末，或「在交易日历覆盖范围内、但不是交易日」（法定假期/调休休市）
+                      // 日历清单覆盖到今年年底，所以当月未来的休市日也能提前标出来
                       const closed =
-                        !info && (hasTradeList ? !tradeSet.has(ds) && ds <= latest : weekend);
+                        !info &&
+                        (weekend || (hasTradeList && !tradeSet.has(ds) && ds <= tradeListMax));
                       const closedLabel = weekend ? '周末休市' : '节假日休市';
                       return (
                         <button
