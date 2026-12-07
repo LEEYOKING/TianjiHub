@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07 16:46:10",
+    "generatedAt": "2026-12-07 18:06:23",
     "tradeDate": "20261207",
     "tradeDateSlash": "26/12/07",
     "nextTradeDate": "2026-12-08",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261207",
     "tradeDateSlash": "26/12/07",
-    "generatedAt": "2026-12-07 16:46",
+    "generatedAt": "2026-12-07 18:06",
     "marketTurnover": 15852.41,
     "turnoverDiff": -4550.72,
     "marketTemperature": {
@@ -15120,6 +15120,147 @@
       }
     },
     {
+      "code": "600410",
+      "name": "华胜天成",
+      "closePrice": 28.49,
+      "changePercent": 3.6,
+      "turnover": 0,
+      "netBuy": 2.66,
+      "buyAmount": 86.06,
+      "sellAmount": 83.4,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 1.44,
+            "sellAmount": 0.0,
+            "netAmount": 1.44
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+            "buyAmount": 1.27,
+            "sellAmount": 0.0,
+            "netAmount": 1.27
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司湛江万豪世家证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 1.53,
+            "netAmount": -1.53
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 1.2,
+            "sellAmount": 2.71,
+            "netAmount": -1.51
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 1.45,
+            "netAmount": -1.45
+          },
+          {
+            "direction": "sell",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 1.37,
+            "sellAmount": 1.46,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 4.66,
+            "sellAmount": 4.03,
+            "netAmount": 0.63
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600410",
+          "name": "华胜天成",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 144000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 127000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国泰海通证券股份有限公司湛江万豪世家证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -153000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -151000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -145000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 63000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
       "code": "000889",
       "name": "中嘉博创",
       "closePrice": 3.72,
@@ -15684,6 +15825,193 @@
         "force_distribution": {
           "散户集中营": 80.0,
           "普通营业部": 20.0
+        }
+      }
+    },
+    {
+      "code": "600280",
+      "name": "中央商场",
+      "closePrice": 3.18,
+      "changePercent": 10.03,
+      "turnover": 0,
+      "netBuy": 1.37,
+      "buyAmount": 4.47,
+      "sellAmount": 3.09,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "中国银河证券股份有限公司大连黄河路证券营业部",
+            "buyAmount": 0.36,
+            "sellAmount": 0.0,
+            "netAmount": 0.36
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "buyAmount": 0.21,
+            "sellAmount": 0.0,
+            "netAmount": 0.21
+          },
+          {
+            "direction": "buy",
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "buyAmount": 0.15,
+            "sellAmount": 0.0,
+            "netAmount": 0.15
+          },
+          {
+            "direction": "buy",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          },
+          {
+            "direction": "buy",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.06,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.06,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司昌都两江大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.04,
+            "netAmount": -0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.04,
+            "netAmount": -0.04
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600280",
+          "name": "中央商场",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "中国银河证券股份有限公司大连黄河路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 36000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": 21000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "name": "炒股养家",
+            "type": "一线游资",
+            "style": "情绪博弈",
+            "icon": "🎯",
+            "net_amount": 15000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 12000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 12000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司昌都两江大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 62.5,
+          "一线游资": 37.5
         }
       }
     },
@@ -16381,6 +16709,336 @@
       }
     },
     {
+      "code": "601778",
+      "name": "晶科科技",
+      "closePrice": 2.96,
+      "changePercent": 10.04,
+      "turnover": 0,
+      "netBuy": 1.03,
+      "buyAmount": 1.76,
+      "sellAmount": 0.73,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "buyAmount": 0.61,
+            "sellAmount": 0.0,
+            "netAmount": 0.61
+          },
+          {
+            "direction": "buy",
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "buyAmount": 0.3,
+            "sellAmount": 0.0,
+            "netAmount": 0.3
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司南京金融城证券营业部",
+            "buyAmount": 0.15,
+            "sellAmount": 0.0,
+            "netAmount": 0.15
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.1,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "五矿证券有限公司河南分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.07,
+            "netAmount": -0.07
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.16,
+            "sellAmount": 0.12,
+            "netAmount": 0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.54,
+            "sellAmount": 0.35,
+            "netAmount": 0.19
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "601778",
+          "name": "晶科科技",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "游资接力",
+          "次新博弈"
+        ],
+        "summary_text": "【方新侠】领衔买入 0.61 亿,买方合计 1.06 亿。卖方无知名游资,看次日承接。",
+        "structured_buy_list": [
+          {
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "name": "方新侠",
+            "type": "一线游资",
+            "style": "潜伏锁仓",
+            "icon": "🛡",
+            "net_amount": 61000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 30000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司南京金融城证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 15000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "五矿证券有限公司河南分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -7000000.000000001
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 4000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 19000000.0
+          }
+        ],
+        "force_distribution": {
+          "一线游资": 57.5,
+          "普通营业部": 42.5
+        }
+      }
+    },
+    {
+      "code": "603366",
+      "name": "日出东方",
+      "closePrice": 8.37,
+      "changePercent": -10.0,
+      "turnover": 0,
+      "netBuy": 1.0,
+      "buyAmount": 8.12,
+      "sellAmount": 7.12,
+      "reason": "1家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.09,
+            "sellAmount": 0.0,
+            "netAmount": 0.09
+          },
+          {
+            "direction": "buy",
+            "seat": "平安证券股份有限公司深圳香蜜湖证券营业部",
+            "buyAmount": 0.09,
+            "sellAmount": 0.0,
+            "netAmount": 0.09
+          },
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.09,
+            "sellAmount": 0.0,
+            "netAmount": 0.09
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.24,
+            "netAmount": -0.24
+          },
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.17,
+            "netAmount": -0.17
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.24,
+            "sellAmount": 0.11,
+            "netAmount": 0.13
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603366",
+          "name": "日出东方",
+          "reason": "1家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "name": "拉萨天团-东环",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 10000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 9000000.0
+          },
+          {
+            "seat": "平安证券股份有限公司深圳香蜜湖证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 9000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 9000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -24000000.0
+          },
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -17000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 13000000.0
+          }
+        ],
+        "force_distribution": {
+          "散户集中营": 51.4,
+          "普通营业部": 48.6
+        }
+      }
+    },
+    {
       "code": "300741",
       "name": "华宝股份",
       "closePrice": 19.55,
@@ -16554,6 +17212,113 @@
       }
     },
     {
+      "code": "600715",
+      "name": "文投控股",
+      "closePrice": 2.06,
+      "changePercent": -7.62,
+      "turnover": 0,
+      "netBuy": 0.79,
+      "buyAmount": 41.5,
+      "sellAmount": 40.72,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.76,
+            "sellAmount": 0.89,
+            "netAmount": -0.13
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.98,
+            "sellAmount": 1.05,
+            "netAmount": -0.07
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.48,
+            "sellAmount": 0.43,
+            "netAmount": 0.05
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.44,
+            "sellAmount": 0.38,
+            "netAmount": 0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.83,
+            "sellAmount": 0.64,
+            "netAmount": 0.19
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600715",
+          "name": "文投控股",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "冷门"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [],
+        "structured_sell_list": [
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -13000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -7000000.000000001
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 5000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 6000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 19000000.0
+          }
+        ],
+        "force_distribution": {}
+      }
+    },
+    {
       "code": "300050",
       "name": "世纪鼎利",
       "closePrice": 5.83,
@@ -16702,6 +17467,147 @@
             "style": "中长线价值",
             "icon": "🏛",
             "net_amount": 4000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "603960",
+      "name": "克来机电",
+      "closePrice": 16.52,
+      "changePercent": -9.97,
+      "turnover": 0,
+      "netBuy": 0.73,
+      "buyAmount": 6.91,
+      "sellAmount": 6.18,
+      "reason": "3家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.23,
+            "sellAmount": 0.0,
+            "netAmount": 0.23
+          },
+          {
+            "direction": "buy",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.23,
+            "sellAmount": 0.0,
+            "netAmount": 0.23
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "华鑫证券有限责任公司深圳分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.4,
+            "netAmount": -0.4
+          },
+          {
+            "direction": "sell",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.34,
+            "netAmount": -0.34
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.23,
+            "sellAmount": 0.26,
+            "netAmount": -0.03
+          },
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.36,
+            "sellAmount": 0.33,
+            "netAmount": 0.03
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.34,
+            "sellAmount": 0.31,
+            "netAmount": 0.03
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603960",
+          "name": "克来机电",
+          "reason": "3家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 23000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 23000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "华鑫证券有限责任公司深圳分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -40000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -34000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -3000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 3000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 3000000.0
           }
         ],
         "force_distribution": {
@@ -16896,6 +17802,522 @@
       }
     },
     {
+      "code": "688371",
+      "name": "菲沃泰",
+      "closePrice": 19.39,
+      "changePercent": -16.78,
+      "turnover": 0,
+      "netBuy": 0.71,
+      "buyAmount": 2.21,
+      "sellAmount": 1.5,
+      "reason": "1家机构买卖, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.15,
+            "sellAmount": 0.0,
+            "netAmount": 0.15
+          },
+          {
+            "direction": "buy",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.07,
+            "sellAmount": 0.0,
+            "netAmount": 0.07
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.14,
+            "netAmount": -0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司杭州凤起路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.13,
+            "netAmount": -0.13
+          },
+          {
+            "direction": "sell",
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "buyAmount": 0.08,
+            "sellAmount": 0.09,
+            "netAmount": -0.0
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.16,
+            "sellAmount": 0.09,
+            "netAmount": 0.08
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.39,
+            "sellAmount": 0.27,
+            "netAmount": 0.12
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "688371",
+          "name": "菲沃泰",
+          "reason": "1家机构买卖, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 15000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 7000000.000000001
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -14000000.000000002
+          },
+          {
+            "seat": "中信证券股份有限公司杭州凤起路证券营业部",
+            "name": "杭州系",
+            "type": "一线游资",
+            "style": "题材挖掘",
+            "icon": "🌟",
+            "net_amount": -13000000.0
+          },
+          {
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "name": "中金上海",
+            "type": "一线游资",
+            "style": "机构联动",
+            "icon": "🏦",
+            "net_amount": 0.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 8000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 12000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "603030",
+      "name": "全筑股份",
+      "closePrice": 2.83,
+      "changePercent": -9.58,
+      "turnover": 0,
+      "netBuy": 0.68,
+      "buyAmount": 5.6,
+      "sellAmount": 4.92,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "中国银河证券股份有限公司大连黄河路证券营业部",
+            "buyAmount": 0.4,
+            "sellAmount": 0.0,
+            "netAmount": 0.4
+          },
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          },
+          {
+            "direction": "buy",
+            "seat": "江海证券有限公司哈尔滨松花江街证券营业部",
+            "buyAmount": 0.11,
+            "sellAmount": 0.0,
+            "netAmount": 0.11
+          },
+          {
+            "direction": "buy",
+            "seat": "国元证券股份有限公司江西分公司",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.39,
+            "netAmount": -0.39
+          },
+          {
+            "direction": "sell",
+            "seat": "甬兴证券有限公司宁波和源路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.31,
+            "netAmount": -0.31
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司北京知春路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.24,
+            "netAmount": -0.24
+          },
+          {
+            "direction": "sell",
+            "seat": "华源证券股份有限公司江苏分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.21,
+            "netAmount": -0.21
+          },
+          {
+            "direction": "sell",
+            "seat": "平安证券股份有限公司济南解放路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.12,
+            "netAmount": -0.12
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603030",
+          "name": "全筑股份",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "游资出货",
+          "警惕低开"
+        ],
+        "summary_text": "卖方出现【章盟主】大额出货,买方多为散户集中营接力,警惕 全筑股份 次日低开。",
+        "structured_buy_list": [
+          {
+            "seat": "中国银河证券股份有限公司大连黄河路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 40000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 12000000.0
+          },
+          {
+            "seat": "江海证券有限公司哈尔滨松花江街证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 11000000.0
+          },
+          {
+            "seat": "国元证券股份有限公司江西分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 10000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 10000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": -39000000.0
+          },
+          {
+            "seat": "甬兴证券有限公司宁波和源路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -31000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司北京知春路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -24000000.0
+          },
+          {
+            "seat": "华源证券股份有限公司江苏分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -21000000.0
+          },
+          {
+            "seat": "平安证券股份有限公司济南解放路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -12000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 88.0,
+          "散户集中营": 12.0
+        }
+      }
+    },
+    {
+      "code": "600156",
+      "name": "华升股份",
+      "closePrice": 9.38,
+      "changePercent": 5.28,
+      "turnover": 0,
+      "netBuy": 0.66,
+      "buyAmount": 7.5,
+      "sellAmount": 6.85,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.14,
+            "sellAmount": 0.0,
+            "netAmount": 0.14
+          },
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.08,
+            "sellAmount": 0.0,
+            "netAmount": 0.08
+          },
+          {
+            "direction": "buy",
+            "seat": "平安证券股份有限公司广西分公司",
+            "buyAmount": 0.08,
+            "sellAmount": 0.0,
+            "netAmount": 0.08
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.07,
+            "sellAmount": 0.0,
+            "netAmount": 0.07
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司南京太平南路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.34,
+            "netAmount": -0.34
+          },
+          {
+            "direction": "sell",
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.14,
+            "netAmount": -0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.12,
+            "netAmount": -0.12
+          },
+          {
+            "direction": "sell",
+            "seat": "中泰证券股份有限公司武汉欢乐大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.1,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "浙商证券股份有限公司山东分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600156",
+          "name": "华升股份",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 14000000.000000002
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 12000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 8000000.0
+          },
+          {
+            "seat": "平安证券股份有限公司广西分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 8000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 7000000.000000001
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国泰海通证券股份有限公司南京太平南路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -34000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "name": "炒股养家",
+            "type": "一线游资",
+            "style": "情绪博弈",
+            "icon": "🎯",
+            "net_amount": -14000000.000000002
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -12000000.0
+          },
+          {
+            "seat": "中泰证券股份有限公司武汉欢乐大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "浙商证券股份有限公司山东分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 83.7,
+          "散户集中营": 16.3
+        }
+      }
+    },
+    {
       "code": "300530",
       "name": "领湃科技",
       "closePrice": 19.1,
@@ -17024,6 +18446,132 @@
       }
     },
     {
+      "code": "600120",
+      "name": "浙江东方",
+      "closePrice": 4.76,
+      "changePercent": 3.48,
+      "turnover": 0,
+      "netBuy": 0.49,
+      "buyAmount": 3.68,
+      "sellAmount": 3.19,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "兴业证券股份有限公司莆田湖园路证券营业部",
+            "buyAmount": 0.33,
+            "sellAmount": 0.0,
+            "netAmount": 0.33
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "平安证券股份有限公司浙江分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.32,
+            "netAmount": -0.32
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "buyAmount": 0.98,
+            "sellAmount": 1.01,
+            "netAmount": -0.03
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.8,
+            "sellAmount": 0.82,
+            "netAmount": -0.02
+          },
+          {
+            "direction": "sell",
+            "seat": "中国银河证券股份有限公司广州东风中路证券营业部",
+            "buyAmount": 0.44,
+            "sellAmount": 0.45,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.4,
+            "sellAmount": 0.37,
+            "netAmount": 0.04
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600120",
+          "name": "浙江东方",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "兴业证券股份有限公司莆田湖园路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 33000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "平安证券股份有限公司浙江分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -32000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": -3000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -2000000.0
+          },
+          {
+            "seat": "中国银河证券股份有限公司广州东风中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 4000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
       "code": "002855",
       "name": "捷荣技术",
       "closePrice": 13.11,
@@ -17148,6 +18696,365 @@
         "force_distribution": {
           "一线游资": 71.1,
           "普通营业部": 28.9
+        }
+      }
+    },
+    {
+      "code": "605289",
+      "name": "罗曼股份",
+      "closePrice": 53.91,
+      "changePercent": -8.78,
+      "turnover": 0,
+      "netBuy": 0.39,
+      "buyAmount": 2.19,
+      "sellAmount": 1.8,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.15,
+            "sellAmount": 0.0,
+            "netAmount": 0.15
+          },
+          {
+            "direction": "buy",
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          },
+          {
+            "direction": "buy",
+            "seat": "中信建投证券股份有限公司上海营口路证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          },
+          {
+            "direction": "buy",
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "buyAmount": 0.09,
+            "sellAmount": 0.0,
+            "netAmount": 0.09
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.45,
+            "sellAmount": 0.58,
+            "netAmount": -0.13
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.13,
+            "netAmount": -0.13
+          },
+          {
+            "direction": "sell",
+            "seat": "东吴证券股份有限公司苏州西北街证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "华泰证券股份有限公司总部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.07,
+            "netAmount": -0.07
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "605289",
+          "name": "罗曼股份",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 15000000.0
+          },
+          {
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "name": "中金上海",
+            "type": "一线游资",
+            "style": "机构联动",
+            "icon": "🏦",
+            "net_amount": 12000000.0
+          },
+          {
+            "seat": "中信建投证券股份有限公司上海营口路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 12000000.0
+          },
+          {
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 9000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -13000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -13000000.0
+          },
+          {
+            "seat": "东吴证券股份有限公司苏州西北街证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "华泰证券股份有限公司总部",
+            "name": "华泰总部",
+            "type": "一线游资",
+            "style": "打板",
+            "icon": "⚡",
+            "net_amount": -7000000.000000001
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 75.0,
+          "一线游资": 25.0
+        }
+      }
+    },
+    {
+      "code": "605018",
+      "name": "长华集团",
+      "closePrice": 11.75,
+      "changePercent": -10.03,
+      "turnover": 0,
+      "netBuy": 0.34,
+      "buyAmount": 2.55,
+      "sellAmount": 2.2,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "沪股通专用",
+            "buyAmount": 0.13,
+            "sellAmount": 0.0,
+            "netAmount": 0.13
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          },
+          {
+            "direction": "buy",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.07,
+            "sellAmount": 0.0,
+            "netAmount": 0.07
+          },
+          {
+            "direction": "buy",
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "buyAmount": 0.06,
+            "sellAmount": 0.0,
+            "netAmount": 0.06
+          },
+          {
+            "direction": "buy",
+            "seat": "中泰证券股份有限公司深圳吉祥路证券营业部",
+            "buyAmount": 0.06,
+            "sellAmount": 0.0,
+            "netAmount": 0.06
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "浙商证券股份有限公司乐清千帆东路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.17,
+            "netAmount": -0.17
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.12,
+            "netAmount": -0.12
+          },
+          {
+            "direction": "sell",
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "中泰证券股份有限公司莱芜府前大街证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.07,
+            "netAmount": -0.07
+          },
+          {
+            "direction": "sell",
+            "seat": "平安证券股份有限公司济南解放路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.07,
+            "netAmount": -0.07
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "605018",
+          "name": "长华集团",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "北向买入"
+        ],
+        "summary_text": "北向资金净买入 0.13 亿,外资加仓信号明显。",
+        "structured_buy_list": [
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 13000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 10000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 7000000.000000001
+          },
+          {
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 6000000.0
+          },
+          {
+            "seat": "中泰证券股份有限公司深圳吉祥路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 6000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "浙商证券股份有限公司乐清千帆东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -17000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -12000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "中泰证券股份有限公司莱芜府前大街证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -7000000.000000001
+          },
+          {
+            "seat": "平安证券股份有限公司济南解放路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -7000000.000000001
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 69.0,
+          "外资": 31.0
         }
       }
     },
@@ -17294,6 +19201,149 @@
       }
     },
     {
+      "code": "600235",
+      "name": "民丰特纸",
+      "closePrice": 5.67,
+      "changePercent": 10.1,
+      "turnover": 0,
+      "netBuy": 0.28,
+      "buyAmount": 0.7,
+      "sellAmount": 0.42,
+      "reason": "2家机构买入, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "buyAmount": 0.29,
+            "sellAmount": 0.0,
+            "netAmount": 0.29
+          },
+          {
+            "direction": "buy",
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "buyAmount": 0.14,
+            "sellAmount": 0.0,
+            "netAmount": 0.14
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "东北证券股份有限公司珲春证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "东方证券股份有限公司上海浦东新区源深路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "申万宏源证券有限公司上海浦东新区陆家嘴环路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.05,
+            "netAmount": -0.05
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.07,
+            "sellAmount": 0.06,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.2,
+            "sellAmount": 0.14,
+            "netAmount": 0.06
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600235",
+          "name": "民丰特纸",
+          "reason": "2家机构买入, 成功率"
+        },
+        "tags": [
+          "游资接力",
+          "次新博弈"
+        ],
+        "summary_text": "【方新侠】领衔买入 0.29 亿,买方合计 0.43 亿。卖方无知名游资,看次日承接。",
+        "structured_buy_list": [
+          {
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "name": "方新侠",
+            "type": "一线游资",
+            "style": "潜伏锁仓",
+            "icon": "🛡",
+            "net_amount": 28999999.999999996
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 14000000.000000002
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "东北证券股份有限公司珲春证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "东方证券股份有限公司上海浦东新区源深路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "申万宏源证券有限公司上海浦东新区陆家嘴环路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -5000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": 6000000.0
+          }
+        ],
+        "force_distribution": {
+          "一线游资": 67.4,
+          "普通营业部": 32.6
+        }
+      }
+    },
+    {
       "code": "300946",
       "name": "恒而达",
       "closePrice": 38.87,
@@ -17418,6 +19468,192 @@
         "force_distribution": {
           "普通营业部": 55.9,
           "一线游资": 44.1
+        }
+      }
+    },
+    {
+      "code": "603038",
+      "name": "华立股份",
+      "closePrice": 14.37,
+      "changePercent": 10.03,
+      "turnover": 0,
+      "netBuy": 0.22,
+      "buyAmount": 0.64,
+      "sellAmount": 0.42,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司广州珠江新城证券营业部",
+            "buyAmount": 0.42,
+            "sellAmount": 0.0,
+            "netAmount": 0.42
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海闵行区号文路证券营业部",
+            "buyAmount": 0.07,
+            "sellAmount": 0.0,
+            "netAmount": 0.07
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司镇江长江路证券营业部",
+            "buyAmount": 0.07,
+            "sellAmount": 0.0,
+            "netAmount": 0.07
+          },
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司厦门湖滨北路证券营业部",
+            "buyAmount": 0.05,
+            "sellAmount": 0.0,
+            "netAmount": 0.05
+          },
+          {
+            "direction": "buy",
+            "seat": "东莞证券股份有限公司西安唐延路证券营业部",
+            "buyAmount": 0.04,
+            "sellAmount": 0.0,
+            "netAmount": 0.04
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.1,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "江海证券有限公司上海万航渡路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.08,
+            "netAmount": -0.08
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.08,
+            "netAmount": -0.08
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.07,
+            "netAmount": -0.07
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司北京分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.05,
+            "netAmount": -0.05
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603038",
+          "name": "华立股份",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司广州珠江新城证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 42000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海闵行区号文路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 7000000.000000001
+          },
+          {
+            "seat": "国泰海通证券股份有限公司镇江长江路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 7000000.000000001
+          },
+          {
+            "seat": "国信证券股份有限公司厦门湖滨北路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 5000000.0
+          },
+          {
+            "seat": "东莞证券股份有限公司西安唐延路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 4000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "江海证券有限公司上海万航渡路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -8000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -8000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -7000000.000000001
+          },
+          {
+            "seat": "中信证券股份有限公司北京分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -5000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
         }
       }
     },
@@ -17610,6 +19846,522 @@
       }
     },
     {
+      "code": "603838",
+      "name": "四通股份",
+      "closePrice": 14.15,
+      "changePercent": 10.03,
+      "turnover": 0,
+      "netBuy": 0.09,
+      "buyAmount": 0.13,
+      "sellAmount": 0.04,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "华泰证券股份有限公司杭州学院路证券营业部",
+            "buyAmount": 0.08,
+            "sellAmount": 0.0,
+            "netAmount": 0.08
+          },
+          {
+            "direction": "buy",
+            "seat": "德邦证券股份有限公司上海乍浦路证券营业部",
+            "buyAmount": 0.03,
+            "sellAmount": 0.0,
+            "netAmount": 0.03
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司重庆解放碑证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司广州黄埔大道证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司成都龙腾东路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.0,
+            "netAmount": 0.0
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司广州兴民路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.02,
+            "netAmount": -0.02
+          },
+          {
+            "direction": "sell",
+            "seat": "国盛证券股份有限公司湖南分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "中国银河证券股份有限公司总部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司佛山南海锦园路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.0,
+            "netAmount": -0.0
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.0,
+            "netAmount": -0.0
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603838",
+          "name": "四通股份",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "游资接力",
+          "次新博弈"
+        ],
+        "summary_text": "【杭州系】领衔买入 0.08 亿,买方合计 0.13 亿。卖方无知名游资,看次日承接。",
+        "structured_buy_list": [
+          {
+            "seat": "华泰证券股份有限公司杭州学院路证券营业部",
+            "name": "杭州系",
+            "type": "一线游资",
+            "style": "题材挖掘",
+            "icon": "🌟",
+            "net_amount": 8000000.0
+          },
+          {
+            "seat": "德邦证券股份有限公司上海乍浦路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 3000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司重庆解放碑证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司广州黄埔大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司成都龙腾东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国泰海通证券股份有限公司广州兴民路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -2000000.0
+          },
+          {
+            "seat": "国盛证券股份有限公司湖南分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "中国银河证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司佛山南海锦园路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          }
+        ],
+        "force_distribution": {
+          "一线游资": 61.5,
+          "普通营业部": 38.5
+        }
+      }
+    },
+    {
+      "code": "600053",
+      "name": "*ST九鼎",
+      "closePrice": 6.33,
+      "changePercent": 10.09,
+      "turnover": 0,
+      "netBuy": -0.01,
+      "buyAmount": 0.12,
+      "sellAmount": 0.12,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "长城证券股份有限公司南宁民族大道证券营业部",
+            "buyAmount": 0.03,
+            "sellAmount": 0.0,
+            "netAmount": 0.03
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上虞市民大道证券营业部",
+            "buyAmount": 0.02,
+            "sellAmount": 0.0,
+            "netAmount": 0.02
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司重庆解放碑证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "华泰证券股份有限公司江西分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.02,
+            "netAmount": -0.02
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.04,
+            "sellAmount": 0.06,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.04,
+            "sellAmount": 0.04,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "广发证券股份有限公司广州康王中路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "华金证券股份有限公司安徽分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "buyAmount": 0.02,
+            "sellAmount": 0.02,
+            "netAmount": 0.0
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600053",
+          "name": "*ST九鼎",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "长城证券股份有限公司南宁民族大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 3000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上虞市民大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 2000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司重庆解放碑证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "华泰证券股份有限公司江西分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -2000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "广发证券股份有限公司广州康王中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "华金证券股份有限公司安徽分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "603359",
+      "name": "*ST东珠",
+      "closePrice": 0.83,
+      "changePercent": -9.78,
+      "turnover": 0,
+      "netBuy": -0.02,
+      "buyAmount": 0.19,
+      "sellAmount": 0.22,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "广发证券股份有限公司南京泰山路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "华泰证券股份有限公司上海徐汇区龙启路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.02,
+            "netAmount": -0.02
+          },
+          {
+            "direction": "sell",
+            "seat": "华福证券股份有限公司青岛长江中路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "华泰证券股份有限公司南京民智路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.01,
+            "netAmount": -0.0
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.01,
+            "netAmount": -0.0
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603359",
+          "name": "*ST东珠",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "广发证券股份有限公司南京泰山路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 1000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "华泰证券股份有限公司上海徐汇区龙启路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -2000000.0
+          },
+          {
+            "seat": "华福证券股份有限公司青岛长江中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "华泰证券股份有限公司南京民智路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+            "name": "拉萨天团-2",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 0.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 66.7,
+          "散户集中营": 33.3
+        }
+      }
+    },
+    {
       "code": "002872",
       "name": "天圣制药",
       "closePrice": 6.8,
@@ -17762,6 +20514,148 @@
         ],
         "force_distribution": {
           "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "600180",
+      "name": "*ST瑞茂",
+      "closePrice": 0.96,
+      "changePercent": 7.87,
+      "turnover": 0,
+      "netBuy": -0.05,
+      "buyAmount": 0.39,
+      "sellAmount": 0.44,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "长江证券股份有限公司武汉友谊大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司林芝广州大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.01,
+            "netAmount": -0.0
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.01,
+            "netAmount": 0.0
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600180",
+          "name": "*ST瑞茂",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "name": "拉萨天团-东环",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 1000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "长江证券股份有限公司武汉友谊大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司林芝广州大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 0.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 50.0,
+          "散户集中营": 50.0
         }
       }
     },
@@ -17953,6 +20847,179 @@
       }
     },
     {
+      "code": "603151",
+      "name": "邦基科技",
+      "closePrice": 19.76,
+      "changePercent": 9.05,
+      "turnover": 0,
+      "netBuy": -0.07,
+      "buyAmount": 2.02,
+      "sellAmount": 2.09,
+      "reason": "5家机构买入, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "机构专用",
+            "buyAmount": 0.24,
+            "sellAmount": 0.0,
+            "netAmount": 0.24
+          },
+          {
+            "direction": "buy",
+            "seat": "国盛证券股份有限公司合肥徽州大道证券营业部",
+            "buyAmount": 0.2,
+            "sellAmount": 0.0,
+            "netAmount": 0.2
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.14,
+            "sellAmount": 0.0,
+            "netAmount": 0.14
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "招商证券股份有限公司青岛金家岭金融区证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.77,
+            "netAmount": -0.77
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.09,
+            "netAmount": -0.09
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券(山东)有限责任公司青岛海口路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.06,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.04,
+            "netAmount": -0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.06,
+            "netAmount": 0.05
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603151",
+          "name": "邦基科技",
+          "reason": "5家机构买入, 成功率"
+        },
+        "tags": [
+          "游资接力",
+          "次新博弈"
+        ],
+        "summary_text": "【机构资金】领衔买入 0.24 亿,买方合计 0.70 亿。卖方无知名游资,看次日承接。",
+        "structured_buy_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": 24000000.0
+          },
+          {
+            "seat": "国盛证券股份有限公司合肥徽州大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 20000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 14000000.000000002
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 12000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "招商证券股份有限公司青岛金家岭金融区证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -77000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -9000000.0
+          },
+          {
+            "seat": "中信证券(山东)有限责任公司青岛海口路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 5000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 65.7,
+          "机构": 34.3
+        }
+      }
+    },
+    {
       "code": "301061",
       "name": "匠心家居",
       "closePrice": 51.6,
@@ -18041,6 +21108,416 @@
             "style": "配置型",
             "icon": "🌐",
             "net_amount": 16000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "603377",
+      "name": "ST东时",
+      "closePrice": 2.91,
+      "changePercent": 5.05,
+      "turnover": 0,
+      "netBuy": -0.1,
+      "buyAmount": 0.11,
+      "sellAmount": 0.22,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "浙商证券股份有限公司泉州东海大街证券营业部",
+            "buyAmount": 0.03,
+            "sellAmount": 0.0,
+            "netAmount": 0.03
+          },
+          {
+            "direction": "buy",
+            "seat": "中信建投证券股份有限公司北京海淀分公司",
+            "buyAmount": 0.02,
+            "sellAmount": 0.0,
+            "netAmount": 0.02
+          },
+          {
+            "direction": "buy",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.02,
+            "sellAmount": 0.0,
+            "netAmount": 0.02
+          },
+          {
+            "direction": "buy",
+            "seat": "第一创业证券股份有限公司北京朝阳证券营业部",
+            "buyAmount": 0.02,
+            "sellAmount": 0.0,
+            "netAmount": 0.02
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "东方证券股份有限公司北京安立路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.1,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "国金证券股份有限公司上海奉贤区金碧路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.04,
+            "netAmount": -0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司北京三元桥证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.03,
+            "netAmount": -0.03
+          },
+          {
+            "direction": "sell",
+            "seat": "第一创业证券股份有限公司北京和平里证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.03,
+            "netAmount": -0.03
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.03,
+            "sellAmount": 0.02,
+            "netAmount": 0.01
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603377",
+          "name": "ST东时",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "浙商证券股份有限公司泉州东海大街证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 3000000.0
+          },
+          {
+            "seat": "中信建投证券股份有限公司北京海淀分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 2000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 2000000.0
+          },
+          {
+            "seat": "第一创业证券股份有限公司北京朝阳证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 2000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "东方证券股份有限公司北京安立路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "国金证券股份有限公司上海奉贤区金碧路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司北京三元桥证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -3000000.0
+          },
+          {
+            "seat": "第一创业证券股份有限公司北京和平里证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -3000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 1000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "688502",
+      "name": "茂莱光学",
+      "closePrice": 453.0,
+      "changePercent": -18.96,
+      "turnover": 0,
+      "netBuy": -0.11,
+      "buyAmount": 4.68,
+      "sellAmount": 4.79,
+      "reason": "4家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "buyAmount": 0.96,
+            "sellAmount": 0.0,
+            "netAmount": 0.96
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.62,
+            "sellAmount": 0.0,
+            "netAmount": 0.62
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+            "buyAmount": 0.56,
+            "sellAmount": 0.0,
+            "netAmount": 0.56
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.73,
+            "sellAmount": 3.39,
+            "netAmount": -2.66
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 1.81,
+            "sellAmount": 1.4,
+            "netAmount": 0.41
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "688502",
+          "name": "茂莱光学",
+          "reason": "4家机构卖出, 成功率"
+        },
+        "tags": [
+          "游资接力",
+          "次新博弈"
+        ],
+        "summary_text": "【中金上海】领衔买入 0.96 亿,买方合计 2.14 亿。卖方无知名游资,看次日承接。",
+        "structured_buy_list": [
+          {
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "name": "中金上海",
+            "type": "一线游资",
+            "style": "机构联动",
+            "icon": "🏦",
+            "net_amount": 96000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 62000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海静安区新闸路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 56000000.00000001
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -266000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 41000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 55.1,
+          "一线游资": 44.9
+        }
+      }
+    },
+    {
+      "code": "603919",
+      "name": "金徽酒",
+      "closePrice": 18.92,
+      "changePercent": 10.0,
+      "turnover": 0,
+      "netBuy": -0.12,
+      "buyAmount": 1.69,
+      "sellAmount": 1.81,
+      "reason": "1家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "长城证券股份有限公司西北分公司",
+            "buyAmount": 0.31,
+            "sellAmount": 0.0,
+            "netAmount": 0.31
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.37,
+            "netAmount": -0.37
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.42,
+            "sellAmount": 0.47,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "buyAmount": 0.26,
+            "sellAmount": 0.28,
+            "netAmount": -0.02
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司连云港巨龙南路证券营业部",
+            "buyAmount": 0.21,
+            "sellAmount": 0.22,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.5,
+            "sellAmount": 0.48,
+            "netAmount": 0.03
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603919",
+          "name": "金徽酒",
+          "reason": "1家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "长城证券股份有限公司西北分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 31000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -37000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "name": "方新侠",
+            "type": "一线游资",
+            "style": "潜伏锁仓",
+            "icon": "🛡",
+            "net_amount": -2000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司连云港巨龙南路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 3000000.0
           }
         ],
         "force_distribution": {
@@ -18156,6 +21633,304 @@
         ],
         "force_distribution": {
           "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "600825",
+      "name": "新华传媒",
+      "closePrice": 9.4,
+      "changePercent": -5.91,
+      "turnover": 0,
+      "netBuy": -0.22,
+      "buyAmount": 5.5,
+      "sellAmount": 5.71,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "华福证券股份有限公司连江丹凤东路证券营业部",
+            "buyAmount": 0.58,
+            "sellAmount": 0.0,
+            "netAmount": 0.58
+          },
+          {
+            "direction": "buy",
+            "seat": "华泰证券股份有限公司郑州经三路证券营业部",
+            "buyAmount": 0.5,
+            "sellAmount": 0.0,
+            "netAmount": 0.5
+          },
+          {
+            "direction": "buy",
+            "seat": "招商证券股份有限公司青岛五四广场证券营业部",
+            "buyAmount": 0.38,
+            "sellAmount": 0.0,
+            "netAmount": 0.38
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "东莞证券股份有限公司南京分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.69,
+            "netAmount": -0.69
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司北京中关村南大街证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.42,
+            "netAmount": -0.42
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.4,
+            "netAmount": -0.4
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 1.28,
+            "sellAmount": 0.98,
+            "netAmount": 0.29
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.86,
+            "sellAmount": 0.53,
+            "netAmount": 0.33
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600825",
+          "name": "新华传媒",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "华福证券股份有限公司连江丹凤东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 57999999.99999999
+          },
+          {
+            "seat": "华泰证券股份有限公司郑州经三路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 50000000.0
+          },
+          {
+            "seat": "招商证券股份有限公司青岛五四广场证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 38000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "东莞证券股份有限公司南京分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -69000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司北京中关村南大街证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -42000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -40000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 28999999.999999996
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 33000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "600467",
+      "name": "好当家",
+      "closePrice": 2.98,
+      "changePercent": -9.97,
+      "turnover": 0,
+      "netBuy": -0.24,
+      "buyAmount": 17.66,
+      "sellAmount": 17.9,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "华泰证券股份有限公司长沙湘江中路证券营业部",
+            "buyAmount": 0.69,
+            "sellAmount": 0.0,
+            "netAmount": 0.69
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.33,
+            "sellAmount": 0.0,
+            "netAmount": 0.33
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "金融街证券股份有限公司上海浦东新区成山路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.67,
+            "netAmount": -0.67
+          },
+          {
+            "direction": "sell",
+            "seat": "东莞证券股份有限公司南京分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.4,
+            "netAmount": -0.4
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.33,
+            "sellAmount": 0.38,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.65,
+            "sellAmount": 0.7,
+            "netAmount": -0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.39,
+            "sellAmount": 0.34,
+            "netAmount": 0.05
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600467",
+          "name": "好当家",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "华泰证券股份有限公司长沙湘江中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 69000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 33000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "金融街证券股份有限公司上海浦东新区成山路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -67000000.00000001
+          },
+          {
+            "seat": "东莞证券股份有限公司南京分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -40000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 5000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 67.6,
+          "散户集中营": 32.4
         }
       }
     },
@@ -18486,6 +22261,1416 @@
           "普通营业部": 57.9,
           "散户集中营": 34.2,
           "一线游资": 7.9
+        }
+      }
+    },
+    {
+      "code": "688081",
+      "name": "兴图新科",
+      "closePrice": 28.52,
+      "changePercent": 13.08,
+      "turnover": 0,
+      "netBuy": -0.32,
+      "buyAmount": 0.82,
+      "sellAmount": 1.14,
+      "reason": "2家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.06,
+            "sellAmount": 0.0,
+            "netAmount": 0.06
+          },
+          {
+            "direction": "buy",
+            "seat": "浙商证券股份有限公司上海第一分公司",
+            "buyAmount": 0.05,
+            "sellAmount": 0.0,
+            "netAmount": 0.05
+          },
+          {
+            "direction": "buy",
+            "seat": "中国银河证券股份有限公司芜湖利民西路证券营业部",
+            "buyAmount": 0.04,
+            "sellAmount": 0.0,
+            "netAmount": 0.04
+          },
+          {
+            "direction": "buy",
+            "seat": "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部",
+            "buyAmount": 0.04,
+            "sellAmount": 0.0,
+            "netAmount": 0.04
+          },
+          {
+            "direction": "buy",
+            "seat": "麦高证券有限责任公司北京分公司",
+            "buyAmount": 0.04,
+            "sellAmount": 0.0,
+            "netAmount": 0.04
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.22,
+            "netAmount": -0.22
+          },
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.18,
+            "netAmount": -0.18
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司杭州凤起路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.14,
+            "netAmount": -0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "华泰证券股份有限公司总部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.07,
+            "netAmount": -0.07
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "688081",
+          "name": "兴图新科",
+          "reason": "2家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 6000000.0
+          },
+          {
+            "seat": "浙商证券股份有限公司上海第一分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 5000000.0
+          },
+          {
+            "seat": "中国银河证券股份有限公司芜湖利民西路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 4000000.0
+          },
+          {
+            "seat": "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 4000000.0
+          },
+          {
+            "seat": "麦高证券有限责任公司北京分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 4000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "name": "方新侠",
+            "type": "一线游资",
+            "style": "潜伏锁仓",
+            "icon": "🛡",
+            "net_amount": -22000000.0
+          },
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -18000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司杭州凤起路证券营业部",
+            "name": "杭州系",
+            "type": "一线游资",
+            "style": "题材挖掘",
+            "icon": "🌟",
+            "net_amount": -14000000.000000002
+          },
+          {
+            "seat": "华泰证券股份有限公司总部",
+            "name": "华泰总部",
+            "type": "一线游资",
+            "style": "打板",
+            "icon": "⚡",
+            "net_amount": -7000000.000000001
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "603169",
+      "name": "兰石重装",
+      "closePrice": 5.5,
+      "changePercent": -3.51,
+      "turnover": 0,
+      "netBuy": -0.41,
+      "buyAmount": 1.55,
+      "sellAmount": 1.96,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "华泰证券股份有限公司总部",
+            "buyAmount": 0.09,
+            "sellAmount": 0.0,
+            "netAmount": 0.09
+          },
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.08,
+            "sellAmount": 0.0,
+            "netAmount": 0.08
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.08,
+            "sellAmount": 0.0,
+            "netAmount": 0.08
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国新证券股份有限公司北京分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.23,
+            "netAmount": -0.23
+          },
+          {
+            "direction": "sell",
+            "seat": "中国中金财富证券有限公司南昌红谷中大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.12,
+            "netAmount": -0.12
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司杭州延安路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.12,
+            "netAmount": -0.12
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.29,
+            "sellAmount": 0.34,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.15,
+            "netAmount": -0.04
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603169",
+          "name": "兰石重装",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "华泰证券股份有限公司总部",
+            "name": "华泰总部",
+            "type": "一线游资",
+            "style": "打板",
+            "icon": "⚡",
+            "net_amount": 9000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 8000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 8000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国新证券股份有限公司北京分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -23000000.0
+          },
+          {
+            "seat": "中国中金财富证券有限公司南昌红谷中大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -12000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司杭州延安路证券营业部",
+            "name": "杭州系",
+            "type": "一线游资",
+            "style": "题材挖掘",
+            "icon": "🌟",
+            "net_amount": -12000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          }
+        ],
+        "force_distribution": {
+          "一线游资": 36.0,
+          "普通营业部": 32.0,
+          "散户集中营": 32.0
+        }
+      }
+    },
+    {
+      "code": "600127",
+      "name": "金健米业",
+      "closePrice": 8.59,
+      "changePercent": -9.29,
+      "turnover": 0,
+      "netBuy": -0.42,
+      "buyAmount": 28.98,
+      "sellAmount": 29.4,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.25,
+            "sellAmount": 0.0,
+            "netAmount": 0.25
+          },
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.19,
+            "sellAmount": 0.0,
+            "netAmount": 0.19
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.34,
+            "sellAmount": 0.65,
+            "netAmount": -0.31
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司成都天府大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.31,
+            "netAmount": -0.31
+          },
+          {
+            "direction": "sell",
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.26,
+            "netAmount": -0.26
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.67,
+            "sellAmount": 0.8,
+            "netAmount": -0.13
+          },
+          {
+            "direction": "sell",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.38,
+            "sellAmount": 0.27,
+            "netAmount": 0.11
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600127",
+          "name": "金健米业",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 25000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 19000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -31000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司成都天府大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -31000000.0
+          },
+          {
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "name": "中金上海",
+            "type": "一线游资",
+            "style": "机构联动",
+            "icon": "🏦",
+            "net_amount": -26000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -13000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 11000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "688828",
+      "name": "国仪公司",
+      "closePrice": 63.26,
+      "changePercent": -16.22,
+      "turnover": 0,
+      "netBuy": -0.42,
+      "buyAmount": 3.27,
+      "sellAmount": 3.69,
+      "reason": "3家机构买卖, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "buyAmount": 0.13,
+            "sellAmount": 0.0,
+            "netAmount": 0.13
+          },
+          {
+            "direction": "buy",
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          },
+          {
+            "direction": "buy",
+            "seat": "方正证券股份有限公司温州小南路证券营业部",
+            "buyAmount": 0.11,
+            "sellAmount": 0.0,
+            "netAmount": 0.11
+          },
+          {
+            "direction": "buy",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.11,
+            "sellAmount": 0.0,
+            "netAmount": 0.11
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "招商证券股份有限公司北京建国路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.12,
+            "netAmount": -0.12
+          },
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.11,
+            "netAmount": -0.11
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.1,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.1,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.23,
+            "sellAmount": 0.09,
+            "netAmount": 0.14
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "688828",
+          "name": "国仪公司",
+          "reason": "3家机构买卖, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "瑞银证券有限责任公司上海花园石桥路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 13000000.0
+          },
+          {
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "name": "中金上海",
+            "type": "一线游资",
+            "style": "机构联动",
+            "icon": "🏦",
+            "net_amount": 12000000.0
+          },
+          {
+            "seat": "方正证券股份有限公司温州小南路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 11000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 11000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "招商证券股份有限公司北京建国路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -12000000.0
+          },
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -11000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "name": "炒股养家",
+            "type": "一线游资",
+            "style": "情绪博弈",
+            "icon": "🎯",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 14000000.000000002
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 74.5,
+          "一线游资": 25.5
+        }
+      }
+    },
+    {
+      "code": "600381",
+      "name": "青海春天",
+      "closePrice": 5.89,
+      "changePercent": 8.47,
+      "turnover": 0,
+      "netBuy": -0.45,
+      "buyAmount": 1.3,
+      "sellAmount": 1.75,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司南昌八一大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.14,
+            "netAmount": -0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.11,
+            "sellAmount": 0.16,
+            "netAmount": -0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.08,
+            "sellAmount": 0.09,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.16,
+            "sellAmount": 0.15,
+            "netAmount": 0.0
+          },
+          {
+            "direction": "sell",
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "buyAmount": 0.42,
+            "sellAmount": 0.41,
+            "netAmount": 0.01
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600381",
+          "name": "青海春天",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+            "name": "拉萨天团",
+            "type": "散户集中营",
+            "style": "高频量化",
+            "icon": "👥",
+            "net_amount": 10000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国信证券股份有限公司南昌八一大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -14000000.000000002
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          },
+          {
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "name": "方新侠",
+            "type": "一线游资",
+            "style": "潜伏锁仓",
+            "icon": "🛡",
+            "net_amount": 1000000.0
+          }
+        ],
+        "force_distribution": {
+          "散户集中营": 100.0
+        }
+      }
+    },
+    {
+      "code": "603324",
+      "name": "盛剑科技",
+      "closePrice": 28.5,
+      "changePercent": -10.01,
+      "turnover": 0,
+      "netBuy": -0.46,
+      "buyAmount": 4.66,
+      "sellAmount": 5.12,
+      "reason": "4家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+            "buyAmount": 0.4,
+            "sellAmount": 0.0,
+            "netAmount": 0.4
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司昌都两江大道证券营业部",
+            "buyAmount": 0.24,
+            "sellAmount": 0.0,
+            "netAmount": 0.24
+          },
+          {
+            "direction": "buy",
+            "seat": "中国银河证券股份有限公司厦门嘉禾路证券营业部",
+            "buyAmount": 0.05,
+            "sellAmount": 0.0,
+            "netAmount": 0.05
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.05,
+            "sellAmount": 0.0,
+            "netAmount": 0.05
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.25,
+            "netAmount": -0.25
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨东环路第一证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.2,
+            "netAmount": -0.2
+          },
+          {
+            "direction": "sell",
+            "seat": "金融街证券股份有限公司浙江分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.06,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司杭州新城路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.05,
+            "netAmount": -0.05
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.27,
+            "sellAmount": 0.28,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.42,
+            "sellAmount": 0.38,
+            "netAmount": 0.03
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.34,
+            "sellAmount": 0.22,
+            "netAmount": 0.12
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603324",
+          "name": "盛剑科技",
+          "reason": "4家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第二证券营业部",
+            "name": "拉萨天团-2",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 40000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司昌都两江大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 24000000.0
+          },
+          {
+            "seat": "中国银河证券股份有限公司厦门嘉禾路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 5000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 5000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "name": "拉萨天团-东环",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -25000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨东环路第一证券营业部",
+            "name": "拉萨天团-东环",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -20000000.0
+          },
+          {
+            "seat": "金融街证券股份有限公司浙江分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司杭州新城路证券营业部",
+            "name": "杭州系",
+            "type": "一线游资",
+            "style": "题材挖掘",
+            "icon": "🌟",
+            "net_amount": -5000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 3000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 12000000.0
+          }
+        ],
+        "force_distribution": {
+          "散户集中营": 60.8,
+          "普通营业部": 39.2
+        }
+      }
+    },
+    {
+      "code": "603708",
+      "name": "家家悦",
+      "closePrice": 11.06,
+      "changePercent": 10.05,
+      "turnover": 0,
+      "netBuy": -0.48,
+      "buyAmount": 1.44,
+      "sellAmount": 1.92,
+      "reason": "2家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司海口国贸大道证券营业部",
+            "buyAmount": 0.17,
+            "sellAmount": 0.0,
+            "netAmount": 0.17
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "buyAmount": 0.11,
+            "sellAmount": 0.0,
+            "netAmount": 0.11
+          },
+          {
+            "direction": "buy",
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.06,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "华泰证券股份有限公司宜昌西陵一路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.06,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "华西证券股份有限公司合肥长江西路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.06,
+            "netAmount": -0.06
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.09,
+            "netAmount": 0.03
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.22,
+            "sellAmount": 0.06,
+            "netAmount": 0.16
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603708",
+          "name": "家家悦",
+          "reason": "2家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司海口国贸大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 17000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 11000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "name": "炒股养家",
+            "type": "一线游资",
+            "style": "情绪博弈",
+            "icon": "🎯",
+            "net_amount": 10000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "华泰证券股份有限公司宜昌西陵一路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "华西证券股份有限公司合肥长江西路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -6000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": 3000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 16000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 73.7,
+          "一线游资": 26.3
+        }
+      }
+    },
+    {
+      "code": "600059",
+      "name": "古越龙山",
+      "closePrice": 8.64,
+      "changePercent": 10.06,
+      "turnover": 0,
+      "netBuy": -0.52,
+      "buyAmount": 0.61,
+      "sellAmount": 1.13,
+      "reason": "1家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "buyAmount": 0.17,
+            "sellAmount": 0.0,
+            "netAmount": 0.17
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+            "buyAmount": 0.12,
+            "sellAmount": 0.0,
+            "netAmount": 0.12
+          },
+          {
+            "direction": "buy",
+            "seat": "申万宏源证券有限公司长沙芙蓉中路证券营业部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.1,
+            "sellAmount": 0.37,
+            "netAmount": -0.28
+          },
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.19,
+            "netAmount": -0.19
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.17,
+            "netAmount": -0.17
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.13,
+            "sellAmount": 0.27,
+            "netAmount": -0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.12,
+            "netAmount": -0.12
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600059",
+          "name": "古越龙山",
+          "reason": "1家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司上海普陀区大渡河路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 17000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+            "name": "拉萨天团",
+            "type": "散户集中营",
+            "style": "高频量化",
+            "icon": "👥",
+            "net_amount": 12000000.0
+          },
+          {
+            "seat": "申万宏源证券有限公司长沙芙蓉中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 10000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -28000000.000000004
+          },
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -19000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -17000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -14000000.000000002
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -12000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 69.2,
+          "散户集中营": 30.8
+        }
+      }
+    },
+    {
+      "code": "600722",
+      "name": "金牛化工",
+      "closePrice": 12.87,
+      "changePercent": -10.0,
+      "turnover": 0,
+      "netBuy": -0.61,
+      "buyAmount": 10.84,
+      "sellAmount": 11.45,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.18,
+            "sellAmount": 0.0,
+            "netAmount": 0.18
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.19,
+            "netAmount": -0.19
+          },
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.19,
+            "sellAmount": 0.23,
+            "netAmount": -0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.38,
+            "sellAmount": 0.24,
+            "netAmount": 0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.46,
+            "sellAmount": 0.19,
+            "netAmount": 0.26
+          },
+          {
+            "direction": "sell",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.45,
+            "sellAmount": 0.18,
+            "netAmount": 0.27
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600722",
+          "name": "金牛化工",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 18000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -19000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -4000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 14000000.000000002
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 26000000.0
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 27000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
         }
       }
     },
@@ -18899,6 +24084,148 @@
       }
     },
     {
+      "code": "688059",
+      "name": "华锐精密",
+      "closePrice": 72.44,
+      "changePercent": -20.0,
+      "turnover": 0,
+      "netBuy": -0.77,
+      "buyAmount": 0.87,
+      "sellAmount": 1.64,
+      "reason": "2家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "财信证券股份有限公司绍兴解放大道证券营业部",
+            "buyAmount": 0.36,
+            "sellAmount": 0.0,
+            "netAmount": 0.36
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.16,
+            "sellAmount": 0.0,
+            "netAmount": 0.16
+          },
+          {
+            "direction": "buy",
+            "seat": "中国银河证券股份有限公司台州银座北街证券营业部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.52,
+            "netAmount": -0.52
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.11,
+            "sellAmount": 0.47,
+            "netAmount": -0.36
+          },
+          {
+            "direction": "sell",
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.36,
+            "netAmount": -0.36
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.13,
+            "sellAmount": 0.29,
+            "netAmount": -0.16
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "688059",
+          "name": "华锐精密",
+          "reason": "2家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "财信证券股份有限公司绍兴解放大道证券营业部",
+            "name": "赵老哥",
+            "type": "一线游资",
+            "style": "超短接力",
+            "icon": "⚡",
+            "net_amount": 36000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 16000000.0
+          },
+          {
+            "seat": "中国银河证券股份有限公司台州银座北街证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 10000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -52000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -36000000.0
+          },
+          {
+            "seat": "中国国际金融股份有限公司上海分公司",
+            "name": "中金上海",
+            "type": "一线游资",
+            "style": "机构联动",
+            "icon": "🏦",
+            "net_amount": -36000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -16000000.0
+          }
+        ],
+        "force_distribution": {
+          "一线游资": 58.1,
+          "普通营业部": 41.9
+        }
+      }
+    },
+    {
       "code": "003040",
       "name": "楚天龙",
       "closePrice": 15.22,
@@ -19114,6 +24441,274 @@
             "style": "配置型",
             "icon": "🌐",
             "net_amount": -16000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "600371",
+      "name": "万向德农",
+      "closePrice": 14.02,
+      "changePercent": 5.33,
+      "turnover": 0,
+      "netBuy": -1.84,
+      "buyAmount": 7.82,
+      "sellAmount": 9.67,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "buyAmount": 0.26,
+            "sellAmount": 0.0,
+            "netAmount": 0.26
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.26,
+            "sellAmount": 0.0,
+            "netAmount": 0.26
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.25,
+            "sellAmount": 0.0,
+            "netAmount": 0.25
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 1.53,
+            "netAmount": -1.53
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.55,
+            "sellAmount": 1.12,
+            "netAmount": -0.57
+          },
+          {
+            "direction": "sell",
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.49,
+            "netAmount": -0.49
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司成都天府大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.43,
+            "netAmount": -0.43
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.34,
+            "sellAmount": 0.39,
+            "netAmount": -0.05
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600371",
+          "name": "万向德农",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "游资出货",
+          "警惕低开"
+        ],
+        "summary_text": "卖方出现【方新侠】大额出货,买方多为散户集中营接力,警惕 万向德农 次日低开。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨东环路第二证券营业部",
+            "name": "拉萨天团-东环",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 26000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 26000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 25000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "name": "方新侠",
+            "type": "一线游资",
+            "style": "潜伏锁仓",
+            "icon": "🛡",
+            "net_amount": -153000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -56999999.99999999
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -49000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司成都天府大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -43000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -5000000.0
+          }
+        ],
+        "force_distribution": {
+          "散户集中营": 100.0
+        }
+      }
+    },
+    {
+      "code": "688027",
+      "name": "国盾量子",
+      "closePrice": 361.2,
+      "changePercent": -17.06,
+      "turnover": 0,
+      "netBuy": -1.84,
+      "buyAmount": 9.5,
+      "sellAmount": 11.35,
+      "reason": "4家机构买入, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.47,
+            "sellAmount": 0.0,
+            "netAmount": 0.47
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.31,
+            "sellAmount": 1.42,
+            "netAmount": -1.11
+          },
+          {
+            "direction": "sell",
+            "seat": "华宝证券股份有限公司上海东大名路证券营业部",
+            "buyAmount": 0.26,
+            "sellAmount": 0.45,
+            "netAmount": -0.2
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.55,
+            "sellAmount": 0.71,
+            "netAmount": -0.15
+          },
+          {
+            "direction": "sell",
+            "seat": "信达证券股份有限公司合肥徽州大道证券营业部",
+            "buyAmount": 0.46,
+            "sellAmount": 0.46,
+            "netAmount": -0.0
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "688027",
+          "name": "国盾量子",
+          "reason": "4家机构买入, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 47000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -111000000.00000001
+          },
+          {
+            "seat": "华宝证券股份有限公司上海东大名路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -20000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -15000000.0
+          },
+          {
+            "seat": "信达证券股份有限公司合肥徽州大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
           }
         ],
         "force_distribution": {
@@ -19464,6 +25059,162 @@
           "普通营业部": 100.0
         }
       }
+    },
+    {
+      "code": "603358",
+      "name": "华达科技",
+      "closePrice": 15.62,
+      "changePercent": -10.02,
+      "turnover": 0,
+      "netBuy": -2.83,
+      "buyAmount": 7.51,
+      "sellAmount": 10.34,
+      "reason": "3家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.14,
+            "sellAmount": 0.0,
+            "netAmount": 0.14
+          },
+          {
+            "direction": "buy",
+            "seat": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+            "buyAmount": 0.1,
+            "sellAmount": 0.0,
+            "netAmount": 0.1
+          },
+          {
+            "direction": "buy",
+            "seat": "中信证券(山东)有限责任公司济南分公司",
+            "buyAmount": 0.09,
+            "sellAmount": 0.0,
+            "netAmount": 0.09
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.0,
+            "sellAmount": 0.31,
+            "netAmount": -0.31
+          },
+          {
+            "direction": "sell",
+            "seat": "国元证券股份有限公司浙江分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.3,
+            "netAmount": -0.3
+          },
+          {
+            "direction": "sell",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.11,
+            "netAmount": -0.11
+          },
+          {
+            "direction": "sell",
+            "seat": "沪股通专用",
+            "buyAmount": 0.35,
+            "sellAmount": 0.39,
+            "netAmount": -0.04
+          },
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.11,
+            "sellAmount": 0.07,
+            "netAmount": 0.03
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "603358",
+          "name": "华达科技",
+          "reason": "3家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 14000000.000000002
+          },
+          {
+            "seat": "中信证券股份有限公司深圳深南中路中信大厦证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 10000000.0
+          },
+          {
+            "seat": "中信证券(山东)有限责任公司济南分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 9000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -31000000.0
+          },
+          {
+            "seat": "国元证券股份有限公司浙江分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -30000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -11000000.0
+          },
+          {
+            "seat": "沪股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": -4000000.0
+          },
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 3000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
+        }
+      }
     }
   ],
   "dragonTiger": {
@@ -19471,11 +25222,11 @@
     "tradeDateDash": "2026-12-07",
     "tradeDateSlash": "2026/12/07",
     "publishedAt": "18:00",
-    "count": 36
+    "count": 73
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-07 15:54:31",
+      "generatedAt": "2026-12-07 17:01:00",
       "tradeDate": "20261207",
       "tradeDateSlash": "26/12/07"
     },
