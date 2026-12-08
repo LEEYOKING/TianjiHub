@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-07 21:31:24",
+    "generatedAt": "2026-12-08 07:59:02",
     "tradeDate": "20261207",
     "tradeDateSlash": "26/12/07",
     "nextTradeDate": "2026-12-08",
@@ -5591,11 +5591,11 @@
   "marketOverview": {
     "tradeDate": "20261207",
     "tradeDateSlash": "26/12/07",
-    "generatedAt": "2026-12-07 21:31",
+    "generatedAt": "2026-12-08 07:59",
     "marketTurnover": 15852.41,
     "turnoverDiff": -4550.72,
     "marketTemperature": {
-      "temperature": 50,
+      "temperature": 55,
       "status": "常温震荡",
       "statusDesc": "无明显主线,轮动快",
       "details": {
@@ -5604,17 +5604,17 @@
         "max_boards": 4,
         "broken_rate": "31%",
         "broken_count": 23,
-        "yest_perf": "+1.7%",
-        "yest_perf_value": 1.66,
-        "promote_rate": "19%",
-        "promote_rate_value": 0.18518518518518517,
+        "yest_perf": "+10.8%",
+        "yest_perf_value": 10.79,
+        "promote_rate": "12%",
+        "promote_rate_value": 0.12195121951219512,
         "limit_ratio": "1.2"
       },
       "dimension_scores": {
         "涨跌停对比": 0,
         "连板高度": 5,
         "炸板率": -5,
-        "昨日涨停今日": 5,
+        "昨日涨停今日": 10,
         "晋级率": -5
       }
     },
@@ -7776,7 +7776,7 @@
       "sz128142"
     ],
     "mainCapitalFlow20d": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "total_net_inflow": -239.61,
       "industries": [
         {
@@ -8143,12 +8143,6 @@
     },
     "marginHistory": [
       {
-        "date": "2026-09-04",
-        "margin_balance": 13316.43,
-        "margin_balance_diff": -111.21,
-        "sh_close": 3930.12
-      },
-      {
         "date": "2026-09-07",
         "margin_balance": 13394.47,
         "margin_balance_diff": 78.04,
@@ -8501,6 +8495,12 @@
         "margin_balance": 11456.59,
         "margin_balance_diff": -63.39,
         "sh_close": 3618.69
+      },
+      {
+        "date": "2026-12-07",
+        "margin_balance": 11433.99,
+        "margin_balance_diff": -22.6,
+        "sh_close": 3600.62
       }
     ]
   },
