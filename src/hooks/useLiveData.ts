@@ -178,6 +178,7 @@ export interface LiveSnapshot {
     flat?: number
     limitUp: number
     limitDown: number
+    changeDistribution?: import('../data/live').ChangeDistribution
   } | null
   /** 数据源时间戳 */
   fetchedAt: number
@@ -628,6 +629,10 @@ export function mergeLiveData(data: ReportData, live: LiveSnapshot): ReportData 
       // — 修法:fetchTodaySnapshot 返 flatCount,mergeLiveData 覆盖 baseData
       if (live.today.flat !== undefined && live.today.flat >= 0) {
         next.marketOverview.flatCount = live.today.flat
+      }
+      // 盘中分布图的 11 档分桶也要跟着实时刷新(2026-12-09:柱状图与下方文字数字对不上)
+      if (live.today.changeDistribution) {
+        next.marketOverview.changeDistribution = live.today.changeDistribution
       }
       // 涨跌停 — fetchTodaySnapshot 也带 limitUp/limitDown(同源 sina 9.97% 阈值)
       if (live.today.limitUp !== undefined && live.today.limitUp > 0) {

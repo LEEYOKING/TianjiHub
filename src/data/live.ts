@@ -561,6 +561,8 @@ export async function fetchMarketSummary(stockCodes?: string[]): Promise<{
 
 /** 拉取今日实时数据(用于把 8.6 当日数据 push 到 history 末尾)
  * 返回: { date, volume, up, down, flat, limitUp, limitDown } */
+export type ChangeDistribution = NonNullable<EMMarketStats['changeDistribution']>
+
 export async function fetchTodaySnapshot(stockCodes?: string[]): Promise<{
   date: string
   volume: number
@@ -569,6 +571,9 @@ export async function fetchTodaySnapshot(stockCodes?: string[]): Promise<{
   flat: number // v2.0.7ex:用现价/昨收算的精确平盘数(baseData 277 错算成 98 才对)
   limitUp: number
   limitDown: number
+  // 2026-12-09:盘中分布图不跟着涨跌家数走 —— 之前只更新了 up/down,柱状图一直用
+  // data.json 的收盘分布,盘中看起来和下面的文字数字完全对不上
+  changeDistribution?: ChangeDistribution
 } | null> {
   try {
     // v2.0.7cs:用东八区判断周末(海外 user 浏览器本地时间可能不是北京时间)
@@ -598,6 +603,7 @@ export async function fetchTodaySnapshot(stockCodes?: string[]): Promise<{
       flat: summary.flatCount, // v2.0.7ex
       limitUp: summary.limitUpCount,
       limitDown: summary.limitDownCount,
+      changeDistribution: summary.changeDistribution,
     }
   } catch (e) {
     console.warn('[live] fetchTodaySnapshot 失败:', e)
