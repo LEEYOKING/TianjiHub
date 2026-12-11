@@ -1,0 +1,1 @@
+{"meta":{"schema":"calendar-day-v1","date":"2026-12-11","generatedAt":"2026-12-11 19:30:29","spotSource":"sina","spotCount":5582,"sectorFilter":"成交额 ≥ 5.0 亿","stockFilter":"剔除 ST / 停牌 / 涨跌幅 > 21%（首日·次新）"},"sectors":{"up":[],"down":[]},"stocks":null,"summary":{"up":2919,"down":2478,"flat":182,"limitUp":57,"limitDown":6,"brokenLimit":15,"turnover":17248.39}}
