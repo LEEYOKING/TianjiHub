@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17 21:52:36",
-    "tradeDate": "20261217",
-    "tradeDateSlash": "26/12/17"
+    "generatedAt": "2026-12-18 01:00:33",
+    "tradeDate": "20261218",
+    "tradeDateSlash": "26/12/18"
   },
   "sealCards": [
     {
@@ -729,7 +729,7 @@
   "bigLoser": [],
   "loserChain": [],
   "loserIntersection": [],
-  "prevLimitUpCount": 32,
+  "prevLimitUpCount": 48,
   "systemWarning": false,
   "north": [
     {
