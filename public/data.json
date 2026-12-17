@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18 00:51:47",
+    "generatedAt": "2026-12-18 02:33:34",
     "tradeDate": "20261217",
     "tradeDateSlash": "26/12/17",
     "nextTradeDate": "2026-12-18",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261217",
     "tradeDateSlash": "26/12/17",
-    "generatedAt": "2026-12-18 00:51",
+    "generatedAt": "2026-12-18 02:33",
     "marketTurnover": 13605.67,
     "turnoverDiff": -503.09,
     "marketTemperature": {
@@ -9992,65 +9992,49 @@
   "sectors": [
     {
       "name": "消费电子",
-      "changePercent": 2.46,
+      "changePercent": 2.45,
       "stockCount": 95,
-      "upCount": 77,
-      "downCount": 18,
-      "totalTurnover": 419.26,
-      "netInflow": 7.64,
-      "leaderName": "慧为智能",
-      "leaderChangePercent": 30.0,
-      "leaderCode": "",
+      "upCount": 76,
+      "downCount": 19,
+      "totalTurnover": 419.15,
+      "netInflow": 13.92,
+      "leaderName": "国光电器",
+      "leaderChangePercent": 9.97,
+      "leaderCode": "002045",
       "topStocks": [
-        "慧为智能",
-        "国光电器"
+        "国光电器",
+        "茂硕电源"
       ],
       "limitUpCount": 4
     },
     {
       "name": "通信设备",
-      "changePercent": 1.76,
-      "stockCount": 92,
-      "upCount": 68,
-      "downCount": 24,
-      "totalTurnover": 1049.07,
-      "netInflow": -4.01,
-      "leaderName": "广和通",
-      "leaderChangePercent": 19.99,
-      "leaderCode": "",
+      "changePercent": 1.81,
+      "stockCount": 93,
+      "upCount": 70,
+      "downCount": 23,
+      "totalTurnover": 1048.46,
+      "netInflow": 35.57,
+      "leaderName": "汇源通信",
+      "leaderChangePercent": 9.96,
+      "leaderCode": "000586",
       "topStocks": [
-        "广和通",
-        "汇源通信"
+        "汇源通信",
+        "海能达"
       ],
       "limitUpCount": 5
     },
     {
-      "name": "软件开发",
-      "changePercent": 1.56,
-      "stockCount": 136,
-      "upCount": 103,
-      "downCount": 33,
-      "totalTurnover": 412.23,
-      "netInflow": 1.19,
-      "leaderName": "思特奇",
-      "leaderChangePercent": 20.0,
-      "leaderCode": "",
-      "topStocks": [
-        "思特奇"
-      ],
-      "limitUpCount": 1
-    },
-    {
       "name": "贵金属",
-      "changePercent": 1.48,
+      "changePercent": 1.69,
       "stockCount": 14,
-      "upCount": 12,
-      "downCount": 2,
-      "totalTurnover": 117.91,
-      "netInflow": 16.01,
+      "upCount": 13,
+      "downCount": 1,
+      "totalTurnover": 120.93,
+      "netInflow": 9.24,
       "leaderName": "招金黄金",
       "leaderChangePercent": 3.06,
-      "leaderCode": "",
+      "leaderCode": "000506",
       "topStocks": [
         "招金黄金"
       ],
@@ -10058,17 +10042,65 @@
     },
     {
       "name": "计算机设备",
-      "changePercent": 1.43,
-      "stockCount": 82,
-      "upCount": 66,
-      "downCount": 16,
-      "totalTurnover": 256.5,
-      "netInflow": 4.09,
+      "changePercent": 1.58,
+      "stockCount": 85,
+      "upCount": 68,
+      "downCount": 17,
+      "totalTurnover": 269.17,
+      "netInflow": 0.53,
       "leaderName": "电科网安",
       "leaderChangePercent": 10.02,
-      "leaderCode": "",
+      "leaderCode": "002268",
       "topStocks": [
         "电科网安"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "软件开发",
+      "changePercent": 1.55,
+      "stockCount": 138,
+      "upCount": 105,
+      "downCount": 33,
+      "totalTurnover": 412.44,
+      "netInflow": -1.9,
+      "leaderName": "思特奇",
+      "leaderChangePercent": 20.0,
+      "leaderCode": "300608",
+      "topStocks": [
+        "思特奇"
+      ],
+      "limitUpCount": 1
+    },
+    {
+      "name": "动物保健Ⅱ",
+      "changePercent": 1.5,
+      "stockCount": 10,
+      "upCount": 8,
+      "downCount": 2,
+      "totalTurnover": 7.53,
+      "netInflow": 0.9,
+      "leaderName": "生物股份",
+      "leaderChangePercent": 10.03,
+      "leaderCode": "600201",
+      "topStocks": [
+        "生物股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "金属新材料",
+      "changePercent": 1.43,
+      "stockCount": 34,
+      "upCount": 28,
+      "downCount": 6,
+      "totalTurnover": 68.26,
+      "netInflow": 0.77,
+      "leaderName": "正海磁材",
+      "leaderChangePercent": 10.67,
+      "leaderCode": "300224",
+      "topStocks": [
+        "正海磁材"
       ],
       "limitUpCount": 0
     },
@@ -10079,91 +10111,106 @@
       "upCount": 42,
       "downCount": 11,
       "totalTurnover": 140.59,
-      "netInflow": 1.25,
+      "netInflow": -0.11,
       "leaderName": "诺禾致源",
       "leaderChangePercent": 15.06,
-      "leaderCode": "",
+      "leaderCode": "688315",
       "topStocks": [
         "诺禾致源"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "金属新材料",
-      "changePercent": 1.38,
-      "stockCount": 34,
-      "upCount": 28,
-      "downCount": 6,
-      "totalTurnover": 62.84,
-      "netInflow": 3.36,
-      "leaderName": "正海磁材",
-      "leaderChangePercent": 10.68,
-      "leaderCode": "",
-      "topStocks": [
-        "正海磁材"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "电机",
+      "name": "电机Ⅱ",
       "changePercent": 1.22,
       "stockCount": 26,
       "upCount": 18,
       "downCount": 8,
       "totalTurnover": 98.83,
-      "netInflow": -2.34,
+      "netInflow": 2.58,
       "leaderName": "鸣志电器",
       "leaderChangePercent": 10.01,
-      "leaderCode": "",
+      "leaderCode": "603728",
       "topStocks": [
         "鸣志电器"
       ],
-      "limitUpCount": 0
+      "limitUpCount": 1
     },
     {
       "name": "通信服务",
-      "changePercent": 1.1,
-      "stockCount": 42,
-      "upCount": 27,
+      "changePercent": 1.16,
+      "stockCount": 41,
+      "upCount": 26,
       "downCount": 15,
-      "totalTurnover": 122.97,
-      "netInflow": -3.78,
-      "leaderName": "线上线下",
-      "leaderChangePercent": 12.16,
-      "leaderCode": "",
+      "totalTurnover": 120.44,
+      "netInflow": 2.01,
+      "leaderName": "二六三",
+      "leaderChangePercent": 10.04,
+      "leaderCode": "002467",
       "topStocks": [
-        "线上线下",
         "二六三"
       ],
       "limitUpCount": 1
     },
     {
-      "name": "军工电子",
-      "changePercent": 1.07,
-      "stockCount": 59,
+      "name": "黑色家电",
+      "changePercent": 1.12,
+      "stockCount": 8,
+      "upCount": 5,
+      "downCount": 3,
+      "totalTurnover": 48.56,
+      "netInflow": -0.6,
+      "leaderName": "创维数字",
+      "leaderChangePercent": 6.77,
+      "leaderCode": "000810",
+      "topStocks": [
+        "创维数字"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "照明设备Ⅱ",
+      "changePercent": 1.11,
+      "stockCount": 14,
+      "upCount": 11,
+      "downCount": 3,
+      "totalTurnover": 22.03,
+      "netInflow": 2.81,
+      "leaderName": "海洋王",
+      "leaderChangePercent": 10.02,
+      "leaderCode": "002724",
+      "topStocks": [
+        "海洋王"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "军工电子Ⅱ",
+      "changePercent": 1.1,
+      "stockCount": 58,
       "upCount": 45,
-      "downCount": 14,
-      "totalTurnover": 113.26,
-      "netInflow": -3.53,
+      "downCount": 13,
+      "totalTurnover": 114.58,
+      "netInflow": -2.04,
       "leaderName": "天奥电子",
       "leaderChangePercent": 9.99,
-      "leaderCode": "",
+      "leaderCode": "002935",
       "topStocks": [
         "天奥电子"
       ],
-      "limitUpCount": 1
+      "limitUpCount": 0
     },
     {
       "name": "元件",
-      "changePercent": 1.02,
-      "stockCount": 62,
-      "upCount": 46,
-      "downCount": 16,
-      "totalTurnover": 726.94,
-      "netInflow": 1.72,
+      "changePercent": 1.1,
+      "stockCount": 65,
+      "upCount": 48,
+      "downCount": 17,
+      "totalTurnover": 731.87,
+      "netInflow": 25.65,
       "leaderName": "科翔股份",
       "leaderChangePercent": 10.6,
-      "leaderCode": "",
+      "leaderCode": "300903",
       "topStocks": [
         "科翔股份"
       ],
@@ -10171,144 +10218,175 @@
     },
     {
       "name": "通用设备",
-      "changePercent": 0.98,
-      "stockCount": 243,
-      "upCount": 168,
-      "downCount": 75,
-      "totalTurnover": 563.19,
-      "netInflow": 5.24,
-      "leaderName": "同星科技",
-      "leaderChangePercent": 14.69,
-      "leaderCode": "",
+      "changePercent": 0.92,
+      "stockCount": 244,
+      "upCount": 165,
+      "downCount": 79,
+      "totalTurnover": 557.87,
+      "netInflow": 5.88,
+      "leaderName": "华之杰",
+      "leaderChangePercent": 10.0,
+      "leaderCode": "603400",
       "topStocks": [
-        "同星科技",
         "华之杰"
       ],
       "limitUpCount": 1
     },
     {
-      "name": "黑色家电",
-      "changePercent": 0.97,
-      "stockCount": 9,
-      "upCount": 5,
+      "name": "房地产服务",
+      "changePercent": 0.89,
+      "stockCount": 14,
+      "upCount": 10,
       "downCount": 4,
-      "totalTurnover": 48.96,
-      "netInflow": 3.2,
-      "leaderName": "创维数字",
-      "leaderChangePercent": 6.77,
-      "leaderCode": "",
+      "totalTurnover": 12.12,
+      "netInflow": 0.19,
+      "leaderName": "新大正",
+      "leaderChangePercent": 9.95,
+      "leaderCode": "002968",
       "topStocks": [
-        "创维数字"
+        "新大正"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "航天装备Ⅱ",
+      "changePercent": 0.87,
+      "stockCount": 9,
+      "upCount": 8,
+      "downCount": 1,
+      "totalTurnover": 22.38,
+      "netInflow": 1.16,
+      "leaderName": "电科蓝天",
+      "leaderChangePercent": 2.86,
+      "leaderCode": "688818",
+      "topStocks": [
+        "电科蓝天"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "专业连锁Ⅱ",
+      "changePercent": 0.85,
+      "stockCount": 7,
+      "upCount": 6,
+      "downCount": 1,
+      "totalTurnover": 6.67,
+      "netInflow": 0.18,
+      "leaderName": "博士眼镜",
+      "leaderChangePercent": 3.73,
+      "leaderCode": "300622",
+      "topStocks": [
+        "博士眼镜"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "油气开采Ⅱ",
+      "changePercent": 0.76,
+      "stockCount": 8,
+      "upCount": 5,
+      "downCount": 3,
+      "totalTurnover": 18.29,
+      "netInflow": 0.22,
+      "leaderName": "中曼石油",
+      "leaderChangePercent": 3.45,
+      "leaderCode": "603619",
+      "topStocks": [
+        "中曼石油"
       ],
       "limitUpCount": 0
     },
     {
       "name": "汽车零部件",
-      "changePercent": 0.81,
-      "stockCount": 262,
-      "upCount": 164,
+      "changePercent": 0.73,
+      "stockCount": 263,
+      "upCount": 165,
       "downCount": 98,
-      "totalTurnover": 576.02,
-      "netInflow": -6.33,
-      "leaderName": "博实结",
-      "leaderChangePercent": 10.05,
-      "leaderCode": "",
+      "totalTurnover": 569.25,
+      "netInflow": 2.02,
+      "leaderName": "秦安股份",
+      "leaderChangePercent": 10.01,
+      "leaderCode": "603758",
       "topStocks": [
-        "博实结"
+        "秦安股份"
       ],
       "limitUpCount": 0
     },
     {
       "name": "医疗器械",
-      "changePercent": 0.72,
-      "stockCount": 137,
-      "upCount": 88,
+      "changePercent": 0.73,
+      "stockCount": 136,
+      "upCount": 87,
       "downCount": 49,
-      "totalTurnover": 145.21,
-      "netInflow": -5.55,
+      "totalTurnover": 144.52,
+      "netInflow": 4.78,
       "leaderName": "超研股份",
       "leaderChangePercent": 20.02,
-      "leaderCode": "",
+      "leaderCode": "301602",
       "topStocks": [
         "超研股份"
       ],
       "limitUpCount": 1
     },
     {
-      "name": "旅游及酒店",
-      "changePercent": 0.68,
-      "stockCount": 35,
-      "upCount": 26,
-      "downCount": 9,
-      "totalTurnover": 78.74,
-      "netInflow": 2.5,
+      "name": "旅游及景区",
+      "changePercent": 0.72,
+      "stockCount": 27,
+      "upCount": 21,
+      "downCount": 6,
+      "totalTurnover": 53.9,
+      "netInflow": -1.12,
       "leaderName": "曲江文旅",
       "leaderChangePercent": 8.28,
-      "leaderCode": "",
+      "leaderCode": "600706",
       "topStocks": [
         "曲江文旅"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "塑料制品",
+      "name": "塑料",
       "changePercent": 0.66,
       "stockCount": 74,
       "upCount": 48,
       "downCount": 26,
-      "totalTurnover": 127.34,
-      "netInflow": -3.25,
+      "totalTurnover": 126.91,
+      "netInflow": 1.63,
       "leaderName": "富恒新材",
       "leaderChangePercent": 5.74,
-      "leaderCode": "",
+      "leaderCode": "920469",
       "topStocks": [
         "富恒新材"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "光学光电子",
-      "changePercent": 0.53,
-      "stockCount": 102,
-      "upCount": 64,
-      "downCount": 38,
-      "totalTurnover": 230.12,
-      "netInflow": -13.89,
-      "leaderName": "海洋王",
-      "leaderChangePercent": 10.02,
-      "leaderCode": "",
-      "topStocks": [
-        "海洋王"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "其他电子",
-      "changePercent": 0.52,
-      "stockCount": 33,
-      "upCount": 19,
+      "name": "家电零部件Ⅱ",
+      "changePercent": 0.64,
+      "stockCount": 36,
+      "upCount": 22,
       "downCount": 14,
-      "totalTurnover": 106.64,
-      "netInflow": -3.48,
-      "leaderName": "创益通",
-      "leaderChangePercent": 5.14,
-      "leaderCode": "",
+      "totalTurnover": 74.99,
+      "netInflow": -3.08,
+      "leaderName": "三星新材",
+      "leaderChangePercent": 10.0,
+      "leaderCode": "603578",
       "topStocks": [
-        "创益通"
+        "三星新材"
       ],
       "limitUpCount": 0
     },
     {
       "name": "互联网电商",
-      "changePercent": 0.51,
-      "stockCount": 19,
+      "changePercent": 0.64,
+      "stockCount": 18,
       "upCount": 12,
-      "downCount": 7,
-      "totalTurnover": 21.29,
-      "netInflow": -0.46,
+      "downCount": 6,
+      "totalTurnover": 21.2,
+      "netInflow": -0.45,
       "leaderName": "星徽股份",
       "leaderChangePercent": 8.78,
-      "leaderCode": "",
+      "leaderCode": "300464",
       "topStocks": [
         "星徽股份"
       ],
@@ -10316,31 +10394,63 @@
     },
     {
       "name": "小家电",
-      "changePercent": 0.48,
-      "stockCount": 26,
+      "changePercent": 0.6,
+      "stockCount": 24,
       "upCount": 17,
-      "downCount": 9,
-      "totalTurnover": 82.4,
-      "netInflow": -7.72,
+      "downCount": 7,
+      "totalTurnover": 81.27,
+      "netInflow": 1.0,
       "leaderName": "利仁科技",
       "leaderChangePercent": 4.24,
-      "leaderCode": "",
+      "leaderCode": "001259",
       "topStocks": [
         "利仁科技"
       ],
       "limitUpCount": 0
     },
     {
+      "name": "地面兵装Ⅱ",
+      "changePercent": 0.57,
+      "stockCount": 10,
+      "upCount": 7,
+      "downCount": 3,
+      "totalTurnover": 16.23,
+      "netInflow": -0.15,
+      "leaderName": "北方长龙",
+      "leaderChangePercent": 2.43,
+      "leaderCode": "301357",
+      "topStocks": [
+        "北方长龙"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "其他电子Ⅱ",
+      "changePercent": 0.55,
+      "stockCount": 32,
+      "upCount": 19,
+      "downCount": 13,
+      "totalTurnover": 104.04,
+      "netInflow": -0.13,
+      "leaderName": "创益通",
+      "leaderChangePercent": 5.14,
+      "leaderCode": "300991",
+      "topStocks": [
+        "创益通"
+      ],
+      "limitUpCount": 0
+    },
+    {
       "name": "包装印刷",
-      "changePercent": 0.48,
-      "stockCount": 44,
-      "upCount": 25,
+      "changePercent": 0.54,
+      "stockCount": 45,
+      "upCount": 26,
       "downCount": 19,
-      "totalTurnover": 40.94,
-      "netInflow": -0.79,
+      "totalTurnover": 41.09,
+      "netInflow": 1.83,
       "leaderName": "嘉美包装",
       "leaderChangePercent": 10.06,
-      "leaderCode": "",
+      "leaderCode": "002969",
       "topStocks": [
         "嘉美包装"
       ],
@@ -10349,14 +10459,14 @@
     {
       "name": "半导体",
       "changePercent": 0.48,
-      "stockCount": 189,
-      "upCount": 103,
+      "stockCount": 188,
+      "upCount": 102,
       "downCount": 86,
-      "totalTurnover": 1811.42,
-      "netInflow": -51.56,
+      "totalTurnover": 1800.32,
+      "netInflow": -13.01,
       "leaderName": "电科芯片",
       "leaderChangePercent": 10.04,
-      "leaderCode": "",
+      "leaderCode": "600877",
       "topStocks": [
         "电科芯片"
       ],
@@ -10369,140 +10479,188 @@
       "upCount": 5,
       "downCount": 3,
       "totalTurnover": 7.62,
-      "netInflow": -0.29,
+      "netInflow": -0.26,
       "leaderName": "浙江美大",
       "leaderChangePercent": 2.28,
-      "leaderCode": "",
+      "leaderCode": "002677",
       "topStocks": [
         "浙江美大"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "白色家电",
-      "changePercent": 0.41,
-      "stockCount": 43,
-      "upCount": 23,
-      "downCount": 20,
-      "totalTurnover": 124.3,
-      "netInflow": -0.72,
-      "leaderName": "三星新材",
-      "leaderChangePercent": 10.0,
-      "leaderCode": "",
-      "topStocks": [
-        "三星新材"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "橡胶制品",
-      "changePercent": 0.41,
+      "name": "橡胶",
+      "changePercent": 0.4,
       "stockCount": 17,
       "upCount": 10,
       "downCount": 7,
       "totalTurnover": 11.33,
-      "netInflow": -0.63,
+      "netInflow": -0.1,
       "leaderName": "震安科技",
       "leaderChangePercent": 5.38,
-      "leaderCode": "",
+      "leaderCode": "300767",
       "topStocks": [
         "震安科技"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "油气开采及服务",
-      "changePercent": 0.34,
-      "stockCount": 17,
-      "upCount": 9,
-      "downCount": 8,
-      "totalTurnover": 30.29,
-      "netInflow": -0.04,
-      "leaderName": "通源石油",
-      "leaderChangePercent": 3.71,
-      "leaderCode": "",
+      "name": "工程咨询服务Ⅱ",
+      "changePercent": 0.4,
+      "stockCount": 40,
+      "upCount": 28,
+      "downCount": 12,
+      "totalTurnover": 33.86,
+      "netInflow": 0.19,
+      "leaderName": "勘设股份",
+      "leaderChangePercent": 5.77,
+      "leaderCode": "603458",
       "topStocks": [
-        "通源石油"
+        "勘设股份"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "化学制品",
-      "changePercent": 0.32,
-      "stockCount": 171,
-      "upCount": 94,
-      "downCount": 77,
-      "totalTurnover": 171.2,
-      "netInflow": -11.24,
-      "leaderName": "中广核技",
-      "leaderChangePercent": 10.04,
-      "leaderCode": "",
+      "name": "光学光电子",
+      "changePercent": 0.39,
+      "stockCount": 92,
+      "upCount": 54,
+      "downCount": 38,
+      "totalTurnover": 212.59,
+      "netInflow": -6.77,
+      "leaderName": "伟时电子",
+      "leaderChangePercent": 5.09,
+      "leaderCode": "605218",
       "topStocks": [
-        "中广核技",
-        "鹿山新材"
+        "伟时电子"
       ],
-      "limitUpCount": 2
+      "limitUpCount": 0
     },
     {
-      "name": "造纸",
-      "changePercent": 0.32,
-      "stockCount": 22,
-      "upCount": 8,
-      "downCount": 14,
-      "totalTurnover": 45.06,
-      "netInflow": -0.09,
-      "leaderName": "安妮股份",
-      "leaderChangePercent": 9.97,
-      "leaderCode": "",
+      "name": "酒店餐饮",
+      "changePercent": 0.36,
+      "stockCount": 10,
+      "upCount": 6,
+      "downCount": 4,
+      "totalTurnover": 24.84,
+      "netInflow": -0.17,
+      "leaderName": "西安饮食",
+      "leaderChangePercent": 5.69,
+      "leaderCode": "000721",
       "topStocks": [
-        "安妮股份"
+        "西安饮食"
       ],
-      "limitUpCount": 1
+      "limitUpCount": 0
     },
     {
-      "name": "专用设备",
-      "changePercent": 0.31,
-      "stockCount": 195,
-      "upCount": 104,
-      "downCount": 91,
-      "totalTurnover": 247.42,
-      "netInflow": -11.44,
-      "leaderName": "ST新元",
-      "leaderChangePercent": 19.92,
-      "leaderCode": "",
+      "name": "服装家纺",
+      "changePercent": 0.32,
+      "stockCount": 55,
+      "upCount": 25,
+      "downCount": 30,
+      "totalTurnover": 45.57,
+      "netInflow": 0.04,
+      "leaderName": "酷特智能",
+      "leaderChangePercent": 14.34,
+      "leaderCode": "300840",
       "topStocks": [
-        "ST新元",
-        "国机通用"
+        "酷特智能"
       ],
-      "limitUpCount": 2
+      "limitUpCount": 0
     },
     {
       "name": "自动化设备",
-      "changePercent": 0.29,
-      "stockCount": 102,
-      "upCount": 55,
-      "downCount": 47,
-      "totalTurnover": 405.04,
-      "netInflow": -13.85,
+      "changePercent": 0.32,
+      "stockCount": 99,
+      "upCount": 54,
+      "downCount": 45,
+      "totalTurnover": 376.31,
+      "netInflow": -4.68,
       "leaderName": "田中精机",
       "leaderChangePercent": 12.09,
-      "leaderCode": "",
+      "leaderCode": "300461",
       "topStocks": [
         "田中精机"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "石油加工贸易",
-      "changePercent": 0.26,
+      "name": "化学制品",
+      "changePercent": 0.32,
+      "stockCount": 174,
+      "upCount": 95,
+      "downCount": 79,
+      "totalTurnover": 173.47,
+      "netInflow": -5.42,
+      "leaderName": "鹿山新材",
+      "leaderChangePercent": 10.0,
+      "leaderCode": "603051",
+      "topStocks": [
+        "鹿山新材",
+        "中广核技"
+      ],
+      "limitUpCount": 2
+    },
+    {
+      "name": "个护用品",
+      "changePercent": 0.28,
+      "stockCount": 12,
+      "upCount": 6,
+      "downCount": 6,
+      "totalTurnover": 12.48,
+      "netInflow": 2.49,
+      "leaderName": "依依股份",
+      "leaderChangePercent": 2.48,
+      "leaderCode": "001206",
+      "topStocks": [
+        "依依股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "专用设备",
+      "changePercent": 0.28,
+      "stockCount": 203,
+      "upCount": 109,
+      "downCount": 94,
+      "totalTurnover": 273.77,
+      "netInflow": -3.37,
+      "leaderName": "兰石重装",
+      "leaderChangePercent": 10.04,
+      "leaderCode": "603169",
+      "topStocks": [
+        "兰石重装",
+        "国机通用"
+      ],
+      "limitUpCount": 2
+    },
+    {
+      "name": "专业服务",
+      "changePercent": 0.25,
+      "stockCount": 37,
+      "upCount": 21,
+      "downCount": 16,
+      "totalTurnover": 33.88,
+      "netInflow": -1.14,
+      "leaderName": "中安科",
+      "leaderChangePercent": 9.96,
+      "leaderCode": "600654",
+      "topStocks": [
+        "中安科"
+      ],
+      "limitUpCount": 1
+    },
+    {
+      "name": "炼化及贸易",
+      "changePercent": 0.25,
       "stockCount": 26,
       "upCount": 15,
       "downCount": 11,
-      "totalTurnover": 33.78,
-      "netInflow": -3.74,
+      "totalTurnover": 33.99,
+      "netInflow": 0.31,
       "leaderName": "茂化实华",
       "leaderChangePercent": 1.78,
-      "leaderCode": "",
+      "leaderCode": "000637",
       "topStocks": [
         "茂化实华"
       ],
@@ -10510,242 +10668,227 @@
     },
     {
       "name": "化学原料",
-      "changePercent": 0.24,
-      "stockCount": 51,
-      "upCount": 24,
-      "downCount": 27,
-      "totalTurnover": 75.4,
-      "netInflow": -1.2,
+      "changePercent": 0.23,
+      "stockCount": 55,
+      "upCount": 26,
+      "downCount": 29,
+      "totalTurnover": 75.94,
+      "netInflow": -0.09,
       "leaderName": "金牛化工",
       "leaderChangePercent": 5.51,
-      "leaderCode": "",
+      "leaderCode": "600722",
       "topStocks": [
         "金牛化工"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "轨交设备",
-      "changePercent": 0.24,
-      "stockCount": 29,
-      "upCount": 16,
-      "downCount": 13,
-      "totalTurnover": 20.01,
-      "netInflow": -0.7,
-      "leaderName": "通业科技",
-      "leaderChangePercent": 7.04,
-      "leaderCode": "",
-      "topStocks": [
-        "通业科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
       "name": "电网设备",
       "changePercent": 0.22,
-      "stockCount": 137,
-      "upCount": 70,
-      "downCount": 67,
-      "totalTurnover": 189.46,
-      "netInflow": -15.5,
-      "leaderName": "百利电气",
-      "leaderChangePercent": 10.06,
-      "leaderCode": "",
+      "stockCount": 139,
+      "upCount": 71,
+      "downCount": 68,
+      "totalTurnover": 198.86,
+      "netInflow": -1.48,
+      "leaderName": "新亚电缆",
+      "leaderChangePercent": 9.98,
+      "leaderCode": "001382",
       "topStocks": [
-        "百利电气",
+        "新亚电缆",
         "华菱线缆"
       ],
       "limitUpCount": 3
     },
     {
-      "name": "保险",
+      "name": "保险Ⅱ",
       "changePercent": 0.21,
       "stockCount": 5,
       "upCount": 3,
       "downCount": 2,
       "totalTurnover": 31.54,
-      "netInflow": -0.06,
+      "netInflow": -0.87,
       "leaderName": "新华保险",
       "leaderChangePercent": 1.28,
-      "leaderCode": "",
+      "leaderCode": "601336",
       "topStocks": [
         "新华保险"
       ],
       "limitUpCount": 0
     },
     {
+      "name": "造纸",
+      "changePercent": 0.2,
+      "stockCount": 23,
+      "upCount": 8,
+      "downCount": 15,
+      "totalTurnover": 45.11,
+      "netInflow": -0.05,
+      "leaderName": "安妮股份",
+      "leaderChangePercent": 9.97,
+      "leaderCode": "002235",
+      "topStocks": [
+        "安妮股份"
+      ],
+      "limitUpCount": 1
+    },
+    {
       "name": "家居用品",
-      "changePercent": 0.18,
-      "stockCount": 97,
-      "upCount": 48,
-      "downCount": 49,
-      "totalTurnover": 64.22,
-      "netInflow": -0.64,
+      "changePercent": 0.2,
+      "stockCount": 77,
+      "upCount": 39,
+      "downCount": 38,
+      "totalTurnover": 47.54,
+      "netInflow": -1.41,
       "leaderName": "艾芬达",
       "leaderChangePercent": 6.7,
-      "leaderCode": "",
+      "leaderCode": "301575",
       "topStocks": [
         "艾芬达"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "IT服务",
-      "changePercent": 0.18,
-      "stockCount": 125,
-      "upCount": 74,
-      "downCount": 51,
-      "totalTurnover": 549.47,
-      "netInflow": -18.02,
-      "leaderName": "证通电子",
-      "leaderChangePercent": 10.02,
-      "leaderCode": "",
+      "name": "装修装饰Ⅱ",
+      "changePercent": 0.2,
+      "stockCount": 21,
+      "upCount": 11,
+      "downCount": 10,
+      "totalTurnover": 21.91,
+      "netInflow": 0.16,
+      "leaderName": "豪尔赛",
+      "leaderChangePercent": 6.46,
+      "leaderCode": "002963",
       "topStocks": [
-        "证通电子"
+        "豪尔赛"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "文娱用品",
+      "changePercent": 0.19,
+      "stockCount": 20,
+      "upCount": 9,
+      "downCount": 11,
+      "totalTurnover": 15.09,
+      "netInflow": -0.39,
+      "leaderName": "三柏硕",
+      "leaderChangePercent": 2.36,
+      "leaderCode": "001300",
+      "topStocks": [
+        "三柏硕"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "摩托车及其他",
+      "changePercent": 0.18,
+      "stockCount": 18,
+      "upCount": 10,
+      "downCount": 8,
+      "totalTurnover": 31.17,
+      "netInflow": 1.17,
+      "leaderName": "ST中路B",
+      "leaderChangePercent": 3.08,
+      "leaderCode": "900915",
+      "topStocks": [
+        "ST中路B"
       ],
       "limitUpCount": 0
     },
     {
       "name": "工业金属",
-      "changePercent": 0.18,
+      "changePercent": 0.15,
       "stockCount": 53,
-      "upCount": 32,
-      "downCount": 21,
-      "totalTurnover": 108.65,
-      "netInflow": 1.73,
+      "upCount": 31,
+      "downCount": 22,
+      "totalTurnover": 106.59,
+      "netInflow": 0.21,
       "leaderName": "永茂泰",
       "leaderChangePercent": 4.9,
-      "leaderCode": "",
+      "leaderCode": "605208",
       "topStocks": [
         "永茂泰"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "其他社会服务",
-      "changePercent": 0.18,
-      "stockCount": 40,
-      "upCount": 21,
-      "downCount": 19,
-      "totalTurnover": 35.12,
-      "netInflow": -1.26,
-      "leaderName": "中安科",
-      "leaderChangePercent": 9.96,
-      "leaderCode": "",
-      "topStocks": [
-        "中安科"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "汽车服务及其他",
+      "name": "其他电源设备Ⅱ",
       "changePercent": 0.14,
-      "stockCount": 24,
-      "upCount": 12,
-      "downCount": 12,
-      "totalTurnover": 43.29,
-      "netInflow": -1.11,
-      "leaderName": "国机汽车",
-      "leaderChangePercent": 6.51,
-      "leaderCode": "",
-      "topStocks": [
-        "国机汽车"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "小金属",
-      "changePercent": 0.14,
-      "stockCount": 28,
-      "upCount": 12,
-      "downCount": 16,
-      "totalTurnover": 109.61,
-      "netInflow": -5.72,
-      "leaderName": "金钼股份",
-      "leaderChangePercent": 2.4,
-      "leaderCode": "",
-      "topStocks": [
-        "金钼股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "服装家纺",
-      "changePercent": 0.11,
-      "stockCount": 69,
-      "upCount": 31,
-      "downCount": 38,
-      "totalTurnover": 64.82,
-      "netInflow": -1.28,
-      "leaderName": "酷特智能",
-      "leaderChangePercent": 14.35,
-      "leaderCode": "",
-      "topStocks": [
-        "酷特智能"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "军工装备",
-      "changePercent": 0.07,
-      "stockCount": 80,
-      "upCount": 44,
-      "downCount": 36,
-      "totalTurnover": 142.26,
-      "netInflow": -7.65,
-      "leaderName": "航天彩虹",
-      "leaderChangePercent": 4.08,
-      "leaderCode": "",
-      "topStocks": [
-        "航天彩虹"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "养殖业",
-      "changePercent": 0.07,
-      "stockCount": 34,
-      "upCount": 16,
-      "downCount": 18,
-      "totalTurnover": 53.92,
-      "netInflow": -2.3,
-      "leaderName": "生物股份",
-      "leaderChangePercent": 10.03,
-      "leaderCode": "",
-      "topStocks": [
-        "生物股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "其他电源设备",
-      "changePercent": 0.07,
-      "stockCount": 33,
+      "stockCount": 32,
       "upCount": 20,
-      "downCount": 13,
-      "totalTurnover": 87.25,
-      "netInflow": -0.06,
+      "downCount": 12,
+      "totalTurnover": 84.12,
+      "netInflow": 2.47,
       "leaderName": "中恒电气",
       "leaderChangePercent": 6.72,
-      "leaderCode": "",
+      "leaderCode": "002364",
       "topStocks": [
         "中恒电气"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "纺织制造",
-      "changePercent": 0.06,
-      "stockCount": 32,
-      "upCount": 17,
-      "downCount": 15,
-      "totalTurnover": 24.18,
-      "netInflow": -0.63,
-      "leaderName": "南山智尚",
-      "leaderChangePercent": 4.55,
-      "leaderCode": "",
+      "name": "汽车服务",
+      "changePercent": 0.13,
+      "stockCount": 9,
+      "upCount": 3,
+      "downCount": 6,
+      "totalTurnover": 12.12,
+      "netInflow": 0.21,
+      "leaderName": "国机汽车",
+      "leaderChangePercent": 6.51,
+      "leaderCode": "600335",
       "topStocks": [
-        "南山智尚"
+        "国机汽车"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "IT服务Ⅱ",
+      "changePercent": 0.12,
+      "stockCount": 128,
+      "upCount": 75,
+      "downCount": 53,
+      "totalTurnover": 550.81,
+      "netInflow": -12.97,
+      "leaderName": "电科数字",
+      "leaderChangePercent": 9.99,
+      "leaderCode": "600850",
+      "topStocks": [
+        "电科数字",
+        "证通电子"
+      ],
+      "limitUpCount": 3
+    },
+    {
+      "name": "小金属",
+      "changePercent": 0.1,
+      "stockCount": 25,
+      "upCount": 11,
+      "downCount": 14,
+      "totalTurnover": 101.09,
+      "netInflow": -1.37,
+      "leaderName": "金钼股份",
+      "leaderChangePercent": 2.4,
+      "leaderCode": "601958",
+      "topStocks": [
+        "金钼股份"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "轨交设备Ⅱ",
+      "changePercent": 0.07,
+      "stockCount": 30,
+      "upCount": 16,
+      "downCount": 14,
+      "totalTurnover": 20.22,
+      "netInflow": -0.26,
+      "leaderName": "通业科技",
+      "leaderChangePercent": 7.04,
+      "leaderCode": "300960",
+      "topStocks": [
+        "通业科技"
       ],
       "limitUpCount": 0
     },
@@ -10756,684 +10899,332 @@
       "upCount": 12,
       "downCount": 16,
       "totalTurnover": 23.11,
-      "netInflow": -3.07,
+      "netInflow": -0.88,
       "leaderName": "聚合顺",
       "leaderChangePercent": 3.34,
-      "leaderCode": "",
+      "leaderCode": "605166",
       "topStocks": [
         "聚合顺"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "风电设备",
+      "name": "化妆品",
       "changePercent": 0.04,
+      "stockCount": 16,
+      "upCount": 7,
+      "downCount": 9,
+      "totalTurnover": 16.35,
+      "netInflow": -0.83,
+      "leaderName": "拉芳家化",
+      "leaderChangePercent": 2.1,
+      "leaderCode": "603630",
+      "topStocks": [
+        "拉芳家化"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "纺织制造",
+      "changePercent": 0.03,
+      "stockCount": 32,
+      "upCount": 17,
+      "downCount": 15,
+      "totalTurnover": 24.0,
+      "netInflow": -0.16,
+      "leaderName": "南山智尚",
+      "leaderChangePercent": 4.55,
+      "leaderCode": "300918",
+      "topStocks": [
+        "南山智尚"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "风电设备",
+      "changePercent": 0.02,
       "stockCount": 30,
       "upCount": 15,
       "downCount": 15,
-      "totalTurnover": 28.78,
-      "netInflow": -2.52,
+      "totalTurnover": 25.98,
+      "netInflow": -1.43,
       "leaderName": "德力佳",
-      "leaderChangePercent": 2.06,
-      "leaderCode": "",
+      "leaderChangePercent": 2.05,
+      "leaderCode": "603092",
       "topStocks": [
         "德力佳"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "美容护理",
-      "changePercent": 0.03,
-      "stockCount": 32,
-      "upCount": 13,
-      "downCount": 19,
-      "totalTurnover": 34.04,
-      "netInflow": -3.61,
-      "leaderName": "依依股份",
-      "leaderChangePercent": 2.48,
-      "leaderCode": "",
+      "name": "饲料",
+      "changePercent": 0.02,
+      "stockCount": 17,
+      "upCount": 9,
+      "downCount": 8,
+      "totalTurnover": 17.62,
+      "netInflow": -0.26,
+      "leaderName": "邦基科技",
+      "leaderChangePercent": 1.29,
+      "leaderCode": "603151",
       "topStocks": [
-        "依依股份"
+        "邦基科技"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "零售",
-      "changePercent": -0.02,
-      "stockCount": 68,
-      "upCount": 34,
-      "downCount": 34,
-      "totalTurnover": 97.58,
-      "netInflow": -4.68,
-      "leaderName": "新华百货",
-      "leaderChangePercent": 10.04,
-      "leaderCode": "",
-      "topStocks": [
-        "新华百货"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "农产品加工",
-      "changePercent": -0.05,
-      "stockCount": 40,
-      "upCount": 18,
-      "downCount": 22,
-      "totalTurnover": 80.92,
-      "netInflow": -3.28,
-      "leaderName": "祖名股份",
-      "leaderChangePercent": 10.02,
-      "leaderCode": "",
-      "topStocks": [
-        "祖名股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "电子化学品",
-      "changePercent": -0.06,
-      "stockCount": 45,
-      "upCount": 20,
-      "downCount": 25,
-      "totalTurnover": 157.17,
-      "netInflow": -7.91,
-      "leaderName": "莱尔科技",
-      "leaderChangePercent": 5.4,
-      "leaderCode": "",
-      "topStocks": [
-        "莱尔科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "白酒",
-      "changePercent": -0.07,
-      "stockCount": 19,
-      "upCount": 8,
-      "downCount": 11,
-      "totalTurnover": 98.1,
-      "netInflow": -1.16,
-      "leaderName": "金徽酒",
-      "leaderChangePercent": 3.31,
-      "leaderCode": "",
-      "topStocks": [
-        "金徽酒"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "农化制品",
-      "changePercent": -0.11,
-      "stockCount": 57,
+      "name": "航空装备Ⅱ",
+      "changePercent": 0.01,
+      "stockCount": 50,
       "upCount": 25,
-      "downCount": 32,
-      "totalTurnover": 69.22,
-      "netInflow": -4.88,
-      "leaderName": "赤天化",
-      "leaderChangePercent": 4.78,
-      "leaderCode": "",
+      "downCount": 25,
+      "totalTurnover": 71.84,
+      "netInflow": -0.61,
+      "leaderName": "航天彩虹",
+      "leaderChangePercent": 4.07,
+      "leaderCode": "002389",
       "topStocks": [
-        "赤天化"
+        "航天彩虹"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "建筑材料",
-      "changePercent": -0.12,
-      "stockCount": 66,
-      "upCount": 31,
-      "downCount": 35,
-      "totalTurnover": 90.98,
-      "netInflow": -7.07,
+      "name": "冶钢原料",
+      "changePercent": 0.01,
+      "stockCount": 10,
+      "upCount": 4,
+      "downCount": 6,
+      "totalTurnover": 8.14,
+      "netInflow": 0.04,
+      "leaderName": "大中矿业",
+      "leaderChangePercent": 1.57,
+      "leaderCode": "001203",
+      "topStocks": [
+        "大中矿业"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "装修建材",
+      "changePercent": 0.0,
+      "stockCount": 37,
+      "upCount": 21,
+      "downCount": 16,
+      "totalTurnover": 36.93,
+      "netInflow": -0.73,
       "leaderName": "志特新材",
       "leaderChangePercent": 5.63,
-      "leaderCode": "",
+      "leaderCode": "300986",
       "topStocks": [
         "志特新材"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "化学制药",
-      "changePercent": -0.14,
-      "stockCount": 155,
-      "upCount": 64,
-      "downCount": 91,
-      "totalTurnover": 175.72,
-      "netInflow": -22.54,
-      "leaderName": "向日葵",
-      "leaderChangePercent": 10.24,
-      "leaderCode": "",
+      "name": "电子化学品Ⅱ",
+      "changePercent": -0.07,
+      "stockCount": 42,
+      "upCount": 18,
+      "downCount": 24,
+      "totalTurnover": 150.52,
+      "netInflow": -1.1,
+      "leaderName": "莱尔科技",
+      "leaderChangePercent": 5.4,
+      "leaderCode": "688683",
       "topStocks": [
-        "向日葵"
+        "莱尔科技"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "物流",
-      "changePercent": -0.15,
-      "stockCount": 48,
-      "upCount": 22,
-      "downCount": 26,
-      "totalTurnover": 41.78,
-      "netInflow": -2.78,
-      "leaderName": "三羊马",
-      "leaderChangePercent": 10.01,
-      "leaderCode": "",
+      "name": "一般零售",
+      "changePercent": -0.07,
+      "stockCount": 61,
+      "upCount": 30,
+      "downCount": 31,
+      "totalTurnover": 80.76,
+      "netInflow": -0.94,
+      "leaderName": "新华百货",
+      "leaderChangePercent": 10.04,
+      "leaderCode": "600785",
       "topStocks": [
-        "三羊马"
+        "新华百货"
       ],
       "limitUpCount": 1
     },
     {
-      "name": "非金属材料",
-      "changePercent": -0.19,
-      "stockCount": 17,
-      "upCount": 7,
-      "downCount": 10,
-      "totalTurnover": 20.07,
-      "netInflow": -1.69,
-      "leaderName": "太力科技",
-      "leaderChangePercent": 1.58,
-      "leaderCode": "",
-      "topStocks": [
-        "太力科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "港口航运",
-      "changePercent": -0.2,
-      "stockCount": 35,
-      "upCount": 11,
-      "downCount": 24,
-      "totalTurnover": 57.45,
-      "netInflow": -0.66,
-      "leaderName": "中远海能",
-      "leaderChangePercent": 4.3,
-      "leaderCode": "",
-      "topStocks": [
-        "中远海能"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "饮料制造",
-      "changePercent": -0.21,
-      "stockCount": 46,
-      "upCount": 17,
-      "downCount": 29,
-      "totalTurnover": 91.41,
-      "netInflow": -2.3,
+      "name": "饮料乳品",
+      "changePercent": -0.08,
+      "stockCount": 30,
+      "upCount": 13,
+      "downCount": 17,
+      "totalTurnover": 60.64,
+      "netInflow": -0.96,
       "leaderName": "泉阳泉",
       "leaderChangePercent": 7.08,
-      "leaderCode": "",
+      "leaderCode": "600189",
       "topStocks": [
         "泉阳泉"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "综合",
-      "changePercent": -0.22,
-      "stockCount": 17,
-      "upCount": 7,
-      "downCount": 10,
-      "totalTurnover": 22.43,
-      "netInflow": -2.06,
-      "leaderName": "东阳光",
+      "name": "白酒Ⅱ",
+      "changePercent": -0.09,
+      "stockCount": 20,
+      "upCount": 8,
+      "downCount": 12,
+      "totalTurnover": 98.17,
+      "netInflow": -5.57,
+      "leaderName": "金徽酒",
+      "leaderChangePercent": 3.31,
+      "leaderCode": "603919",
+      "topStocks": [
+        "金徽酒"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "航海装备Ⅱ",
+      "changePercent": -0.09,
+      "stockCount": 10,
+      "upCount": 4,
+      "downCount": 6,
+      "totalTurnover": 31.53,
+      "netInflow": -2.42,
+      "leaderName": "中科海讯",
       "leaderChangePercent": 3.86,
-      "leaderCode": "",
+      "leaderCode": "300810",
       "topStocks": [
-        "东阳光"
+        "中科海讯"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "贸易",
-      "changePercent": -0.25,
-      "stockCount": 14,
-      "upCount": 5,
+      "name": "油服工程",
+      "changePercent": -0.1,
+      "stockCount": 10,
+      "upCount": 4,
+      "downCount": 6,
+      "totalTurnover": 12.51,
+      "netInflow": 0.73,
+      "leaderName": "通源石油",
+      "leaderChangePercent": 3.72,
+      "leaderCode": "300164",
+      "topStocks": [
+        "通源石油"
+      ],
+      "limitUpCount": 0
+    },
+    {
+      "name": "非金属材料Ⅱ",
+      "changePercent": -0.11,
+      "stockCount": 17,
+      "upCount": 8,
       "downCount": 9,
-      "totalTurnover": 5.02,
-      "netInflow": -0.76,
-      "leaderName": "苏豪弘业",
-      "leaderChangePercent": 2.0,
-      "leaderCode": "",
+      "totalTurnover": 25.31,
+      "netInflow": -0.5,
+      "leaderName": "太力科技",
+      "leaderChangePercent": 1.58,
+      "leaderCode": "301595",
       "topStocks": [
-        "苏豪弘业"
+        "太力科技"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "环境治理",
-      "changePercent": -0.27,
-      "stockCount": 103,
-      "upCount": 43,
-      "downCount": 60,
-      "totalTurnover": 83.66,
-      "netInflow": -3.69,
-      "leaderName": "九州一轨",
-      "leaderChangePercent": 6.28,
-      "leaderCode": "",
+      "name": "农化制品",
+      "changePercent": -0.12,
+      "stockCount": 58,
+      "upCount": 25,
+      "downCount": 33,
+      "totalTurnover": 69.7,
+      "netInflow": -0.98,
+      "leaderName": "赤天化",
+      "leaderChangePercent": 4.78,
+      "leaderCode": "600227",
       "topStocks": [
-        "九州一轨"
+        "赤天化"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "电池",
-      "changePercent": -0.31,
-      "stockCount": 104,
-      "upCount": 34,
-      "downCount": 70,
-      "totalTurnover": 304.57,
-      "netInflow": -14.85,
-      "leaderName": "金杨精密",
-      "leaderChangePercent": 19.99,
-      "leaderCode": "",
+      "name": "电视广播Ⅱ",
+      "changePercent": -0.13,
+      "stockCount": 12,
+      "upCount": 7,
+      "downCount": 5,
+      "totalTurnover": 14.4,
+      "netInflow": -0.26,
+      "leaderName": "海看股份",
+      "leaderChangePercent": 1.2,
+      "leaderCode": "301262",
       "topStocks": [
-        "金杨精密"
-      ],
-      "limitUpCount": 1
-    },
-    {
-      "name": "证券",
-      "changePercent": -0.31,
-      "stockCount": 46,
-      "upCount": 11,
-      "downCount": 35,
-      "totalTurnover": 105.59,
-      "netInflow": -14.51,
-      "leaderName": "华林证券",
-      "leaderChangePercent": 1.59,
-      "leaderCode": "",
-      "topStocks": [
-        "华林证券"
+        "海看股份"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "生物制品",
-      "changePercent": -0.31,
-      "stockCount": 55,
-      "upCount": 21,
-      "downCount": 34,
-      "totalTurnover": 62.42,
-      "netInflow": -5.45,
-      "leaderName": "泰诺麦博",
-      "leaderChangePercent": 4.58,
-      "leaderCode": "",
-      "topStocks": [
-        "泰诺麦博"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "文化传媒",
-      "changePercent": -0.38,
-      "stockCount": 79,
-      "upCount": 23,
-      "downCount": 56,
-      "totalTurnover": 192.08,
-      "netInflow": -15.4,
+      "name": "出版",
+      "changePercent": -0.13,
+      "stockCount": 27,
+      "upCount": 6,
+      "downCount": 21,
+      "totalTurnover": 31.99,
+      "netInflow": -1.42,
       "leaderName": "荣信文化",
       "leaderChangePercent": 12.18,
-      "leaderCode": "",
+      "leaderCode": "301231",
       "topStocks": [
         "荣信文化"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "银行",
-      "changePercent": -0.38,
-      "stockCount": 38,
-      "upCount": 9,
-      "downCount": 29,
-      "totalTurnover": 303.96,
-      "netInflow": -18.19,
-      "leaderName": "齐鲁银行",
-      "leaderChangePercent": 1.46,
-      "leaderCode": "",
+      "name": "物流",
+      "changePercent": -0.15,
+      "stockCount": 47,
+      "upCount": 22,
+      "downCount": 25,
+      "totalTurnover": 41.53,
+      "netInflow": -0.87,
+      "leaderName": "三羊马",
+      "leaderChangePercent": 10.01,
+      "leaderCode": "001317",
       "topStocks": [
-        "齐鲁银行"
+        "三羊马"
+      ],
+      "limitUpCount": 1
+    },
+    {
+      "name": "化学制药",
+      "changePercent": -0.17,
+      "stockCount": 155,
+      "upCount": 62,
+      "downCount": 93,
+      "totalTurnover": 171.93,
+      "netInflow": -9.28,
+      "leaderName": "向日葵",
+      "leaderChangePercent": 10.24,
+      "leaderCode": "300111",
+      "topStocks": [
+        "向日葵"
       ],
       "limitUpCount": 0
     },
     {
-      "name": "房地产",
-      "changePercent": -0.43,
-      "stockCount": 82,
-      "upCount": 32,
-      "downCount": 50,
-      "totalTurnover": 100.34,
-      "netInflow": -6.2,
-      "leaderName": "首开股份",
-      "leaderChangePercent": 10.1,
-      "leaderCode": "",
-      "topStocks": [
-        "首开股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "中药",
-      "changePercent": -0.47,
-      "stockCount": 66,
-      "upCount": 14,
-      "downCount": 52,
-      "totalTurnover": 64.17,
-      "netInflow": -8.32,
-      "leaderName": "*ST香雪",
-      "leaderChangePercent": 5.96,
-      "leaderCode": "",
-      "topStocks": [
-        "*ST香雪"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "建筑装饰",
-      "changePercent": -0.48,
-      "stockCount": 133,
-      "upCount": 57,
-      "downCount": 76,
-      "totalTurnover": 145.3,
-      "netInflow": -8.27,
-      "leaderName": "*ST雅博",
-      "leaderChangePercent": 7.41,
-      "leaderCode": "",
-      "topStocks": [
-        "*ST雅博"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "能源金属",
-      "changePercent": -0.49,
-      "stockCount": 14,
+      "name": "白色家电",
+      "changePercent": -0.17,
+      "stockCount": 10,
       "upCount": 3,
-      "downCount": 11,
-      "totalTurnover": 67.35,
-      "netInflow": -5.41,
-      "leaderName": "永兴材料",
-      "leaderChangePercent": 1.09,
-      "leaderCode": "",
+      "downCount": 7,
+      "totalTurnover": 49.96,
+      "netInflow": -2.67,
+      "leaderName": "雪祺电气",
+      "leaderChangePercent": 3.37,
+      "leaderCode": "001387",
       "topStocks": [
-        "永兴材料"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "公路铁路运输",
-      "changePercent": -0.5,
-      "stockCount": 26,
-      "upCount": 3,
-      "downCount": 23,
-      "totalTurnover": 29.56,
-      "netInflow": -3.71,
-      "leaderName": "江西长运",
-      "leaderChangePercent": 1.52,
-      "leaderCode": "",
-      "topStocks": [
-        "江西长运"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "燃气",
-      "changePercent": -0.5,
-      "stockCount": 25,
-      "upCount": 6,
-      "downCount": 19,
-      "totalTurnover": 32.49,
-      "netInflow": -3.24,
-      "leaderName": "新疆火炬",
-      "leaderChangePercent": 8.51,
-      "leaderCode": "",
-      "topStocks": [
-        "新疆火炬"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "工程机械",
-      "changePercent": -0.55,
-      "stockCount": 36,
-      "upCount": 13,
-      "downCount": 23,
-      "totalTurnover": 83.24,
-      "netInflow": 7.02,
-      "leaderName": "唯万密封",
-      "leaderChangePercent": 3.21,
-      "leaderCode": "",
-      "topStocks": [
-        "唯万密封"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "多元金融",
-      "changePercent": -0.55,
-      "stockCount": 24,
-      "upCount": 8,
-      "downCount": 16,
-      "totalTurnover": 25.83,
-      "netInflow": -2.57,
-      "leaderName": "华金资本",
-      "leaderChangePercent": 0.88,
-      "leaderCode": "",
-      "topStocks": [
-        "华金资本"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "机场航运",
-      "changePercent": -0.56,
-      "stockCount": 11,
-      "upCount": 2,
-      "downCount": 9,
-      "totalTurnover": 25.72,
-      "netInflow": -1.07,
-      "leaderName": "春秋航空",
-      "leaderChangePercent": 0.44,
-      "leaderCode": "",
-      "topStocks": [
-        "春秋航空"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "食品加工制造",
-      "changePercent": -0.57,
-      "stockCount": 65,
-      "upCount": 20,
-      "downCount": 45,
-      "totalTurnover": 65.88,
-      "netInflow": -5.81,
-      "leaderName": "青海春天",
-      "leaderChangePercent": 9.98,
-      "leaderCode": "",
-      "topStocks": [
-        "青海春天"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "钢铁",
-      "changePercent": -0.59,
-      "stockCount": 37,
-      "upCount": 7,
-      "downCount": 30,
-      "totalTurnover": 45.22,
-      "netInflow": -6.33,
-      "leaderName": "盛德鑫泰",
-      "leaderChangePercent": 1.93,
-      "leaderCode": "",
-      "topStocks": [
-        "盛德鑫泰"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "游戏",
-      "changePercent": -0.61,
-      "stockCount": 22,
-      "upCount": 5,
-      "downCount": 17,
-      "totalTurnover": 46.79,
-      "netInflow": -7.62,
-      "leaderName": "盛天网络",
-      "leaderChangePercent": 1.03,
-      "leaderCode": "",
-      "topStocks": [
-        "盛天网络"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "种植业与林业",
-      "changePercent": -0.63,
-      "stockCount": 28,
-      "upCount": 6,
-      "downCount": 22,
-      "totalTurnover": 38.8,
-      "netInflow": -5.41,
-      "leaderName": "海南橡胶",
-      "leaderChangePercent": 1.38,
-      "leaderCode": "",
-      "topStocks": [
-        "海南橡胶"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "环保设备",
-      "changePercent": -0.69,
-      "stockCount": 28,
-      "upCount": 13,
-      "downCount": 15,
-      "totalTurnover": 20.73,
-      "netInflow": -1.94,
-      "leaderName": "恒誉科技",
-      "leaderChangePercent": 3.16,
-      "leaderCode": "",
-      "topStocks": [
-        "恒誉科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "电力",
-      "changePercent": -0.73,
-      "stockCount": 105,
-      "upCount": 17,
-      "downCount": 88,
-      "totalTurnover": 248.04,
-      "netInflow": -19.44,
-      "leaderName": "晶科科技",
-      "leaderChangePercent": 3.6,
-      "leaderCode": "",
-      "topStocks": [
-        "晶科科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "影视院线",
-      "changePercent": -0.74,
-      "stockCount": 19,
-      "upCount": 5,
-      "downCount": 14,
-      "totalTurnover": 54.82,
-      "netInflow": -7.21,
-      "leaderName": "ST华谊",
-      "leaderChangePercent": 3.53,
-      "leaderCode": "",
-      "topStocks": [
-        "ST华谊"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "医药商业",
-      "changePercent": -0.77,
-      "stockCount": 30,
-      "upCount": 9,
-      "downCount": 21,
-      "totalTurnover": 31.31,
-      "netInflow": -2.96,
-      "leaderName": "塞力医疗",
-      "leaderChangePercent": 2.29,
-      "leaderCode": "",
-      "topStocks": [
-        "塞力医疗"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "教育",
-      "changePercent": -0.85,
-      "stockCount": 15,
-      "upCount": 6,
-      "downCount": 9,
-      "totalTurnover": 15.9,
-      "netInflow": -1.47,
-      "leaderName": "科德教育",
-      "leaderChangePercent": 2.88,
-      "leaderCode": "",
-      "topStocks": [
-        "科德教育"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "煤炭开采加工",
-      "changePercent": -1.13,
-      "stockCount": 33,
-      "upCount": 3,
-      "downCount": 30,
-      "totalTurnover": 95.13,
-      "netInflow": -9.86,
-      "leaderName": "华阳股份",
-      "leaderChangePercent": 1.32,
-      "leaderCode": "",
-      "topStocks": [
-        "华阳股份"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "汽车整车",
-      "changePercent": -1.14,
-      "stockCount": 23,
-      "upCount": 2,
-      "downCount": 21,
-      "totalTurnover": 69.83,
-      "netInflow": -9.76,
-      "leaderName": "千里科技",
-      "leaderChangePercent": 10.03,
-      "leaderCode": "",
-      "topStocks": [
-        "千里科技"
-      ],
-      "limitUpCount": 0
-    },
-    {
-      "name": "光伏设备",
-      "changePercent": -1.3,
-      "stockCount": 71,
-      "upCount": 11,
-      "downCount": 60,
-      "totalTurnover": 123.74,
-      "netInflow": -20.18,
-      "leaderName": "琏升科技",
-      "leaderChangePercent": 6.85,
-      "leaderCode": "",
-      "topStocks": [
-        "琏升科技"
+        "雪祺电气"
       ],
       "limitUpCount": 0
     }
@@ -14336,118 +14127,6 @@
       }
     },
     {
-      "code": "000530",
-      "name": "冰山冷热",
-      "closePrice": 10.2,
-      "changePercent": -8.36,
-      "turnover": 0,
-      "netBuy": 3.38,
-      "buyAmount": 87.23,
-      "sellAmount": 83.85,
-      "reason": "68家机构卖出, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "buyAmount": 0.57,
-            "sellAmount": 0.42,
-            "netAmount": 0.15
-          },
-          {
-            "direction": "buy",
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "buyAmount": 0.58,
-            "sellAmount": 0.44,
-            "netAmount": 0.14
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 10.65,
-            "sellAmount": 14.26,
-            "netAmount": -3.61
-          },
-          {
-            "direction": "sell",
-            "seat": "国泰海通证券股份有限公司武汉紫阳东路证券营业部",
-            "buyAmount": 0.01,
-            "sellAmount": 1.02,
-            "netAmount": -1.01
-          },
-          {
-            "direction": "sell",
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "buyAmount": 2.89,
-            "sellAmount": 2.37,
-            "netAmount": 0.51
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "000530",
-          "name": "冰山冷热",
-          "reason": "68家机构卖出, 成功率"
-        },
-        "tags": [
-          "普通"
-        ],
-        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
-        "structured_buy_list": [
-          {
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 15000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "name": "拉萨天团-金融城",
-            "type": "散户集中营",
-            "style": "高频量化/抢帽子",
-            "icon": "👥",
-            "net_amount": 14000000.000000002
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -361000000.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司武汉紫阳东路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -101000000.0
-          },
-          {
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 51000000.0
-          }
-        ],
-        "force_distribution": {
-          "普通营业部": 51.7,
-          "散户集中营": 48.3
-        }
-      }
-    },
-    {
       "code": "002642",
       "name": "荣联科技",
       "closePrice": 10.08,
@@ -14617,6 +14296,118 @@
         "force_distribution": {
           "散户集中营": 65.5,
           "机构": 34.5
+        }
+      }
+    },
+    {
+      "code": "000530",
+      "name": "冰山冷热",
+      "closePrice": 10.2,
+      "changePercent": -8.36,
+      "turnover": 0,
+      "netBuy": 2.22,
+      "buyAmount": 83.94,
+      "sellAmount": 81.72,
+      "reason": "66家机构卖出, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.57,
+            "sellAmount": 0.42,
+            "netAmount": 0.15
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.58,
+            "sellAmount": 0.44,
+            "netAmount": 0.14
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 10.65,
+            "sellAmount": 14.26,
+            "netAmount": -3.61
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司武汉紫阳东路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 1.02,
+            "netAmount": -1.01
+          },
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 2.89,
+            "sellAmount": 2.37,
+            "netAmount": 0.51
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "000530",
+          "name": "冰山冷热",
+          "reason": "66家机构卖出, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 15000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 14000000.000000002
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -361000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司武汉紫阳东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -101000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 51000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 51.7,
+          "散户集中营": 48.3
         }
       }
     },
@@ -15260,149 +15051,6 @@
         "force_distribution": {
           "普通营业部": 88.6,
           "散户集中营": 11.4
-        }
-      }
-    },
-    {
-      "code": "000678",
-      "name": "襄阳轴承",
-      "closePrice": 18.46,
-      "changePercent": 10.01,
-      "turnover": 0,
-      "netBuy": 1.54,
-      "buyAmount": 53.02,
-      "sellAmount": 51.48,
-      "reason": "38家机构买卖, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "buyAmount": 0.83,
-            "sellAmount": 0.02,
-            "netAmount": 0.8
-          },
-          {
-            "direction": "buy",
-            "seat": "国新证券股份有限公司北京分公司",
-            "buyAmount": 0.81,
-            "sellAmount": 0.0,
-            "netAmount": 0.8
-          },
-          {
-            "direction": "buy",
-            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
-            "buyAmount": 0.79,
-            "sellAmount": 0.0,
-            "netAmount": 0.79
-          },
-          {
-            "direction": "buy",
-            "seat": "开源证券股份有限公司西安西大街证券营业部",
-            "buyAmount": 0.74,
-            "sellAmount": 0.0,
-            "netAmount": 0.74
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "buyAmount": 0.08,
-            "sellAmount": 0.21,
-            "netAmount": -0.14
-          },
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 0.56,
-            "sellAmount": 0.67,
-            "netAmount": -0.1
-          },
-          {
-            "direction": "sell",
-            "seat": "深股通专用",
-            "buyAmount": 2.07,
-            "sellAmount": 1.69,
-            "netAmount": 0.38
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "000678",
-          "name": "襄阳轴承",
-          "reason": "38家机构买卖, 成功率"
-        },
-        "tags": [
-          "游资接力",
-          "次新博弈"
-        ],
-        "summary_text": "【章盟主】领衔买入 0.80 亿,买方合计 3.13 亿。卖方无知名游资,看次日承接。",
-        "structured_buy_list": [
-          {
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "name": "章盟主",
-            "type": "一线游资",
-            "style": "点火打板",
-            "icon": "🔥",
-            "net_amount": 80000000.0
-          },
-          {
-            "seat": "国新证券股份有限公司北京分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 80000000.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 79000000.0
-          },
-          {
-            "seat": "开源证券股份有限公司西安西大街证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 74000000.0
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -14000000.000000002
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -10000000.0
-          },
-          {
-            "seat": "深股通专用",
-            "name": "北向资金",
-            "type": "外资",
-            "style": "配置型",
-            "icon": "🌐",
-            "net_amount": 38000000.0
-          }
-        ],
-        "force_distribution": {
-          "普通营业部": 74.4,
-          "一线游资": 25.6
         }
       }
     },
@@ -16575,6 +16223,149 @@
         ],
         "force_distribution": {
           "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "000678",
+      "name": "襄阳轴承",
+      "closePrice": 18.46,
+      "changePercent": 10.01,
+      "turnover": 0,
+      "netBuy": 0.51,
+      "buyAmount": 46.27,
+      "sellAmount": 45.76,
+      "reason": "32家机构买卖, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "buyAmount": 0.83,
+            "sellAmount": 0.02,
+            "netAmount": 0.8
+          },
+          {
+            "direction": "buy",
+            "seat": "国新证券股份有限公司北京分公司",
+            "buyAmount": 0.81,
+            "sellAmount": 0.0,
+            "netAmount": 0.8
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
+            "buyAmount": 0.79,
+            "sellAmount": 0.0,
+            "netAmount": 0.79
+          },
+          {
+            "direction": "buy",
+            "seat": "开源证券股份有限公司西安西大街证券营业部",
+            "buyAmount": 0.74,
+            "sellAmount": 0.0,
+            "netAmount": 0.74
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.08,
+            "sellAmount": 0.21,
+            "netAmount": -0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 0.56,
+            "sellAmount": 0.67,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "深股通专用",
+            "buyAmount": 2.07,
+            "sellAmount": 1.69,
+            "netAmount": 0.38
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "000678",
+          "name": "襄阳轴承",
+          "reason": "32家机构买卖, 成功率"
+        },
+        "tags": [
+          "游资接力",
+          "次新博弈"
+        ],
+        "summary_text": "【章盟主】领衔买入 0.80 亿,买方合计 3.13 亿。卖方无知名游资,看次日承接。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": 80000000.0
+          },
+          {
+            "seat": "国新证券股份有限公司北京分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 80000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 79000000.0
+          },
+          {
+            "seat": "开源证券股份有限公司西安西大街证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 74000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -14000000.000000002
+          },
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "深股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 38000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 74.4,
+          "一线游资": 25.6
         }
       }
     },
@@ -22424,68 +22215,6 @@
       }
     },
     {
-      "code": "301313",
-      "name": "凡拓数创",
-      "closePrice": 71.77,
-      "changePercent": -1.08,
-      "turnover": 0,
-      "netBuy": -0.76,
-      "buyAmount": 57.08,
-      "sellAmount": 57.84,
-      "reason": "85家机构买卖, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 3.42,
-            "sellAmount": 5.04,
-            "netAmount": -1.61
-          },
-          {
-            "direction": "sell",
-            "seat": "财通证券股份有限公司绍兴解放大道证券营业部",
-            "buyAmount": 0.72,
-            "sellAmount": 0.69,
-            "netAmount": 0.03
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "301313",
-          "name": "凡拓数创",
-          "reason": "85家机构买卖, 成功率"
-        },
-        "tags": [
-          "冷门"
-        ],
-        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
-        "structured_buy_list": [],
-        "structured_sell_list": [
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -161000000.0
-          },
-          {
-            "seat": "财通证券股份有限公司绍兴解放大道证券营业部",
-            "name": "赵老哥",
-            "type": "一线游资",
-            "style": "超短接力",
-            "icon": "⚡",
-            "net_amount": 3000000.0
-          }
-        ],
-        "force_distribution": {}
-      }
-    },
-    {
       "code": "002015",
       "name": "协鑫能科",
       "closePrice": 9.54,
@@ -22678,14 +22407,76 @@
       }
     },
     {
+      "code": "301313",
+      "name": "凡拓数创",
+      "closePrice": 71.77,
+      "changePercent": -1.08,
+      "turnover": 0,
+      "netBuy": -2.26,
+      "buyAmount": 54.42,
+      "sellAmount": 56.68,
+      "reason": "81家机构买卖, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 3.42,
+            "sellAmount": 5.04,
+            "netAmount": -1.61
+          },
+          {
+            "direction": "sell",
+            "seat": "财通证券股份有限公司绍兴解放大道证券营业部",
+            "buyAmount": 0.72,
+            "sellAmount": 0.69,
+            "netAmount": 0.03
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "301313",
+          "name": "凡拓数创",
+          "reason": "81家机构买卖, 成功率"
+        },
+        "tags": [
+          "冷门"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [],
+        "structured_sell_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": -161000000.0
+          },
+          {
+            "seat": "财通证券股份有限公司绍兴解放大道证券营业部",
+            "name": "赵老哥",
+            "type": "一线游资",
+            "style": "超短接力",
+            "icon": "⚡",
+            "net_amount": 3000000.0
+          }
+        ],
+        "force_distribution": {}
+      }
+    },
+    {
       "code": "002086",
       "name": "东方海洋",
       "closePrice": 6.76,
       "changePercent": -3.15,
       "turnover": 0,
-      "netBuy": -4.46,
-      "buyAmount": 81.89,
-      "sellAmount": 86.36,
+      "netBuy": -4.7,
+      "buyAmount": 79.06,
+      "sellAmount": 83.76,
       "reason": "27家机构买入, 成功率",
       "isMockSeats": false,
       "details": {
@@ -23045,9 +22836,9 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-17 21:52:36",
-      "tradeDate": "20261217",
-      "tradeDateSlash": "26/12/17"
+      "generatedAt": "2026-12-18 01:00:33",
+      "tradeDate": "20261218",
+      "tradeDateSlash": "26/12/18"
     },
     "sealCards": [
       {
@@ -23774,7 +23565,7 @@
     "bigLoser": [],
     "loserChain": [],
     "loserIntersection": [],
-    "prevLimitUpCount": 32,
+    "prevLimitUpCount": 48,
     "systemWarning": false,
     "north": [
       {
