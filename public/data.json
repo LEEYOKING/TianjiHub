@@ -8141,12 +8141,6 @@
     },
     "marginHistory": [
       {
-        "date": "2026-09-15",
-        "margin_balance": 13284.42,
-        "margin_balance_diff": 0.7,
-        "sh_close": 3864.28
-      },
-      {
         "date": "2026-09-16",
         "margin_balance": 13331.97,
         "margin_balance_diff": 47.55,
@@ -8499,6 +8493,12 @@
         "margin_balance": 11545.07,
         "margin_balance_diff": 9.71,
         "sh_close": 3627.56
+      },
+      {
+        "date": "2026-12-16",
+        "margin_balance": 11538.67,
+        "margin_balance_diff": -6.4,
+        "sh_close": 3622.14
       }
     ]
   },
