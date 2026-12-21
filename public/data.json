@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-21 21:31:33",
+    "generatedAt": "2026-12-22 03:55:01",
     "tradeDate": "20261221",
     "tradeDateSlash": "26/12/21",
     "nextTradeDate": "2026-12-22",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261221",
     "tradeDateSlash": "26/12/21",
-    "generatedAt": "2026-12-21 21:31",
+    "generatedAt": "2026-12-22 03:55",
     "marketTurnover": 13686.39,
     "turnoverDiff": 120.97,
     "marketTemperature": {
@@ -5604,10 +5604,10 @@
         "max_boards": 4,
         "broken_rate": "26%",
         "broken_count": 31,
-        "yest_perf": "+3.0%",
-        "yest_perf_value": 3.01,
-        "promote_rate": "8%",
-        "promote_rate_value": 0.075,
+        "yest_perf": "+11.5%",
+        "yest_perf_value": 11.52,
+        "promote_rate": "4%",
+        "promote_rate_value": 0.03896103896103896,
         "limit_ratio": "8.6"
       },
       "dimension_scores": {
@@ -7777,7 +7777,7 @@
       "sz127118"
     ],
     "mainCapitalFlow20d": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "total_net_inflow": 484.2,
       "industries": [
         {
@@ -25563,7 +25563,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-21 18:25:29",
+      "generatedAt": "2026-12-21 21:45:03",
       "tradeDate": "20261221",
       "tradeDateSlash": "26/12/21"
     },
