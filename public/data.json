@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23 01:38:53",
+    "generatedAt": "2026-12-23 03:58:37",
     "tradeDate": "20261222",
     "tradeDateSlash": "26/12/22",
     "nextTradeDate": "2026-12-23",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261222",
     "tradeDateSlash": "26/12/22",
-    "generatedAt": "2026-12-23 01:38",
+    "generatedAt": "2026-12-23 03:58",
     "marketTurnover": 14433.15,
     "turnoverDiff": 746.76,
     "marketTemperature": {
@@ -23435,9 +23435,9 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-22 21:44:25",
-      "tradeDate": "20261222",
-      "tradeDateSlash": "26/12/22"
+      "generatedAt": "2026-12-23 01:50:37",
+      "tradeDate": "20261223",
+      "tradeDateSlash": "26/12/23"
     },
     "sealCards": [
       {
@@ -23924,7 +23924,7 @@
     "bigLoser": [],
     "loserChain": [],
     "loserIntersection": [],
-    "prevLimitUpCount": 86,
+    "prevLimitUpCount": 32,
     "systemWarning": false,
     "north": [
       {
