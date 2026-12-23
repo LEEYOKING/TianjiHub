@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23 21:37:13",
-    "tradeDate": "20261223",
-    "tradeDateSlash": "26/12/23"
+    "generatedAt": "2026-12-24 01:40:38",
+    "tradeDate": "20261224",
+    "tradeDateSlash": "26/12/24"
   },
   "sealCards": [
     {
@@ -486,7 +486,134 @@
       "isLateSeal": false
     }
   ],
-  "bigLoser": [],
+  "bigLoser": [
+    {
+      "code": "920575",
+      "name": "*ST康乐",
+      "industry": "-",
+      "changePercent": -17.93,
+      "turnoverRate": 15.76
+    },
+    {
+      "code": "600719",
+      "name": "大连热电",
+      "industry": "-",
+      "changePercent": -8.15,
+      "turnoverRate": 20.48
+    },
+    {
+      "code": "603278",
+      "name": "大业股份",
+      "industry": "-",
+      "changePercent": -7.35,
+      "turnoverRate": 17.42
+    },
+    {
+      "code": "603316",
+      "name": "诚邦股份",
+      "industry": "-",
+      "changePercent": -9.48,
+      "turnoverRate": 17.14
+    },
+    {
+      "code": "688130",
+      "name": "*ST晶华",
+      "industry": "-",
+      "changePercent": -20.09,
+      "turnoverRate": 22.91
+    },
+    {
+      "code": "688797",
+      "name": "臻宝科技",
+      "industry": "-",
+      "changePercent": -8.12,
+      "turnoverRate": 15.04
+    },
+    {
+      "code": "688827",
+      "name": "钶锐锶",
+      "industry": "-",
+      "changePercent": -9.97,
+      "turnoverRate": 30.36
+    },
+    {
+      "code": "000586",
+      "name": "汇源通信",
+      "industry": "-",
+      "changePercent": -9.96,
+      "turnoverRate": 17.1
+    },
+    {
+      "code": "002045",
+      "name": "国光电器",
+      "industry": "-",
+      "changePercent": -9.98,
+      "turnoverRate": 32.88
+    },
+    {
+      "code": "002163",
+      "name": "海南发展",
+      "industry": "-",
+      "changePercent": -7.82,
+      "turnoverRate": 16.27
+    },
+    {
+      "code": "002467",
+      "name": "二六三",
+      "industry": "-",
+      "changePercent": -8.77,
+      "turnoverRate": 42.28
+    },
+    {
+      "code": "002931",
+      "name": "锋龙股份",
+      "industry": "-",
+      "changePercent": -10.0,
+      "turnoverRate": 15.18
+    },
+    {
+      "code": "003029",
+      "name": "吉大正元",
+      "industry": "-",
+      "changePercent": -8.0,
+      "turnoverRate": 22.07
+    },
+    {
+      "code": "300044",
+      "name": "*ST赛为",
+      "industry": "-",
+      "changePercent": -19.12,
+      "turnoverRate": 25.12
+    },
+    {
+      "code": "300086",
+      "name": "康芝药业",
+      "industry": "-",
+      "changePercent": -8.67,
+      "turnoverRate": 17.12
+    },
+    {
+      "code": "300553",
+      "name": "集智股份",
+      "industry": "-",
+      "changePercent": -16.58,
+      "turnoverRate": 16.7
+    },
+    {
+      "code": "301259",
+      "name": "艾布鲁",
+      "industry": "-",
+      "changePercent": -18.06,
+      "turnoverRate": 26.34
+    },
+    {
+      "code": "301287",
+      "name": "康力源",
+      "industry": "-",
+      "changePercent": -12.45,
+      "turnoverRate": 36.22
+    }
+  ],
   "loserChain": [],
   "loserIntersection": [],
   "prevLimitUpCount": 32,
