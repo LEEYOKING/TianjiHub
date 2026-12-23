@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-23 21:31:30",
+    "generatedAt": "2026-12-24 01:30:29",
     "tradeDate": "20261223",
     "tradeDateSlash": "26/12/23",
     "nextTradeDate": "2026-12-24",
@@ -5591,11 +5591,11 @@
   "marketOverview": {
     "tradeDate": "20261223",
     "tradeDateSlash": "26/12/23",
-    "generatedAt": "2026-12-23 21:31",
+    "generatedAt": "2026-12-24 01:30",
     "marketTurnover": 13191.36,
     "turnoverDiff": -1241.79,
     "marketTemperature": {
-      "temperature": 53,
+      "temperature": 58,
       "status": "常温震荡",
       "statusDesc": "无明显主线,轮动快",
       "details": {
@@ -5604,17 +5604,17 @@
         "max_boards": 5,
         "broken_rate": "36%",
         "broken_count": 18,
-        "yest_perf": "+1.5%",
-        "yest_perf_value": 1.48,
-        "promote_rate": "20%",
-        "promote_rate_value": 0.2,
+        "yest_perf": "+10.6%",
+        "yest_perf_value": 10.64,
+        "promote_rate": "15%",
+        "promote_rate_value": 0.14814814814814814,
         "limit_ratio": "1.3"
       },
       "dimension_scores": {
         "涨跌停对比": 0,
         "连板高度": 8,
         "炸板率": -5,
-        "昨日涨停今日": 5,
+        "昨日涨停今日": 10,
         "晋级率": -5
       }
     },
@@ -7778,7 +7778,7 @@
       "sz127120"
     ],
     "mainCapitalFlow20d": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "total_net_inflow": -600.49,
       "industries": [
         {
@@ -11793,7 +11793,7 @@
       "closePrice": 11.72,
       "changePercent": 19.96,
       "turnover": 8.53,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 7.3,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -11804,7 +11804,7 @@
       "closePrice": 10.09,
       "changePercent": 10.03,
       "turnover": 15.9,
-      "volumeMultiple": 16.0,
+      "volumeMultiple": 14.7,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -11826,7 +11826,7 @@
       "closePrice": 34.43,
       "changePercent": 10.0,
       "turnover": 1.34,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -11837,7 +11837,7 @@
       "closePrice": 8.81,
       "changePercent": 9.99,
       "turnover": 2.71,
-      "volumeMultiple": 9.3,
+      "volumeMultiple": 9.6,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -11848,7 +11848,7 @@
       "closePrice": 13.77,
       "changePercent": 9.98,
       "turnover": 3.02,
-      "volumeMultiple": 2.7,
+      "volumeMultiple": 3.1,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -11859,7 +11859,7 @@
       "closePrice": 6.75,
       "changePercent": 9.93,
       "turnover": 4.2,
-      "volumeMultiple": 5.2,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -11870,7 +11870,7 @@
       "closePrice": 49.09,
       "changePercent": 9.8,
       "turnover": 14.2,
-      "volumeMultiple": 5.8,
+      "volumeMultiple": 4.7,
       "isNewHigh": true,
       "isLimitUp": false
     }
@@ -11883,7 +11883,7 @@
       "closePrice": 11.72,
       "changePercent": 19.96,
       "turnover": 8.53,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 7.3,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 19.96
@@ -11895,7 +11895,7 @@
       "closePrice": 10.09,
       "changePercent": 10.03,
       "turnover": 15.9,
-      "volumeMultiple": 16.0,
+      "volumeMultiple": 14.7,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 10.03
@@ -11919,7 +11919,7 @@
       "closePrice": 34.43,
       "changePercent": 10.0,
       "turnover": 1.34,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 10.0
@@ -11943,7 +11943,7 @@
       "closePrice": 8.81,
       "changePercent": 9.99,
       "turnover": 2.71,
-      "volumeMultiple": 9.3,
+      "volumeMultiple": 9.6,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 9.99
@@ -11955,7 +11955,7 @@
       "closePrice": 13.77,
       "changePercent": 9.98,
       "turnover": 3.02,
-      "volumeMultiple": 2.7,
+      "volumeMultiple": 3.1,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 9.98
@@ -11967,7 +11967,7 @@
       "closePrice": 6.75,
       "changePercent": 9.93,
       "turnover": 4.2,
-      "volumeMultiple": 5.2,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 9.93
@@ -11981,7 +11981,7 @@
       "closePrice": 18.36,
       "changePercent": 7.56,
       "turnover": 23.29,
-      "volumeMultiple": 16.5,
+      "volumeMultiple": 16.3,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 7.56
@@ -11993,7 +11993,7 @@
       "closePrice": 10.73,
       "changePercent": 5.92,
       "turnover": 6.06,
-      "volumeMultiple": 16.8,
+      "volumeMultiple": 16.6,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 5.92
@@ -12005,7 +12005,7 @@
       "closePrice": 11.48,
       "changePercent": 5.81,
       "turnover": 37.95,
-      "volumeMultiple": 23.3,
+      "volumeMultiple": 23.7,
       "isNewHigh": false,
       "isLimitUp": false,
       "breakoutPercent": 5.81
@@ -12017,7 +12017,7 @@
       "closePrice": 21.44,
       "changePercent": 5.72,
       "turnover": 1.73,
-      "volumeMultiple": 5.6,
+      "volumeMultiple": 5.5,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 5.72
@@ -12029,7 +12029,7 @@
       "closePrice": 18.21,
       "changePercent": 5.5,
       "turnover": 24.99,
-      "volumeMultiple": 15.5,
+      "volumeMultiple": 16.4,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 5.5
@@ -12041,7 +12041,7 @@
       "closePrice": 4.92,
       "changePercent": 5.13,
       "turnover": 7.48,
-      "volumeMultiple": 4.3,
+      "volumeMultiple": 4.1,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 5.13
@@ -12055,7 +12055,7 @@
       "closePrice": 11.72,
       "changePercent": 19.96,
       "turnover": 8.53,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 7.3,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -12077,7 +12077,7 @@
       "closePrice": 10.09,
       "changePercent": 10.03,
       "turnover": 15.9,
-      "volumeMultiple": 16.0,
+      "volumeMultiple": 14.7,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -12121,7 +12121,7 @@
       "closePrice": 8.35,
       "changePercent": 10.01,
       "turnover": 9.42,
-      "volumeMultiple": 4.4,
+      "volumeMultiple": 4.3,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -12132,7 +12132,7 @@
       "closePrice": 11.1,
       "changePercent": 10.01,
       "turnover": 4.11,
-      "volumeMultiple": 0.7,
+      "volumeMultiple": 0.6,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -12143,7 +12143,7 @@
       "closePrice": 15.51,
       "changePercent": 10.0,
       "turnover": 0.98,
-      "volumeMultiple": 0.4,
+      "volumeMultiple": 0.3,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -12154,7 +12154,7 @@
       "closePrice": 34.43,
       "changePercent": 10.0,
       "turnover": 1.34,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 4.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -12165,7 +12165,7 @@
       "closePrice": 10.34,
       "changePercent": 10.0,
       "turnover": 2.97,
-      "volumeMultiple": 7.1,
+      "volumeMultiple": 7.6,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -12187,7 +12187,7 @@
       "closePrice": 8.81,
       "changePercent": 9.99,
       "turnover": 2.71,
-      "volumeMultiple": 9.3,
+      "volumeMultiple": 9.6,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -12198,7 +12198,7 @@
       "closePrice": 13.77,
       "changePercent": 9.98,
       "turnover": 3.02,
-      "volumeMultiple": 2.7,
+      "volumeMultiple": 3.1,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -12220,7 +12220,7 @@
       "closePrice": 6.75,
       "changePercent": 9.93,
       "turnover": 4.2,
-      "volumeMultiple": 5.2,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -12231,7 +12231,7 @@
       "closePrice": 49.09,
       "changePercent": 9.8,
       "turnover": 14.2,
-      "volumeMultiple": 5.8,
+      "volumeMultiple": 4.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12242,7 +12242,7 @@
       "closePrice": 18.36,
       "changePercent": 7.56,
       "turnover": 23.29,
-      "volumeMultiple": 16.5,
+      "volumeMultiple": 16.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12253,7 +12253,7 @@
       "closePrice": 27.95,
       "changePercent": 7.05,
       "turnover": 1.72,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12264,7 +12264,7 @@
       "closePrice": 10.73,
       "changePercent": 5.92,
       "turnover": 6.06,
-      "volumeMultiple": 16.8,
+      "volumeMultiple": 16.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12275,7 +12275,7 @@
       "closePrice": 11.48,
       "changePercent": 5.81,
       "turnover": 37.95,
-      "volumeMultiple": 23.3,
+      "volumeMultiple": 23.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -12286,7 +12286,7 @@
       "closePrice": 21.44,
       "changePercent": 5.72,
       "turnover": 1.73,
-      "volumeMultiple": 5.6,
+      "volumeMultiple": 5.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12297,7 +12297,7 @@
       "closePrice": 18.21,
       "changePercent": 5.5,
       "turnover": 24.99,
-      "volumeMultiple": 15.5,
+      "volumeMultiple": 16.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12308,7 +12308,7 @@
       "closePrice": 140.51,
       "changePercent": 5.48,
       "turnover": 1.63,
-      "volumeMultiple": 1.5,
+      "volumeMultiple": 1.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12319,7 +12319,7 @@
       "closePrice": 4.92,
       "changePercent": 5.13,
       "turnover": 7.48,
-      "volumeMultiple": 4.3,
+      "volumeMultiple": 4.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12341,7 +12341,7 @@
       "closePrice": 11.32,
       "changePercent": 5.01,
       "turnover": 2.8,
-      "volumeMultiple": 4.7,
+      "volumeMultiple": 4.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12363,7 +12363,7 @@
       "closePrice": 4.07,
       "changePercent": 4.36,
       "turnover": 2.39,
-      "volumeMultiple": 3.5,
+      "volumeMultiple": 3.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12385,7 +12385,7 @@
       "closePrice": 7.64,
       "changePercent": 4.23,
       "turnover": 4.41,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12396,7 +12396,7 @@
       "closePrice": 10.16,
       "changePercent": 4.21,
       "turnover": 16.0,
-      "volumeMultiple": 7.2,
+      "volumeMultiple": 7.1,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -12418,7 +12418,7 @@
       "closePrice": 12.05,
       "changePercent": 4.06,
       "turnover": 14.94,
-      "volumeMultiple": 9.3,
+      "volumeMultiple": 10.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12429,7 +12429,7 @@
       "closePrice": 3.89,
       "changePercent": 4.01,
       "turnover": 4.05,
-      "volumeMultiple": 1.6,
+      "volumeMultiple": 1.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12440,7 +12440,7 @@
       "closePrice": 20.9,
       "changePercent": 3.67,
       "turnover": 2.9,
-      "volumeMultiple": 1.6,
+      "volumeMultiple": 1.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12451,7 +12451,7 @@
       "closePrice": 37.69,
       "changePercent": 3.49,
       "turnover": 12.06,
-      "volumeMultiple": 22.7,
+      "volumeMultiple": 23.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12462,7 +12462,7 @@
       "closePrice": 8.35,
       "changePercent": 3.47,
       "turnover": 13.09,
-      "volumeMultiple": 1.2,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12473,7 +12473,7 @@
       "closePrice": 46.31,
       "changePercent": 3.46,
       "turnover": 6.02,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12484,7 +12484,7 @@
       "closePrice": 24.3,
       "changePercent": 3.4,
       "turnover": 1.17,
-      "volumeMultiple": 4.0,
+      "volumeMultiple": 4.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12495,7 +12495,7 @@
       "closePrice": 32.35,
       "changePercent": 3.32,
       "turnover": 1.08,
-      "volumeMultiple": 3.2,
+      "volumeMultiple": 3.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12506,7 +12506,7 @@
       "closePrice": 40.73,
       "changePercent": 3.24,
       "turnover": 3.05,
-      "volumeMultiple": 11.0,
+      "volumeMultiple": 10.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12517,7 +12517,7 @@
       "closePrice": 10.72,
       "changePercent": 2.98,
       "turnover": 3.65,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12528,7 +12528,7 @@
       "closePrice": 13.43,
       "changePercent": 2.91,
       "turnover": 6.5,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12539,7 +12539,7 @@
       "closePrice": 1.1,
       "changePercent": 2.8,
       "turnover": 4.73,
-      "volumeMultiple": 4.9,
+      "volumeMultiple": 4.3,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -12550,7 +12550,7 @@
       "closePrice": 14.18,
       "changePercent": 2.6,
       "turnover": 16.11,
-      "volumeMultiple": 11.1,
+      "volumeMultiple": 10.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12561,7 +12561,7 @@
       "closePrice": 56.29,
       "changePercent": 2.57,
       "turnover": 11.67,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 7.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12572,7 +12572,7 @@
       "closePrice": 10.44,
       "changePercent": 2.55,
       "turnover": 8.75,
-      "volumeMultiple": 13.6,
+      "volumeMultiple": 14.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12594,7 +12594,7 @@
       "closePrice": 11.08,
       "changePercent": 2.5,
       "turnover": 1.64,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12605,7 +12605,7 @@
       "closePrice": 11.94,
       "changePercent": 2.4,
       "turnover": 7.05,
-      "volumeMultiple": 10.5,
+      "volumeMultiple": 10.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12616,7 +12616,7 @@
       "closePrice": 5.33,
       "changePercent": 2.3,
       "turnover": 4.15,
-      "volumeMultiple": 2.3,
+      "volumeMultiple": 2.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12627,7 +12627,7 @@
       "closePrice": 67.51,
       "changePercent": 2.23,
       "turnover": 2.23,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12638,7 +12638,7 @@
       "closePrice": 56.8,
       "changePercent": 2.2,
       "turnover": 0.85,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12649,7 +12649,7 @@
       "closePrice": 6.08,
       "changePercent": 2.18,
       "turnover": 3.48,
-      "volumeMultiple": 1.2,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12660,7 +12660,7 @@
       "closePrice": 27.0,
       "changePercent": 2.16,
       "turnover": 3.42,
-      "volumeMultiple": 2.2,
+      "volumeMultiple": 2.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12671,7 +12671,7 @@
       "closePrice": 5.01,
       "changePercent": 2.04,
       "turnover": 3.08,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12682,7 +12682,7 @@
       "closePrice": 18.38,
       "changePercent": 1.88,
       "turnover": 15.01,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 1.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12715,7 +12715,7 @@
       "closePrice": 36.61,
       "changePercent": 1.75,
       "turnover": 0.81,
-      "volumeMultiple": 2.9,
+      "volumeMultiple": 3.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12726,7 +12726,7 @@
       "closePrice": 41.27,
       "changePercent": 1.55,
       "turnover": 5.64,
-      "volumeMultiple": 8.8,
+      "volumeMultiple": 8.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12737,7 +12737,7 @@
       "closePrice": 129.6,
       "changePercent": 1.49,
       "turnover": 4.97,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12748,7 +12748,7 @@
       "closePrice": 6.64,
       "changePercent": 1.37,
       "turnover": 2.48,
-      "volumeMultiple": 0.8,
+      "volumeMultiple": 0.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12759,7 +12759,7 @@
       "closePrice": 12.99,
       "changePercent": 1.33,
       "turnover": 5.89,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 0.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12770,7 +12770,7 @@
       "closePrice": 16.32,
       "changePercent": 1.24,
       "turnover": 1.32,
-      "volumeMultiple": 0.8,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12781,7 +12781,7 @@
       "closePrice": 23.94,
       "changePercent": 1.23,
       "turnover": 0.93,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12792,7 +12792,7 @@
       "closePrice": 57.01,
       "changePercent": 1.19,
       "turnover": 8.06,
-      "volumeMultiple": 6.3,
+      "volumeMultiple": 7.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12803,7 +12803,7 @@
       "closePrice": 28.32,
       "changePercent": 1.18,
       "turnover": 1.95,
-      "volumeMultiple": 0.9,
+      "volumeMultiple": 1.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12814,7 +12814,7 @@
       "closePrice": 6.3,
       "changePercent": 1.12,
       "turnover": 4.74,
-      "volumeMultiple": 1.7,
+      "volumeMultiple": 2.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12825,7 +12825,7 @@
       "closePrice": 36.34,
       "changePercent": 1.08,
       "turnover": 18.64,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12836,7 +12836,7 @@
       "closePrice": 4.92,
       "changePercent": 1.03,
       "turnover": 3.05,
-      "volumeMultiple": 2.8,
+      "volumeMultiple": 3.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12858,7 +12858,7 @@
       "closePrice": 34.61,
       "changePercent": 0.9,
       "turnover": 1.3,
-      "volumeMultiple": 0.9,
+      "volumeMultiple": 1.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12869,7 +12869,7 @@
       "closePrice": 7.17,
       "changePercent": 0.84,
       "turnover": 10.73,
-      "volumeMultiple": 15.7,
+      "volumeMultiple": 15.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12880,7 +12880,7 @@
       "closePrice": 7.77,
       "changePercent": 0.65,
       "turnover": 1.27,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12891,7 +12891,7 @@
       "closePrice": 1535.84,
       "changePercent": 0.38,
       "turnover": 46.68,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12902,7 +12902,7 @@
       "closePrice": 13.4,
       "changePercent": 0.22,
       "turnover": 4.5,
-      "volumeMultiple": 5.7,
+      "volumeMultiple": 5.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12946,7 +12946,7 @@
       "closePrice": 18.92,
       "changePercent": -0.21,
       "turnover": 4.05,
-      "volumeMultiple": 2.8,
+      "volumeMultiple": 2.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12957,7 +12957,7 @@
       "closePrice": 8.18,
       "changePercent": -0.37,
       "turnover": 1.48,
-      "volumeMultiple": 1.7,
+      "volumeMultiple": 1.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12979,7 +12979,7 @@
       "closePrice": 39.4,
       "changePercent": -0.76,
       "turnover": 5.74,
-      "volumeMultiple": 3.6,
+      "volumeMultiple": 2.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -12990,7 +12990,7 @@
       "closePrice": 33.08,
       "changePercent": -0.96,
       "turnover": 3.66,
-      "volumeMultiple": 0.5,
+      "volumeMultiple": 0.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13023,7 +13023,7 @@
       "closePrice": 47.21,
       "changePercent": -1.28,
       "turnover": 2.05,
-      "volumeMultiple": 3.5,
+      "volumeMultiple": 3.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13034,7 +13034,7 @@
       "closePrice": 83.14,
       "changePercent": -1.28,
       "turnover": 1.97,
-      "volumeMultiple": 0.5,
+      "volumeMultiple": 0.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13045,7 +13045,7 @@
       "closePrice": 25.79,
       "changePercent": -1.49,
       "turnover": 14.35,
-      "volumeMultiple": 4.4,
+      "volumeMultiple": 4.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13056,7 +13056,7 @@
       "closePrice": 7.26,
       "changePercent": -1.89,
       "turnover": 6.72,
-      "volumeMultiple": 12.0,
+      "volumeMultiple": 11.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13067,7 +13067,7 @@
       "closePrice": 33.3,
       "changePercent": -1.94,
       "turnover": 3.72,
-      "volumeMultiple": 6.6,
+      "volumeMultiple": 6.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13078,7 +13078,7 @@
       "closePrice": 16.29,
       "changePercent": -1.99,
       "turnover": 6.97,
-      "volumeMultiple": 6.0,
+      "volumeMultiple": 5.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13089,7 +13089,7 @@
       "closePrice": 12.63,
       "changePercent": -2.32,
       "turnover": 36.84,
-      "volumeMultiple": 29.2,
+      "volumeMultiple": 25.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13100,7 +13100,7 @@
       "closePrice": 5.89,
       "changePercent": -2.81,
       "turnover": 21.01,
-      "volumeMultiple": 17.6,
+      "volumeMultiple": 17.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13111,7 +13111,7 @@
       "closePrice": 3.97,
       "changePercent": -2.93,
       "turnover": 10.5,
-      "volumeMultiple": 4.6,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13122,7 +13122,7 @@
       "closePrice": 9.32,
       "changePercent": -3.62,
       "turnover": 6.46,
-      "volumeMultiple": 8.8,
+      "volumeMultiple": 9.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13133,7 +13133,7 @@
       "closePrice": 13.96,
       "changePercent": -3.79,
       "turnover": 6.02,
-      "volumeMultiple": 5.1,
+      "volumeMultiple": 4.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13144,7 +13144,7 @@
       "closePrice": 12.6,
       "changePercent": -3.96,
       "turnover": 15.0,
-      "volumeMultiple": 2.7,
+      "volumeMultiple": 2.6,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13155,7 +13155,7 @@
       "closePrice": 4.1,
       "changePercent": -6.39,
       "turnover": 2.79,
-      "volumeMultiple": 3.2,
+      "volumeMultiple": 2.8,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13166,7 +13166,7 @@
       "closePrice": 27.26,
       "changePercent": -6.93,
       "turnover": 6.41,
-      "volumeMultiple": 5.3,
+      "volumeMultiple": 4.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13177,7 +13177,7 @@
       "closePrice": 6.76,
       "changePercent": -8.77,
       "turnover": 40.62,
-      "volumeMultiple": 14.2,
+      "volumeMultiple": 9.1,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13188,7 +13188,7 @@
       "closePrice": 2.93,
       "changePercent": -9.85,
       "turnover": 7.76,
-      "volumeMultiple": 3.9,
+      "volumeMultiple": 3.3,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13199,7 +13199,7 @@
       "closePrice": 10.22,
       "changePercent": -9.96,
       "turnover": 3.41,
-      "volumeMultiple": 3.3,
+      "volumeMultiple": 3.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -13210,7 +13210,7 @@
       "closePrice": 12.0,
       "changePercent": -9.98,
       "turnover": 22.86,
-      "volumeMultiple": 10.0,
+      "volumeMultiple": 9.4,
       "isNewHigh": false,
       "isLimitUp": false
     }
@@ -13222,10 +13222,10 @@
       "closePrice": 37.03,
       "changePercent": 10.01,
       "turnover": 0,
-      "netBuy": 13.89,
-      "buyAmount": 48.24,
-      "sellAmount": 34.35,
-      "reason": "13家机构卖出, 成功率",
+      "netBuy": 10.67,
+      "buyAmount": 42.92,
+      "sellAmount": 32.25,
+      "reason": "11家机构卖出, 成功率",
       "isMockSeats": false,
       "details": {
         "buys": [
@@ -13307,7 +13307,7 @@
         "stock_info": {
           "code": "002242",
           "name": "九阳股份",
-          "reason": "13家机构卖出, 成功率"
+          "reason": "11家机构卖出, 成功率"
         },
         "tags": [
           "游资合力",
@@ -13401,117 +13401,6 @@
         "force_distribution": {
           "一线游资": 51.6,
           "普通营业部": 48.4
-        }
-      }
-    },
-    {
-      "code": "002642",
-      "name": "荣联科技",
-      "closePrice": 12.63,
-      "changePercent": -2.32,
-      "turnover": 0,
-      "netBuy": 6.0,
-      "buyAmount": 70.19,
-      "sellAmount": 64.19,
-      "reason": "37家机构买入, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "buyAmount": 0.85,
-            "sellAmount": 0.62,
-            "netAmount": 0.23
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "buyAmount": 0.14,
-            "sellAmount": 2.22,
-            "netAmount": -2.08
-          },
-          {
-            "direction": "sell",
-            "seat": "平安证券股份有限公司绍兴解放大道证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.74,
-            "netAmount": -0.74
-          },
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 5.01,
-            "sellAmount": 4.1,
-            "netAmount": 0.91
-          },
-          {
-            "direction": "sell",
-            "seat": "深股通专用",
-            "buyAmount": 5.53,
-            "sellAmount": 4.46,
-            "netAmount": 1.07
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "002642",
-          "name": "荣联科技",
-          "reason": "37家机构买入, 成功率"
-        },
-        "tags": [
-          "普通"
-        ],
-        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
-        "structured_buy_list": [
-          {
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 23000000.0
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "name": "章盟主",
-            "type": "一线游资",
-            "style": "点火打板",
-            "icon": "🔥",
-            "net_amount": -208000000.0
-          },
-          {
-            "seat": "平安证券股份有限公司绍兴解放大道证券营业部",
-            "name": "赵老哥",
-            "type": "一线游资",
-            "style": "超短接力",
-            "icon": "⚡",
-            "net_amount": -74000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": 91000000.0
-          },
-          {
-            "seat": "深股通专用",
-            "name": "北向资金",
-            "type": "外资",
-            "style": "配置型",
-            "icon": "🌐",
-            "net_amount": 107000000.0
-          }
-        ],
-        "force_distribution": {
-          "普通营业部": 100.0
         }
       }
     },
@@ -13841,6 +13730,117 @@
         "force_distribution": {
           "普通营业部": 81.9,
           "外资": 18.1
+        }
+      }
+    },
+    {
+      "code": "002642",
+      "name": "荣联科技",
+      "closePrice": 12.63,
+      "changePercent": -2.32,
+      "turnover": 0,
+      "netBuy": 4.61,
+      "buyAmount": 68.23,
+      "sellAmount": 63.62,
+      "reason": "36家机构买卖, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.85,
+            "sellAmount": 0.62,
+            "netAmount": 0.23
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "buyAmount": 0.14,
+            "sellAmount": 2.22,
+            "netAmount": -2.08
+          },
+          {
+            "direction": "sell",
+            "seat": "平安证券股份有限公司绍兴解放大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.74,
+            "netAmount": -0.74
+          },
+          {
+            "direction": "sell",
+            "seat": "机构专用",
+            "buyAmount": 5.01,
+            "sellAmount": 4.1,
+            "netAmount": 0.91
+          },
+          {
+            "direction": "sell",
+            "seat": "深股通专用",
+            "buyAmount": 5.53,
+            "sellAmount": 4.46,
+            "netAmount": 1.07
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "002642",
+          "name": "荣联科技",
+          "reason": "36家机构买卖, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 23000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": -208000000.0
+          },
+          {
+            "seat": "平安证券股份有限公司绍兴解放大道证券营业部",
+            "name": "赵老哥",
+            "type": "一线游资",
+            "style": "超短接力",
+            "icon": "⚡",
+            "net_amount": -74000000.0
+          },
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": 91000000.0
+          },
+          {
+            "seat": "深股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 107000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 100.0
         }
       }
     },
@@ -14437,6 +14437,195 @@
         ],
         "force_distribution": {
           "普通营业部": 100.0
+        }
+      }
+    },
+    {
+      "code": "002086",
+      "name": "东方海洋",
+      "closePrice": 6.92,
+      "changePercent": 10.02,
+      "turnover": 0,
+      "netBuy": 1.76,
+      "buyAmount": 89.8,
+      "sellAmount": 88.04,
+      "reason": "30家机构买入, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "机构专用",
+            "buyAmount": 2.31,
+            "sellAmount": 0.23,
+            "netAmount": 2.08
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海分公司",
+            "buyAmount": 1.72,
+            "sellAmount": 0.0,
+            "netAmount": 1.72
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "buyAmount": 1.6,
+            "sellAmount": 0.02,
+            "netAmount": 1.58
+          },
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
+            "buyAmount": 0.81,
+            "sellAmount": 0.0,
+            "netAmount": 0.81
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 2.6,
+            "sellAmount": 4.26,
+            "netAmount": -1.66
+          },
+          {
+            "direction": "sell",
+            "seat": "平安证券股份有限公司深圳香蜜湖证券营业部",
+            "buyAmount": 0.66,
+            "sellAmount": 1.38,
+            "netAmount": -0.72
+          },
+          {
+            "direction": "sell",
+            "seat": "广发证券股份有限公司广州寺右新马路证券营业部",
+            "buyAmount": 0.71,
+            "sellAmount": 1.28,
+            "netAmount": -0.57
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.54,
+            "sellAmount": 0.81,
+            "netAmount": -0.27
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.89,
+            "sellAmount": 1.07,
+            "netAmount": -0.17
+          },
+          {
+            "direction": "sell",
+            "seat": "深股通专用",
+            "buyAmount": 10.48,
+            "sellAmount": 1.03,
+            "netAmount": 9.45
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "002086",
+          "name": "东方海洋",
+          "reason": "30家机构买入, 成功率"
+        },
+        "tags": [
+          "游资接力",
+          "次新博弈"
+        ],
+        "summary_text": "【机构资金】领衔买入 2.08 亿,买方合计 6.19 亿。卖方无知名游资,看次日承接。",
+        "structured_buy_list": [
+          {
+            "seat": "机构专用",
+            "name": "机构资金",
+            "type": "机构",
+            "style": "中长线价值",
+            "icon": "🏛",
+            "net_amount": 208000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海分公司",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": 172000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
+            "name": "章盟主",
+            "type": "一线游资",
+            "style": "点火打板",
+            "icon": "🔥",
+            "net_amount": 158000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 81000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -166000000.0
+          },
+          {
+            "seat": "平安证券股份有限公司深圳香蜜湖证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -72000000.0
+          },
+          {
+            "seat": "广发证券股份有限公司广州寺右新马路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -56999999.99999999
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -27000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": -17000000.0
+          },
+          {
+            "seat": "深股通专用",
+            "name": "北向资金",
+            "type": "外资",
+            "style": "配置型",
+            "icon": "🌐",
+            "net_amount": 944999999.9999999
+          }
+        ],
+        "force_distribution": {
+          "一线游资": 53.3,
+          "机构": 33.6,
+          "普通营业部": 13.1
         }
       }
     },
@@ -15759,6 +15948,178 @@
         "force_distribution": {
           "普通营业部": 56.6,
           "一线游资": 43.4
+        }
+      }
+    },
+    {
+      "code": "600467",
+      "name": "好当家",
+      "closePrice": 3.38,
+      "changePercent": 10.1,
+      "turnover": 0,
+      "netBuy": 0.65,
+      "buyAmount": 23.48,
+      "sellAmount": 22.83,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
+            "buyAmount": 0.37,
+            "sellAmount": 0.0,
+            "netAmount": 0.37
+          },
+          {
+            "direction": "buy",
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "buyAmount": 0.32,
+            "sellAmount": 0.0,
+            "netAmount": 0.32
+          },
+          {
+            "direction": "buy",
+            "seat": "中信证券股份有限公司上海分公司",
+            "buyAmount": 0.21,
+            "sellAmount": 0.0,
+            "netAmount": 0.21
+          },
+          {
+            "direction": "buy",
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "buyAmount": 0.19,
+            "sellAmount": 0.0,
+            "netAmount": 0.19
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.19,
+            "netAmount": -0.19
+          },
+          {
+            "direction": "sell",
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.14,
+            "netAmount": -0.14
+          },
+          {
+            "direction": "sell",
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.13,
+            "netAmount": -0.13
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.1,
+            "netAmount": -0.1
+          },
+          {
+            "direction": "sell",
+            "seat": "国泰海通证券股份有限公司总部",
+            "buyAmount": 0.3,
+            "sellAmount": 0.18,
+            "netAmount": 0.13
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "600467",
+          "name": "好当家",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 37000000.0
+          },
+          {
+            "seat": "开源证券股份有限公司西安太华路证券营业部",
+            "name": "方新侠",
+            "type": "一线游资",
+            "style": "潜伏锁仓",
+            "icon": "🛡",
+            "net_amount": 32000000.0
+          },
+          {
+            "seat": "中信证券股份有限公司上海分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 21000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海分公司",
+            "name": "炒股养家",
+            "type": "一线游资",
+            "style": "情绪博弈",
+            "icon": "🎯",
+            "net_amount": 19000000.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -19000000.0
+          },
+          {
+            "seat": "国信证券股份有限公司浙江互联网分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -14000000.000000002
+          },
+          {
+            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -13000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -10000000.0
+          },
+          {
+            "seat": "国泰海通证券股份有限公司总部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 13000000.0
+          }
+        ],
+        "force_distribution": {
+          "普通营业部": 53.2,
+          "一线游资": 46.8
         }
       }
     },
@@ -17209,6 +17570,178 @@
       }
     },
     {
+      "code": "688066",
+      "name": "*ST航图",
+      "closePrice": 0.8,
+      "changePercent": -20.0,
+      "turnover": 0,
+      "netBuy": 0.25,
+      "buyAmount": 17.26,
+      "sellAmount": 17.01,
+      "reason": "游资接力, 成功率",
+      "isMockSeats": false,
+      "details": {
+        "buys": [
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+            "buyAmount": 0.01,
+            "sellAmount": 0.0,
+            "netAmount": 0.01
+          },
+          {
+            "direction": "buy",
+            "seat": "华西证券股份有限公司成都龙泉驿区驿都西路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.0,
+            "netAmount": 0.0
+          }
+        ],
+        "sells": [
+          {
+            "direction": "sell",
+            "seat": "中泰证券股份有限公司深圳分公司",
+            "buyAmount": 0.0,
+            "sellAmount": 0.02,
+            "netAmount": -0.02
+          },
+          {
+            "direction": "sell",
+            "seat": "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司拉萨达孜区虎峰大道证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "财通证券股份有限公司安吉体育场证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.01
+          },
+          {
+            "direction": "sell",
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "buyAmount": 0.0,
+            "sellAmount": 0.01,
+            "netAmount": -0.0
+          }
+        ]
+      },
+      "interpreted": {
+        "stock_info": {
+          "code": "688066",
+          "name": "*ST航图",
+          "reason": "游资接力, 成功率"
+        },
+        "tags": [
+          "普通"
+        ],
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
+        "structured_buy_list": [
+          {
+            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
+            "name": "拉萨天团-金融城",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
+            "name": "拉萨天团-1",
+            "type": "散户集中营",
+            "style": "高频量化/抢帽子",
+            "icon": "👥",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
+            "name": "拉萨天团",
+            "type": "散户集中营",
+            "style": "高频量化",
+            "icon": "👥",
+            "net_amount": 1000000.0
+          },
+          {
+            "seat": "华西证券股份有限公司成都龙泉驿区驿都西路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          }
+        ],
+        "structured_sell_list": [
+          {
+            "seat": "中泰证券股份有限公司深圳分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -2000000.0
+          },
+          {
+            "seat": "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司拉萨达孜区虎峰大道证券营业部",
+            "name": "拉萨天团",
+            "type": "散户集中营",
+            "style": "高频量化",
+            "icon": "👥",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "财通证券股份有限公司安吉体育场证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
+          },
+          {
+            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": 0.0
+          }
+        ],
+        "force_distribution": {
+          "散户集中营": 100.0,
+          "普通营业部": 0.0
+        }
+      }
+    },
+    {
       "code": "603335",
       "name": "迪生力",
       "closePrice": 5.92,
@@ -18531,178 +19064,6 @@
           "普通营业部": 75.0,
           "机构": 16.7,
           "散户集中营": 8.3
-        }
-      }
-    },
-    {
-      "code": "688066",
-      "name": "*ST航图",
-      "closePrice": 0.8,
-      "changePercent": -20.0,
-      "turnover": 0,
-      "netBuy": -0.02,
-      "buyAmount": 17.39,
-      "sellAmount": 17.41,
-      "reason": "游资接力, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "buyAmount": 0.01,
-            "sellAmount": 0.0,
-            "netAmount": 0.01
-          },
-          {
-            "direction": "buy",
-            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
-            "buyAmount": 0.01,
-            "sellAmount": 0.0,
-            "netAmount": 0.01
-          },
-          {
-            "direction": "buy",
-            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
-            "buyAmount": 0.01,
-            "sellAmount": 0.0,
-            "netAmount": 0.01
-          },
-          {
-            "direction": "buy",
-            "seat": "华西证券股份有限公司成都龙泉驿区驿都西路证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.0,
-            "netAmount": 0.0
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "中泰证券股份有限公司深圳分公司",
-            "buyAmount": 0.0,
-            "sellAmount": 0.02,
-            "netAmount": -0.02
-          },
-          {
-            "direction": "sell",
-            "seat": "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.01,
-            "netAmount": -0.01
-          },
-          {
-            "direction": "sell",
-            "seat": "东方财富证券股份有限公司拉萨达孜区虎峰大道证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.01,
-            "netAmount": -0.01
-          },
-          {
-            "direction": "sell",
-            "seat": "财通证券股份有限公司安吉体育场证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.01,
-            "netAmount": -0.01
-          },
-          {
-            "direction": "sell",
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.01,
-            "netAmount": -0.0
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "688066",
-          "name": "*ST航图",
-          "reason": "游资接力, 成功率"
-        },
-        "tags": [
-          "普通"
-        ],
-        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
-        "structured_buy_list": [
-          {
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "name": "拉萨天团-金融城",
-            "type": "散户集中营",
-            "style": "高频量化/抢帽子",
-            "icon": "👥",
-            "net_amount": 1000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司拉萨团结路第一证券营业部",
-            "name": "拉萨天团-1",
-            "type": "散户集中营",
-            "style": "高频量化/抢帽子",
-            "icon": "👥",
-            "net_amount": 1000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部",
-            "name": "拉萨天团",
-            "type": "散户集中营",
-            "style": "高频量化",
-            "icon": "👥",
-            "net_amount": 1000000.0
-          },
-          {
-            "seat": "华西证券股份有限公司成都龙泉驿区驿都西路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 0.0
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "中泰证券股份有限公司深圳分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -2000000.0
-          },
-          {
-            "seat": "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -1000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司拉萨达孜区虎峰大道证券营业部",
-            "name": "拉萨天团",
-            "type": "散户集中营",
-            "style": "高频量化",
-            "icon": "👥",
-            "net_amount": -1000000.0
-          },
-          {
-            "seat": "财通证券股份有限公司安吉体育场证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -1000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 0.0
-          }
-        ],
-        "force_distribution": {
-          "散户集中营": 100.0,
-          "普通营业部": 0.0
         }
       }
     },
@@ -20181,10 +20542,10 @@
       "closePrice": 38.79,
       "changePercent": -3.48,
       "turnover": 0,
-      "netBuy": -0.13,
-      "buyAmount": 3.94,
-      "sellAmount": 4.07,
-      "reason": "28家机构买卖, 成功率",
+      "netBuy": -0.17,
+      "buyAmount": 3.69,
+      "sellAmount": 3.86,
+      "reason": "27家机构买卖, 成功率",
       "isMockSeats": false,
       "details": {
         "buys": [
@@ -20259,7 +20620,7 @@
         "stock_info": {
           "code": "920309",
           "name": "菊乐股份",
-          "reason": "28家机构买卖, 成功率"
+          "reason": "27家机构买卖, 成功率"
         },
         "tags": [
           "普通"
@@ -20921,195 +21282,6 @@
       }
     },
     {
-      "code": "002086",
-      "name": "东方海洋",
-      "closePrice": 6.92,
-      "changePercent": 10.02,
-      "turnover": 0,
-      "netBuy": -0.24,
-      "buyAmount": 90.81,
-      "sellAmount": 91.06,
-      "reason": "30家机构买入, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "机构专用",
-            "buyAmount": 2.31,
-            "sellAmount": 0.23,
-            "netAmount": 2.08
-          },
-          {
-            "direction": "buy",
-            "seat": "国泰海通证券股份有限公司上海分公司",
-            "buyAmount": 1.72,
-            "sellAmount": 0.0,
-            "netAmount": 1.72
-          },
-          {
-            "direction": "buy",
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "buyAmount": 1.6,
-            "sellAmount": 0.02,
-            "netAmount": 1.58
-          },
-          {
-            "direction": "buy",
-            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
-            "buyAmount": 0.81,
-            "sellAmount": 0.0,
-            "netAmount": 0.81
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "buyAmount": 2.6,
-            "sellAmount": 4.26,
-            "netAmount": -1.66
-          },
-          {
-            "direction": "sell",
-            "seat": "平安证券股份有限公司深圳香蜜湖证券营业部",
-            "buyAmount": 0.66,
-            "sellAmount": 1.38,
-            "netAmount": -0.72
-          },
-          {
-            "direction": "sell",
-            "seat": "广发证券股份有限公司广州寺右新马路证券营业部",
-            "buyAmount": 0.71,
-            "sellAmount": 1.28,
-            "netAmount": -0.57
-          },
-          {
-            "direction": "sell",
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "buyAmount": 0.54,
-            "sellAmount": 0.81,
-            "netAmount": -0.27
-          },
-          {
-            "direction": "sell",
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "buyAmount": 0.89,
-            "sellAmount": 1.07,
-            "netAmount": -0.17
-          },
-          {
-            "direction": "sell",
-            "seat": "深股通专用",
-            "buyAmount": 10.48,
-            "sellAmount": 1.03,
-            "netAmount": 9.45
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "002086",
-          "name": "东方海洋",
-          "reason": "30家机构买入, 成功率"
-        },
-        "tags": [
-          "游资接力",
-          "次新博弈"
-        ],
-        "summary_text": "【机构资金】领衔买入 2.08 亿,买方合计 6.19 亿。卖方无知名游资,看次日承接。",
-        "structured_buy_list": [
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": 208000000.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司上海分公司",
-            "name": "章盟主",
-            "type": "一线游资",
-            "style": "点火打板",
-            "icon": "🔥",
-            "net_amount": 172000000.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司上海长宁区江苏路证券营业部",
-            "name": "章盟主",
-            "type": "一线游资",
-            "style": "点火打板",
-            "icon": "🔥",
-            "net_amount": 158000000.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 81000000.0
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -166000000.0
-          },
-          {
-            "seat": "平安证券股份有限公司深圳香蜜湖证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -72000000.0
-          },
-          {
-            "seat": "广发证券股份有限公司广州寺右新马路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -56999999.99999999
-          },
-          {
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -27000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司拉萨金融城南环路证券营业部",
-            "name": "拉萨天团-金融城",
-            "type": "散户集中营",
-            "style": "高频量化/抢帽子",
-            "icon": "👥",
-            "net_amount": -17000000.0
-          },
-          {
-            "seat": "深股通专用",
-            "name": "北向资金",
-            "type": "外资",
-            "style": "配置型",
-            "icon": "🌐",
-            "net_amount": 944999999.9999999
-          }
-        ],
-        "force_distribution": {
-          "一线游资": 53.3,
-          "机构": 33.6,
-          "普通营业部": 13.1
-        }
-      }
-    },
-    {
       "code": "603719",
       "name": "良品铺子",
       "closePrice": 10.73,
@@ -21467,178 +21639,6 @@
           }
         ],
         "force_distribution": {}
-      }
-    },
-    {
-      "code": "600467",
-      "name": "好当家",
-      "closePrice": 3.38,
-      "changePercent": 10.1,
-      "turnover": 0,
-      "netBuy": -0.47,
-      "buyAmount": 24.76,
-      "sellAmount": 25.23,
-      "reason": "游资接力, 成功率",
-      "isMockSeats": false,
-      "details": {
-        "buys": [
-          {
-            "direction": "buy",
-            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
-            "buyAmount": 0.37,
-            "sellAmount": 0.0,
-            "netAmount": 0.37
-          },
-          {
-            "direction": "buy",
-            "seat": "开源证券股份有限公司西安太华路证券营业部",
-            "buyAmount": 0.32,
-            "sellAmount": 0.0,
-            "netAmount": 0.32
-          },
-          {
-            "direction": "buy",
-            "seat": "中信证券股份有限公司上海分公司",
-            "buyAmount": 0.21,
-            "sellAmount": 0.0,
-            "netAmount": 0.21
-          },
-          {
-            "direction": "buy",
-            "seat": "华鑫证券有限责任公司上海分公司",
-            "buyAmount": 0.19,
-            "sellAmount": 0.0,
-            "netAmount": 0.19
-          }
-        ],
-        "sells": [
-          {
-            "direction": "sell",
-            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.19,
-            "netAmount": -0.19
-          },
-          {
-            "direction": "sell",
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "buyAmount": 0.0,
-            "sellAmount": 0.14,
-            "netAmount": -0.14
-          },
-          {
-            "direction": "sell",
-            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.13,
-            "netAmount": -0.13
-          },
-          {
-            "direction": "sell",
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "buyAmount": 0.0,
-            "sellAmount": 0.1,
-            "netAmount": -0.1
-          },
-          {
-            "direction": "sell",
-            "seat": "国泰海通证券股份有限公司总部",
-            "buyAmount": 0.3,
-            "sellAmount": 0.18,
-            "netAmount": 0.13
-          }
-        ]
-      },
-      "interpreted": {
-        "stock_info": {
-          "code": "600467",
-          "name": "好当家",
-          "reason": "游资接力, 成功率"
-        },
-        "tags": [
-          "普通"
-        ],
-        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
-        "structured_buy_list": [
-          {
-            "seat": "国泰海通证券股份有限公司北京安贞门证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 37000000.0
-          },
-          {
-            "seat": "开源证券股份有限公司西安太华路证券营业部",
-            "name": "方新侠",
-            "type": "一线游资",
-            "style": "潜伏锁仓",
-            "icon": "🛡",
-            "net_amount": 32000000.0
-          },
-          {
-            "seat": "中信证券股份有限公司上海分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 21000000.0
-          },
-          {
-            "seat": "华鑫证券有限责任公司上海分公司",
-            "name": "炒股养家",
-            "type": "一线游资",
-            "style": "情绪博弈",
-            "icon": "🎯",
-            "net_amount": 19000000.0
-          }
-        ],
-        "structured_sell_list": [
-          {
-            "seat": "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -19000000.0
-          },
-          {
-            "seat": "国信证券股份有限公司浙江互联网分公司",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -14000000.000000002
-          },
-          {
-            "seat": "摩根大通证券(中国)有限公司上海银城中路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -13000000.0
-          },
-          {
-            "seat": "东方财富证券股份有限公司山南香曲东路证券营业部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": -10000000.0
-          },
-          {
-            "seat": "国泰海通证券股份有限公司总部",
-            "name": "普通营业部",
-            "type": "普通营业部",
-            "style": "未知",
-            "icon": "🏢",
-            "net_amount": 13000000.0
-          }
-        ],
-        "force_distribution": {
-          "普通营业部": 53.2,
-          "一线游资": 46.8
-        }
       }
     },
     {
@@ -22395,9 +22395,9 @@
       "closePrice": 18.33,
       "changePercent": -3.78,
       "turnover": 0,
-      "netBuy": -5.93,
-      "buyAmount": 152.66,
-      "sellAmount": 158.59,
+      "netBuy": -5.34,
+      "buyAmount": 148.77,
+      "sellAmount": 154.11,
       "reason": "游资接力, 成功率",
       "isMockSeats": false,
       "details": {
@@ -22506,7 +22506,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-23 18:25:34",
+      "generatedAt": "2026-12-23 21:37:13",
       "tradeDate": "20261223",
       "tradeDateSlash": "26/12/23"
     },
