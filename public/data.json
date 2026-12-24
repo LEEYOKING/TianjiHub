@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-24 21:31:32",
+    "generatedAt": "2026-12-24 23:03:17",
     "tradeDate": "20261224",
     "tradeDateSlash": "26/12/24",
     "nextTradeDate": "2026-12-25",
@@ -5591,11 +5591,11 @@
   "marketOverview": {
     "tradeDate": "20261224",
     "tradeDateSlash": "26/12/24",
-    "generatedAt": "2026-12-24 21:31",
+    "generatedAt": "2026-12-24 23:03",
     "marketTurnover": 12059.72,
     "turnoverDiff": -1131.64,
     "marketTemperature": {
-      "temperature": 60,
+      "temperature": 50,
       "status": "常温震荡",
       "statusDesc": "无明显主线,轮动快",
       "details": {
@@ -5604,17 +5604,17 @@
         "max_boards": 3,
         "broken_rate": "27%",
         "broken_count": 23,
-        "yest_perf": "+1.6%",
-        "yest_perf_value": 1.58,
-        "promote_rate": "26%",
-        "promote_rate_value": 0.25925925925925924,
+        "yest_perf": "-1.1%",
+        "yest_perf_value": -1.1,
+        "promote_rate": "24%",
+        "promote_rate_value": 0.2413793103448276,
         "limit_ratio": "4.4"
       },
       "dimension_scores": {
         "涨跌停对比": 5,
         "连板高度": 0,
         "炸板率": 5,
-        "昨日涨停今日": 5,
+        "昨日涨停今日": -5,
         "晋级率": -5
       }
     },
@@ -13253,7 +13253,7 @@
       "closePrice": 17.4,
       "changePercent": 28.32,
       "turnover": 1.54,
-      "volumeMultiple": 14.3,
+      "volumeMultiple": 13.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13264,7 +13264,7 @@
       "closePrice": 88.2,
       "changePercent": 20.0,
       "turnover": 7.42,
-      "volumeMultiple": 5.0,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13275,7 +13275,7 @@
       "closePrice": 48.21,
       "changePercent": 19.15,
       "turnover": 11.49,
-      "volumeMultiple": 3.2,
+      "volumeMultiple": 3.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13297,7 +13297,7 @@
       "closePrice": 13.3,
       "changePercent": 16.56,
       "turnover": 2.92,
-      "volumeMultiple": 8.4,
+      "volumeMultiple": 7.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13308,7 +13308,7 @@
       "closePrice": 22.7,
       "changePercent": 15.52,
       "turnover": 31.01,
-      "volumeMultiple": 10.3,
+      "volumeMultiple": 10.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13319,7 +13319,7 @@
       "closePrice": 333.6,
       "changePercent": 13.53,
       "turnover": 55.52,
-      "volumeMultiple": 3.4,
+      "volumeMultiple": 3.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13330,7 +13330,7 @@
       "closePrice": 39.19,
       "changePercent": 13.07,
       "turnover": 9.65,
-      "volumeMultiple": 5.9,
+      "volumeMultiple": 6.0,
       "isNewHigh": true,
       "isLimitUp": false
     }
@@ -13343,7 +13343,7 @@
       "closePrice": 17.4,
       "changePercent": 28.32,
       "turnover": 1.54,
-      "volumeMultiple": 14.3,
+      "volumeMultiple": 13.5,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 28.32
@@ -13355,7 +13355,7 @@
       "closePrice": 88.2,
       "changePercent": 20.0,
       "turnover": 7.42,
-      "volumeMultiple": 5.0,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": true,
       "breakoutPercent": 20.0
@@ -13367,7 +13367,7 @@
       "closePrice": 48.21,
       "changePercent": 19.15,
       "turnover": 11.49,
-      "volumeMultiple": 3.2,
+      "volumeMultiple": 3.1,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 19.15
@@ -13391,7 +13391,7 @@
       "closePrice": 13.3,
       "changePercent": 16.56,
       "turnover": 2.92,
-      "volumeMultiple": 8.4,
+      "volumeMultiple": 7.9,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 16.56
@@ -13403,7 +13403,7 @@
       "closePrice": 22.7,
       "changePercent": 15.52,
       "turnover": 31.01,
-      "volumeMultiple": 10.3,
+      "volumeMultiple": 10.5,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 15.52
@@ -13415,7 +13415,7 @@
       "closePrice": 94.66,
       "changePercent": 13.86,
       "turnover": 3.64,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 0.9,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 13.86
@@ -13427,7 +13427,7 @@
       "closePrice": 333.6,
       "changePercent": 13.53,
       "turnover": 55.52,
-      "volumeMultiple": 3.4,
+      "volumeMultiple": 3.2,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 13.53
@@ -13441,7 +13441,7 @@
       "closePrice": 7.36,
       "changePercent": 9.04,
       "turnover": 17.57,
-      "volumeMultiple": 19.5,
+      "volumeMultiple": 20.1,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 9.04
@@ -13453,7 +13453,7 @@
       "closePrice": 12.94,
       "changePercent": 8.38,
       "turnover": 10.15,
-      "volumeMultiple": 14.9,
+      "volumeMultiple": 14.3,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 8.38
@@ -13477,7 +13477,7 @@
       "closePrice": 21.2,
       "changePercent": 7.61,
       "turnover": 6.4,
-      "volumeMultiple": 8.6,
+      "volumeMultiple": 10.0,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 7.61
@@ -13489,7 +13489,7 @@
       "closePrice": 15.22,
       "changePercent": 7.56,
       "turnover": 4.41,
-      "volumeMultiple": 3.0,
+      "volumeMultiple": 3.3,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 7.56
@@ -13501,7 +13501,7 @@
       "closePrice": 28.92,
       "changePercent": 7.11,
       "turnover": 7.0,
-      "volumeMultiple": 5.5,
+      "volumeMultiple": 4.3,
       "isNewHigh": true,
       "isLimitUp": false,
       "breakoutPercent": 7.11
@@ -13515,7 +13515,7 @@
       "closePrice": 17.4,
       "changePercent": 28.32,
       "turnover": 1.54,
-      "volumeMultiple": 14.3,
+      "volumeMultiple": 13.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13526,7 +13526,7 @@
       "closePrice": 88.2,
       "changePercent": 20.0,
       "turnover": 7.42,
-      "volumeMultiple": 5.0,
+      "volumeMultiple": 4.9,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13537,7 +13537,7 @@
       "closePrice": 48.21,
       "changePercent": 19.15,
       "turnover": 11.49,
-      "volumeMultiple": 3.2,
+      "volumeMultiple": 3.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13559,7 +13559,7 @@
       "closePrice": 13.3,
       "changePercent": 16.56,
       "turnover": 2.92,
-      "volumeMultiple": 8.4,
+      "volumeMultiple": 7.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13570,7 +13570,7 @@
       "closePrice": 22.7,
       "changePercent": 15.52,
       "turnover": 31.01,
-      "volumeMultiple": 10.3,
+      "volumeMultiple": 10.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13581,7 +13581,7 @@
       "closePrice": 94.66,
       "changePercent": 13.86,
       "turnover": 3.64,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 0.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13592,7 +13592,7 @@
       "closePrice": 333.6,
       "changePercent": 13.53,
       "turnover": 55.52,
-      "volumeMultiple": 3.4,
+      "volumeMultiple": 3.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13603,7 +13603,7 @@
       "closePrice": 39.19,
       "changePercent": 13.07,
       "turnover": 9.65,
-      "volumeMultiple": 5.9,
+      "volumeMultiple": 6.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13614,7 +13614,7 @@
       "closePrice": 10.52,
       "changePercent": 12.88,
       "turnover": 9.34,
-      "volumeMultiple": 13.1,
+      "volumeMultiple": 12.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13625,7 +13625,7 @@
       "closePrice": 51.12,
       "changePercent": 12.85,
       "turnover": 7.73,
-      "volumeMultiple": 4.9,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13636,7 +13636,7 @@
       "closePrice": 64.0,
       "changePercent": 12.26,
       "turnover": 10.79,
-      "volumeMultiple": 9.1,
+      "volumeMultiple": 8.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13647,7 +13647,7 @@
       "closePrice": 8.74,
       "changePercent": 11.76,
       "turnover": 6.85,
-      "volumeMultiple": 5.2,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13658,7 +13658,7 @@
       "closePrice": 58.46,
       "changePercent": 11.65,
       "turnover": 4.43,
-      "volumeMultiple": 7.6,
+      "volumeMultiple": 6.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13669,7 +13669,7 @@
       "closePrice": 28.8,
       "changePercent": 11.03,
       "turnover": 15.13,
-      "volumeMultiple": 10.7,
+      "volumeMultiple": 11.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13680,7 +13680,7 @@
       "closePrice": 59.58,
       "changePercent": 10.35,
       "turnover": 3.49,
-      "volumeMultiple": 4.5,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13691,7 +13691,7 @@
       "closePrice": 2.4,
       "changePercent": 10.09,
       "turnover": 2.45,
-      "volumeMultiple": 2.4,
+      "volumeMultiple": 2.6,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13702,7 +13702,7 @@
       "closePrice": 34.34,
       "changePercent": 10.06,
       "turnover": 3.42,
-      "volumeMultiple": 3.5,
+      "volumeMultiple": 2.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13735,7 +13735,7 @@
       "closePrice": 31.0,
       "changePercent": 10.01,
       "turnover": 6.99,
-      "volumeMultiple": 3.3,
+      "volumeMultiple": 3.2,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13757,7 +13757,7 @@
       "closePrice": 31.12,
       "changePercent": 10.0,
       "turnover": 4.12,
-      "volumeMultiple": 3.5,
+      "volumeMultiple": 3.4,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13768,7 +13768,7 @@
       "closePrice": 62.47,
       "changePercent": 10.0,
       "turnover": 15.09,
-      "volumeMultiple": 4.7,
+      "volumeMultiple": 4.6,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13823,7 +13823,7 @@
       "closePrice": 13.86,
       "changePercent": 10.0,
       "turnover": 16.82,
-      "volumeMultiple": 2.9,
+      "volumeMultiple": 3.1,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13834,7 +13834,7 @@
       "closePrice": 67.98,
       "changePercent": 10.0,
       "turnover": 12.85,
-      "volumeMultiple": 6.0,
+      "volumeMultiple": 5.9,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13856,7 +13856,7 @@
       "closePrice": 56.9,
       "changePercent": 9.99,
       "turnover": 27.72,
-      "volumeMultiple": 2.9,
+      "volumeMultiple": 2.7,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13878,7 +13878,7 @@
       "closePrice": 21.36,
       "changePercent": 9.99,
       "turnover": 2.43,
-      "volumeMultiple": 0.9,
+      "volumeMultiple": 0.8,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13889,7 +13889,7 @@
       "closePrice": 9.69,
       "changePercent": 9.99,
       "turnover": 3.7,
-      "volumeMultiple": 11.9,
+      "volumeMultiple": 11.4,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13900,7 +13900,7 @@
       "closePrice": 25.77,
       "changePercent": 9.99,
       "turnover": 9.35,
-      "volumeMultiple": 2.4,
+      "volumeMultiple": 2.3,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13911,7 +13911,7 @@
       "closePrice": 16.86,
       "changePercent": 9.98,
       "turnover": 1.91,
-      "volumeMultiple": 6.8,
+      "volumeMultiple": 7.1,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13933,7 +13933,7 @@
       "closePrice": 12.69,
       "changePercent": 9.97,
       "turnover": 8.45,
-      "volumeMultiple": 12.4,
+      "volumeMultiple": 12.9,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13944,7 +13944,7 @@
       "closePrice": 5.41,
       "changePercent": 9.96,
       "turnover": 9.17,
-      "volumeMultiple": 4.8,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": true
     },
@@ -13966,7 +13966,7 @@
       "closePrice": 10.38,
       "changePercent": 9.96,
       "turnover": 3.73,
-      "volumeMultiple": 7.6,
+      "volumeMultiple": 7.7,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13977,7 +13977,7 @@
       "closePrice": 58.03,
       "changePercent": 9.91,
       "turnover": 9.7,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 2.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -13988,7 +13988,7 @@
       "closePrice": 3.22,
       "changePercent": 9.9,
       "turnover": 8.26,
-      "volumeMultiple": 3.6,
+      "volumeMultiple": 4.2,
       "isNewHigh": false,
       "isLimitUp": true
     },
@@ -13999,7 +13999,7 @@
       "closePrice": 7.36,
       "changePercent": 9.04,
       "turnover": 17.57,
-      "volumeMultiple": 19.5,
+      "volumeMultiple": 20.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14010,7 +14010,7 @@
       "closePrice": 12.94,
       "changePercent": 8.38,
       "turnover": 10.15,
-      "volumeMultiple": 14.9,
+      "volumeMultiple": 14.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14032,7 +14032,7 @@
       "closePrice": 21.2,
       "changePercent": 7.61,
       "turnover": 6.4,
-      "volumeMultiple": 8.6,
+      "volumeMultiple": 10.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14043,7 +14043,7 @@
       "closePrice": 15.22,
       "changePercent": 7.56,
       "turnover": 4.41,
-      "volumeMultiple": 3.0,
+      "volumeMultiple": 3.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14054,7 +14054,7 @@
       "closePrice": 61.23,
       "changePercent": 7.42,
       "turnover": 12.67,
-      "volumeMultiple": 1.7,
+      "volumeMultiple": 1.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14065,7 +14065,7 @@
       "closePrice": 119.51,
       "changePercent": 7.14,
       "turnover": 20.05,
-      "volumeMultiple": 1.9,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14076,7 +14076,7 @@
       "closePrice": 28.92,
       "changePercent": 7.11,
       "turnover": 7.0,
-      "volumeMultiple": 5.5,
+      "volumeMultiple": 4.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14087,7 +14087,7 @@
       "closePrice": 28.48,
       "changePercent": 7.03,
       "turnover": 2.71,
-      "volumeMultiple": 5.2,
+      "volumeMultiple": 4.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14098,7 +14098,7 @@
       "closePrice": 14.54,
       "changePercent": 6.52,
       "turnover": 3.97,
-      "volumeMultiple": 7.1,
+      "volumeMultiple": 7.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14109,7 +14109,7 @@
       "closePrice": 20.15,
       "changePercent": 6.5,
       "turnover": 4.88,
-      "volumeMultiple": 3.1,
+      "volumeMultiple": 3.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14120,7 +14120,7 @@
       "closePrice": 19.96,
       "changePercent": 6.4,
       "turnover": 3.46,
-      "volumeMultiple": 7.4,
+      "volumeMultiple": 7.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14131,7 +14131,7 @@
       "closePrice": 36.07,
       "changePercent": 6.12,
       "turnover": 1.6,
-      "volumeMultiple": 7.3,
+      "volumeMultiple": 6.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14142,7 +14142,7 @@
       "closePrice": 29.6,
       "changePercent": 5.9,
       "turnover": 1.99,
-      "volumeMultiple": 1.6,
+      "volumeMultiple": 1.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14153,7 +14153,7 @@
       "closePrice": 14.7,
       "changePercent": 5.76,
       "turnover": 3.43,
-      "volumeMultiple": 8.1,
+      "volumeMultiple": 7.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14164,7 +14164,7 @@
       "closePrice": 17.81,
       "changePercent": 5.7,
       "turnover": 4.73,
-      "volumeMultiple": 4.0,
+      "volumeMultiple": 3.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14175,7 +14175,7 @@
       "closePrice": 85.19,
       "changePercent": 5.5,
       "turnover": 1.42,
-      "volumeMultiple": 2.3,
+      "volumeMultiple": 2.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14186,7 +14186,7 @@
       "closePrice": 10.62,
       "changePercent": 5.25,
       "turnover": 22.05,
-      "volumeMultiple": 20.0,
+      "volumeMultiple": 21.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14197,7 +14197,7 @@
       "closePrice": 22.5,
       "changePercent": 4.94,
       "turnover": 1.64,
-      "volumeMultiple": 5.1,
+      "volumeMultiple": 5.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14208,7 +14208,7 @@
       "closePrice": 73.25,
       "changePercent": 4.94,
       "turnover": 25.2,
-      "volumeMultiple": 2.6,
+      "volumeMultiple": 2.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14219,7 +14219,7 @@
       "closePrice": 147.39,
       "changePercent": 4.9,
       "turnover": 1.89,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14230,7 +14230,7 @@
       "closePrice": 18.94,
       "changePercent": 4.76,
       "turnover": 8.53,
-      "volumeMultiple": 1.9,
+      "volumeMultiple": 2.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14241,7 +14241,7 @@
       "closePrice": 26.29,
       "changePercent": 4.74,
       "turnover": 5.6,
-      "volumeMultiple": 5.8,
+      "volumeMultiple": 5.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14252,7 +14252,7 @@
       "closePrice": 21.67,
       "changePercent": 4.74,
       "turnover": 1.92,
-      "volumeMultiple": 5.7,
+      "volumeMultiple": 5.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14263,7 +14263,7 @@
       "closePrice": 10.93,
       "changePercent": 4.69,
       "turnover": 8.83,
-      "volumeMultiple": 13.6,
+      "volumeMultiple": 13.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14274,7 +14274,7 @@
       "closePrice": 41.2,
       "changePercent": 4.57,
       "turnover": 6.55,
-      "volumeMultiple": 3.1,
+      "volumeMultiple": 4.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14285,7 +14285,7 @@
       "closePrice": 36.0,
       "changePercent": 4.56,
       "turnover": 3.33,
-      "volumeMultiple": 9.3,
+      "volumeMultiple": 10.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14296,7 +14296,7 @@
       "closePrice": 104.4,
       "changePercent": 4.26,
       "turnover": 4.53,
-      "volumeMultiple": 2.6,
+      "volumeMultiple": 2.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14318,7 +14318,7 @@
       "closePrice": 60.22,
       "changePercent": 3.99,
       "turnover": 27.14,
-      "volumeMultiple": 1.5,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14329,7 +14329,7 @@
       "closePrice": 19.94,
       "changePercent": 3.96,
       "turnover": 3.36,
-      "volumeMultiple": 2.1,
+      "volumeMultiple": 2.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14340,7 +14340,7 @@
       "closePrice": 27.5,
       "changePercent": 3.93,
       "turnover": 0.68,
-      "volumeMultiple": 3.5,
+      "volumeMultiple": 3.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14351,7 +14351,7 @@
       "closePrice": 16.94,
       "changePercent": 3.8,
       "turnover": 4.28,
-      "volumeMultiple": 3.6,
+      "volumeMultiple": 2.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14362,7 +14362,7 @@
       "closePrice": 7.43,
       "changePercent": 3.63,
       "turnover": 1.31,
-      "volumeMultiple": 0.7,
+      "volumeMultiple": 0.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14373,7 +14373,7 @@
       "closePrice": 19.02,
       "changePercent": 3.59,
       "turnover": 28.21,
-      "volumeMultiple": 16.9,
+      "volumeMultiple": 17.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14384,7 +14384,7 @@
       "closePrice": 18.8,
       "changePercent": 3.52,
       "turnover": 4.78,
-      "volumeMultiple": 1.2,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14406,7 +14406,7 @@
       "closePrice": 15.99,
       "changePercent": 3.29,
       "turnover": 5.62,
-      "volumeMultiple": 3.7,
+      "volumeMultiple": 3.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14417,7 +14417,7 @@
       "closePrice": 12.44,
       "changePercent": 3.24,
       "turnover": 18.95,
-      "volumeMultiple": 12.8,
+      "volumeMultiple": 11.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14428,7 +14428,7 @@
       "closePrice": 28.13,
       "changePercent": 3.19,
       "turnover": 5.97,
-      "volumeMultiple": 4.4,
+      "volumeMultiple": 4.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14439,7 +14439,7 @@
       "closePrice": 5.85,
       "changePercent": 3.17,
       "turnover": 1.72,
-      "volumeMultiple": 1.6,
+      "volumeMultiple": 1.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14450,7 +14450,7 @@
       "closePrice": 14.76,
       "changePercent": 3.14,
       "turnover": 8.8,
-      "volumeMultiple": 3.1,
+      "volumeMultiple": 2.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14461,7 +14461,7 @@
       "closePrice": 48.53,
       "changePercent": 2.8,
       "turnover": 2.11,
-      "volumeMultiple": 3.6,
+      "volumeMultiple": 3.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14472,7 +14472,7 @@
       "closePrice": 1.13,
       "changePercent": 2.73,
       "turnover": 2.88,
-      "volumeMultiple": 2.6,
+      "volumeMultiple": 2.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14494,7 +14494,7 @@
       "closePrice": 3.99,
       "changePercent": 2.57,
       "turnover": 3.64,
-      "volumeMultiple": 1.5,
+      "volumeMultiple": 1.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14505,7 +14505,7 @@
       "closePrice": 58.25,
       "changePercent": 2.55,
       "turnover": 1.2,
-      "volumeMultiple": 2.0,
+      "volumeMultiple": 1.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14516,7 +14516,7 @@
       "closePrice": 37.5,
       "changePercent": 2.43,
       "turnover": 0.83,
-      "volumeMultiple": 3.0,
+      "volumeMultiple": 2.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14527,7 +14527,7 @@
       "closePrice": 38.6,
       "changePercent": 2.41,
       "turnover": 11.12,
-      "volumeMultiple": 21.9,
+      "volumeMultiple": 21.0,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14538,7 +14538,7 @@
       "closePrice": 18.37,
       "changePercent": 2.23,
       "turnover": 1.78,
-      "volumeMultiple": 2.1,
+      "volumeMultiple": 2.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14549,7 +14549,7 @@
       "closePrice": 47.19,
       "changePercent": 2.14,
       "turnover": 1.81,
-      "volumeMultiple": 0.8,
+      "volumeMultiple": 0.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14560,7 +14560,7 @@
       "closePrice": 24.82,
       "changePercent": 2.14,
       "turnover": 1.03,
-      "volumeMultiple": 3.6,
+      "volumeMultiple": 3.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14571,7 +14571,7 @@
       "closePrice": 37.05,
       "changePercent": 2.09,
       "turnover": 7.21,
-      "volumeMultiple": 4.6,
+      "volumeMultiple": 4.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14582,7 +14582,7 @@
       "closePrice": 24.4,
       "changePercent": 1.79,
       "turnover": 8.48,
-      "volumeMultiple": 2.5,
+      "volumeMultiple": 2.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14593,7 +14593,7 @@
       "closePrice": 5.98,
       "changePercent": 1.53,
       "turnover": 15.69,
-      "volumeMultiple": 13.8,
+      "volumeMultiple": 13.9,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14604,7 +14604,7 @@
       "closePrice": 4.69,
       "changePercent": 1.52,
       "turnover": 1.27,
-      "volumeMultiple": 1.6,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14615,7 +14615,7 @@
       "closePrice": 41.3,
       "changePercent": 1.4,
       "turnover": 2.6,
-      "volumeMultiple": 8.4,
+      "volumeMultiple": 9.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14626,7 +14626,7 @@
       "closePrice": 18.46,
       "changePercent": 1.37,
       "turnover": 20.97,
-      "volumeMultiple": 13.3,
+      "volumeMultiple": 12.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14637,7 +14637,7 @@
       "closePrice": 7.33,
       "changePercent": 1.24,
       "turnover": 4.12,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14648,7 +14648,7 @@
       "closePrice": 4.98,
       "changePercent": 1.22,
       "turnover": 3.37,
-      "volumeMultiple": 3.3,
+      "volumeMultiple": 3.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14659,7 +14659,7 @@
       "closePrice": 130.93,
       "changePercent": 1.03,
       "turnover": 4.83,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 1.2,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14681,7 +14681,7 @@
       "closePrice": 6.13,
       "changePercent": 0.82,
       "turnover": 4.11,
-      "volumeMultiple": 1.6,
+      "volumeMultiple": 1.5,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14703,7 +14703,7 @@
       "closePrice": 37.5,
       "changePercent": 0.78,
       "turnover": 0.46,
-      "volumeMultiple": 0.6,
+      "volumeMultiple": 0.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14725,7 +14725,7 @@
       "closePrice": 3.24,
       "changePercent": 0.62,
       "turnover": 1.14,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14736,7 +14736,7 @@
       "closePrice": 18.26,
       "changePercent": 0.44,
       "turnover": 6.53,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 1.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14747,7 +14747,7 @@
       "closePrice": 34.72,
       "changePercent": 0.32,
       "turnover": 1.28,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 0.9,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14758,7 +14758,7 @@
       "closePrice": 20.96,
       "changePercent": 0.29,
       "turnover": 2.31,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14769,7 +14769,7 @@
       "closePrice": 46.38,
       "changePercent": 0.15,
       "turnover": 3.78,
-      "volumeMultiple": 1.2,
+      "volumeMultiple": 1.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14780,7 +14780,7 @@
       "closePrice": 7.78,
       "changePercent": 0.13,
       "turnover": 1.26,
-      "volumeMultiple": 1.1,
+      "volumeMultiple": 1.0,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14791,7 +14791,7 @@
       "closePrice": 11.86,
       "changePercent": 0.08,
       "turnover": 9.46,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14802,7 +14802,7 @@
       "closePrice": 5.33,
       "changePercent": 0.0,
       "turnover": 2.85,
-      "volumeMultiple": 1.8,
+      "volumeMultiple": 1.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14813,7 +14813,7 @@
       "closePrice": 18.38,
       "changePercent": 0.0,
       "turnover": 11.1,
-      "volumeMultiple": 0.8,
+      "volumeMultiple": 0.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14835,7 +14835,7 @@
       "closePrice": 67.43,
       "changePercent": -0.12,
       "turnover": 1.85,
-      "volumeMultiple": 1.0,
+      "volumeMultiple": 0.8,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14846,7 +14846,7 @@
       "closePrice": 33.04,
       "changePercent": -0.12,
       "turnover": 4.39,
-      "volumeMultiple": 0.5,
+      "volumeMultiple": 0.6,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14857,7 +14857,7 @@
       "closePrice": 6.28,
       "changePercent": -0.32,
       "turnover": 3.51,
-      "volumeMultiple": 1.7,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14879,7 +14879,7 @@
       "closePrice": 10.21,
       "changePercent": -0.49,
       "turnover": 1.14,
-      "volumeMultiple": 0.8,
+      "volumeMultiple": 0.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14890,7 +14890,7 @@
       "closePrice": 28.15,
       "changePercent": -0.6,
       "turnover": 2.45,
-      "volumeMultiple": 1.3,
+      "volumeMultiple": 1.1,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14901,7 +14901,7 @@
       "closePrice": 12.91,
       "changePercent": -0.62,
       "turnover": 2.99,
-      "volumeMultiple": 0.4,
+      "volumeMultiple": 0.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14912,7 +14912,7 @@
       "closePrice": 10.22,
       "changePercent": -1.45,
       "turnover": 2.26,
-      "volumeMultiple": 1.4,
+      "volumeMultiple": 1.3,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14923,7 +14923,7 @@
       "closePrice": 3.9,
       "changePercent": -1.76,
       "turnover": 8.02,
-      "volumeMultiple": 3.8,
+      "volumeMultiple": 3.5,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14934,7 +14934,7 @@
       "closePrice": 14.86,
       "changePercent": -1.85,
       "turnover": 8.07,
-      "volumeMultiple": 3.4,
+      "volumeMultiple": 3.3,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14945,7 +14945,7 @@
       "closePrice": 13.67,
       "changePercent": -2.08,
       "turnover": 3.96,
-      "volumeMultiple": 3.4,
+      "volumeMultiple": 3.5,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14956,7 +14956,7 @@
       "closePrice": 13.81,
       "changePercent": -2.61,
       "turnover": 9.38,
-      "volumeMultiple": 6.3,
+      "volumeMultiple": 6.7,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14967,7 +14967,7 @@
       "closePrice": 8.12,
       "changePercent": -2.64,
       "turnover": 1.16,
-      "volumeMultiple": 1.5,
+      "volumeMultiple": 1.4,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -14978,7 +14978,7 @@
       "closePrice": 11.15,
       "changePercent": -2.87,
       "turnover": 30.75,
-      "volumeMultiple": 18.5,
+      "volumeMultiple": 18.2,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -14989,7 +14989,7 @@
       "closePrice": 4.55,
       "changePercent": -3.4,
       "turnover": 1.87,
-      "volumeMultiple": 4.9,
+      "volumeMultiple": 5.7,
       "isNewHigh": true,
       "isLimitUp": false
     },
@@ -15000,7 +15000,7 @@
       "closePrice": 11.56,
       "changePercent": -3.67,
       "turnover": 17.93,
-      "volumeMultiple": 7.9,
+      "volumeMultiple": 8.3,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -15011,7 +15011,7 @@
       "closePrice": 9.65,
       "changePercent": -3.79,
       "turnover": 5.96,
-      "volumeMultiple": 3.1,
+      "volumeMultiple": 3.3,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -15022,7 +15022,7 @@
       "closePrice": 3.91,
       "changePercent": -4.63,
       "turnover": 1.66,
-      "volumeMultiple": 1.7,
+      "volumeMultiple": 2.0,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -15044,7 +15044,7 @@
       "closePrice": 9.53,
       "changePercent": -6.2,
       "turnover": 13.8,
-      "volumeMultiple": 6.5,
+      "volumeMultiple": 6.6,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -15055,7 +15055,7 @@
       "closePrice": 30.3,
       "changePercent": -9.01,
       "turnover": 2.11,
-      "volumeMultiple": 4.2,
+      "volumeMultiple": 4.1,
       "isNewHigh": false,
       "isLimitUp": false
     },
@@ -15066,7 +15066,7 @@
       "closePrice": 9.31,
       "changePercent": -9.96,
       "turnover": 1.53,
-      "volumeMultiple": 4.1,
+      "volumeMultiple": 3.9,
       "isNewHigh": false,
       "isLimitUp": false
     }
@@ -24977,7 +24977,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-24 18:18:04",
+      "generatedAt": "2026-12-24 21:45:00",
       "tradeDate": "20261224",
       "tradeDateSlash": "26/12/24"
     },
