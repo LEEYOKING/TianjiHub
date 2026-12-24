@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25 01:25:00",
+    "generatedAt": "2026-12-25 03:37:22",
     "tradeDate": "20261224",
     "tradeDateSlash": "26/12/24",
     "nextTradeDate": "2026-12-25",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261224",
     "tradeDateSlash": "26/12/24",
-    "generatedAt": "2026-12-25 01:25",
+    "generatedAt": "2026-12-25 03:37",
     "marketTurnover": 12059.72,
     "turnoverDiff": -1131.64,
     "marketTemperature": {
@@ -24801,9 +24801,9 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-24 23:19:18",
-      "tradeDate": "20261224",
-      "tradeDateSlash": "26/12/24"
+      "generatedAt": "2026-12-25 01:30:15",
+      "tradeDate": "20261225",
+      "tradeDateSlash": "26/12/25"
     },
     "sealCards": [
       {
@@ -25737,106 +25737,10 @@
         "isLateSeal": true
       }
     ],
-    "bigLoser": [
-      {
-        "code": "920575",
-        "name": "*ST康乐",
-        "industry": "-",
-        "changePercent": -13.45,
-        "turnoverRate": 16.33
-      },
-      {
-        "code": "603293",
-        "name": "埃泰克",
-        "industry": "-",
-        "changePercent": -9.01,
-        "turnoverRate": 19.13
-      },
-      {
-        "code": "688130",
-        "name": "*ST晶华",
-        "industry": "-",
-        "changePercent": -18.42,
-        "turnoverRate": 21.89
-      },
-      {
-        "code": "000995",
-        "name": "皇台酒业",
-        "industry": "-",
-        "changePercent": -8.04,
-        "turnoverRate": 18.53
-      },
-      {
-        "code": "002242",
-        "name": "九阳股份",
-        "industry": "-",
-        "changePercent": -9.99,
-        "turnoverRate": 20.14
-      },
-      {
-        "code": "300044",
-        "name": "*ST赛为",
-        "industry": "-",
-        "changePercent": -12.73,
-        "turnoverRate": 25.07
-      },
-      {
-        "code": "300056",
-        "name": "中创环保",
-        "industry": "-",
-        "changePercent": -19.97,
-        "turnoverRate": 21.72
-      }
-    ],
-    "loserChain": [
-      {
-        "from": {
-          "code": "002242",
-          "name": "九阳股份",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "002242",
-          "name": "九阳股份",
-          "industry": "-",
-          "changePercent": -9.99,
-          "turnoverRate": 20.14
-        }
-      },
-      {
-        "from": {
-          "code": "300056",
-          "name": "中创环保",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "300056",
-          "name": "中创环保",
-          "industry": "-",
-          "changePercent": -19.97,
-          "turnoverRate": 21.72
-        }
-      }
-    ],
-    "loserIntersection": [
-      {
-        "code": "002242",
-        "name": "九阳股份",
-        "industry": "-",
-        "changePercent": -9.99,
-        "turnoverRate": 20.14,
-        "prevStatus": "昨日1板涨停"
-      },
-      {
-        "code": "300056",
-        "name": "中创环保",
-        "industry": "-",
-        "changePercent": -19.97,
-        "turnoverRate": 21.72,
-        "prevStatus": "昨日1板涨停"
-      }
-    ],
-    "prevLimitUpCount": 32,
+    "bigLoser": [],
+    "loserChain": [],
+    "loserIntersection": [],
+    "prevLimitUpCount": 62,
     "systemWarning": false,
     "north": [
       {
