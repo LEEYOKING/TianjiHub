@@ -1174,14 +1174,17 @@ for _d, _v in _hist_turnover.items():
 # — volume 末点 8/20 = 20,939(从 vol_dict 取,line 462-480 末点)— 8/12-8/19 = 0(删 line 440-461 后不估算)
 # — 8/20 末点 up 真值 4,096 永久保留(被 line 462-480 末点覆盖到 ud_dict)
 # — 8/12-8/19 末点 up/down 用 up_down_history 估算(指数涨跌 + sigmoid 映射)— 视觉参考,非真实
-for i in range(len(zt_history)):
-    date_str = zt_history[i]['date']
-    # v2.0.7fb:不再需要 is_today 判断(line 462-480 末点已覆盖 ud_dict)
+# 2026-12-24:历史区间从「涨停池可回溯的约 15 个交易日」扩到「指数日线的 90 天」。
+# 东财涨停池/跌停池只保留最近约 15 个交易日,更早的日期取不到 count;
+# 旧逻辑以 zt_history 为骨架,导致 history 长期只有 15 条 → 折线图切到 30 日档也跨不了月。
+# 现在以指数日线日期为骨架,涨跌停取不到的日期写 None(null),前端按断点渲染。
+_all_hist_dates = sorted({x['date'] for x in up_down_history} | {x['date'] for x in zt_history})
+for date_str in _all_hist_dates:
     combined_history.append({
         'date': date_str,
         'volume': vol_dict.get(date_str, 0),  # 末点 8/20 = 20,939(其他 = 0)
-        'limitUp': zt_dict.get(date_str, 0),
-        'limitDown': dt_dict.get(date_str, 0),
+        'limitUp': zt_dict.get(date_str),
+        'limitDown': dt_dict.get(date_str),
         'up': ud_dict.get(date_str, {}).get('up', 0),
         'down': ud_dict.get(date_str, {}).get('down', 0),
     })

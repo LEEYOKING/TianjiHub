@@ -641,7 +641,8 @@ export default function Overview({ data }: { data: ReportData }) {
           let html = `<div style="color:#111827;font-weight:700;font-size:13px;margin-bottom:4px;">${params[0].name}</div>`;
           params.forEach((p: any) => {
             const c = p.seriesName === '涨停家数' ? COLOR_UP : COLOR_DOWN;
-            html += `<div style="color:${c};font-weight:700;font-size:13px;margin:2px 0;">${p.marker} ${p.seriesName}: ${p.value}</div>`;
+            const v = p.value == null ? '-' : p.value;
+            html += `<div style="color:${c};font-weight:700;font-size:13px;margin:2px 0;">${p.marker} ${p.seriesName}: ${v}</div>`;
           });
           return html;
         },

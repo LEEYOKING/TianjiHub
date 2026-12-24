@@ -124,8 +124,9 @@ export interface IndexQuote {
 export interface HistoryPoint {
   date: string
   volume: number // 当日成交额(亿)
-  limitUp: number
-  limitDown: number
+  // 涨停池/跌停池只保留最近约 15 个交易日，更早的日期取不到 → null（折线图断点）
+  limitUp: number | null
+  limitDown: number | null
   up: number
   down: number
 }
