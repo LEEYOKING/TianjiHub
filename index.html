@@ -10,9 +10,207 @@
          路由切换由 SDK 的 history 补丁自动捕获，无需改动任何 React 代码。
          删除这一行即可完全移除埋点。 -->
     <script defer src="https://m.xhoper.com/sdk.js?p=tj&v=2.0.0"></script>
+    <!-- 首屏启动层的样式内联在 head，避免额外请求造成闪白 -->
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #f5f7fa;
+      }
+      #tj-boot {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #f5f7fa;
+        font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        transition: opacity 0.22s ease;
+      }
+      #tj-boot .tj-mark {
+        width: 56px;
+        height: 56px;
+        border-radius: 12px;
+        box-shadow:
+          0 1px 3px rgba(0, 0, 0, 0.06),
+          0 14px 30px -10px rgba(17, 24, 39, 0.22);
+      }
+      #tj-boot .tj-name {
+        margin-top: 20px;
+        padding-left: 5px;
+        font-size: 19px;
+        font-weight: 700;
+        letter-spacing: 5px;
+        color: #111827;
+      }
+      #tj-boot .tj-en {
+        margin-top: 7px;
+        font-size: 10px;
+        font-weight: 500;
+        letter-spacing: 2.4px;
+        color: #a9aeb8;
+      }
+      #tj-boot .tj-track {
+        margin-top: 24px;
+        width: 132px;
+        height: 2px;
+        border-radius: 2px;
+        background: #e5e6eb;
+        overflow: hidden;
+      }
+      #tj-boot .tj-track i {
+        display: block;
+        width: 38%;
+        height: 100%;
+        border-radius: 2px;
+        background: #111827;
+        animation: tj-slide 1.15s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      @keyframes tj-slide {
+        0% {
+          transform: translateX(-110%);
+        }
+        100% {
+          transform: translateX(300%);
+        }
+      }
+      #tj-boot .tj-msg {
+        margin-top: 15px;
+        font-size: 12px;
+        letter-spacing: 0.3px;
+        color: #86909c;
+      }
+      #tj-boot .tj-retry {
+        margin-top: 16px;
+        padding: 7px 20px;
+        font-size: 12.5px;
+        font-weight: 600;
+        color: #fff;
+        background: #111827;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background 0.15s;
+      }
+      #tj-boot .tj-retry:hover {
+        background: #000;
+      }
+      #tj-boot .tj-hint {
+        margin-top: 10px;
+        font-size: 11px;
+        color: #a9aeb8;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #tj-boot .tj-track i {
+          animation: none;
+          width: 100%;
+          opacity: 0.25;
+        }
+      }
+    </style>
   </head>
   <body>
+    <!-- 首屏启动层：React 挂载完成后由下方脚本淡出移除 -->
+    <div id="tj-boot">
+      <img class="tj-mark" src="/favicon.svg" alt="" />
+      <div class="tj-name">天机枢</div>
+      <div class="tj-en">TIANJISHU · 每日复盘</div>
+      <div class="tj-track"><i></i></div>
+      <div class="tj-msg" id="tj-boot-msg">正在载入今日视图…</div>
+      <button class="tj-retry" id="tj-boot-retry" hidden>重新加载</button>
+      <div class="tj-hint" id="tj-boot-hint" hidden>若仍无法打开，请按 ⌘ + ⇧ + R 强制刷新</div>
+    </div>
     <div id="root"></div>
+    <script>
+      /* 首屏兜底：主 JS / CSS 拉取失败或迟迟未就绪时给出可见状态，避免用户只看到纯白屏。
+         · 8 秒：文案改为「网络较慢」，让人知道是在等而不是坏了
+         · 25 秒：进入失败态，给「重新加载」按钮 + 强制刷新提示
+         · /assets/*.js|css 触发 error：带时间戳自动重载一次（绕过可能残留的旧 HTML 缓存），
+           二次仍失败则停在失败态等用户点击，不会无限刷新 */
+      ;(function () {
+        var KEY = 'tj_boot_retry'
+        var boot = document.getElementById('tj-boot')
+        var msg = document.getElementById('tj-boot-msg')
+        var retry = document.getElementById('tj-boot-retry')
+        var hint = document.getElementById('tj-boot-hint')
+        var root = document.getElementById('root')
+        var done = false
+        var slowTimer
+        var failTimer
+        var poll
+
+        function failed(text) {
+          if (done) return
+          msg.textContent = text
+          retry.hidden = false
+          hint.hidden = false
+        }
+
+        function ok() {
+          if (done) return
+          done = true
+          clearTimeout(slowTimer)
+          clearTimeout(failTimer)
+          clearInterval(poll)
+          try {
+            sessionStorage.removeItem(KEY)
+          } catch (e) {}
+          // 自愈重载带的 ?v= 参数在这里抹掉，保持地址干净
+          if (location.search.indexOf('v=') > -1) {
+            try {
+              history.replaceState(null, '', location.pathname + location.hash)
+            } catch (e) {}
+          }
+          boot.style.opacity = '0'
+          setTimeout(function () {
+            if (boot.parentNode) boot.parentNode.removeChild(boot)
+          }, 240)
+        }
+
+        poll = setInterval(function () {
+          if (root && root.childNodes.length) ok()
+        }, 120)
+        slowTimer = setTimeout(function () {
+          if (!done) msg.textContent = '网络较慢，正在继续载入…'
+        }, 8000)
+        failTimer = setTimeout(function () {
+          if (!done) failed('资源加载超时')
+        }, 25000)
+
+        window.addEventListener(
+          'error',
+          function (e) {
+            var t = e.target
+            if (!t || t === window) return
+            var url = t.src || t.href || ''
+            if (!/\/assets\/.*\.(js|css)/.test(url)) return
+            var tried = false
+            try {
+              tried = sessionStorage.getItem(KEY) === '1'
+            } catch (err) {}
+            if (tried) {
+              failed('资源加载失败')
+              return
+            }
+            try {
+              sessionStorage.setItem(KEY, '1')
+            } catch (err) {}
+            location.replace(location.pathname + '?v=' + Date.now() + location.hash)
+          },
+          true,
+        )
+
+        retry.addEventListener('click', function () {
+          try {
+            sessionStorage.setItem(KEY, '1')
+          } catch (e) {}
+          location.replace(location.pathname + '?v=' + Date.now() + location.hash)
+        })
+      })()
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
