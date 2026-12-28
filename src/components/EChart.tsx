@@ -15,7 +15,9 @@ import {
   TooltipComponent,
 } from 'echarts/components'
 import { CanvasRenderer } from 'echarts/renderers'
-import ReactEChartsCore from 'echarts-for-react/lib/core'
+// 必须用 esm/ 下的版本:lib/core 是 CommonJS(导出 { default: 组件 }),
+// ESM 下 import 会拿到整个 module 对象而不是组件 → React 报 error #130、整站白屏
+import ReactEChartsCore from 'echarts-for-react/esm/core'
 
 echarts.use([
   BarChart,
