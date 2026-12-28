@@ -143,7 +143,13 @@ function useLiveSealCards() {
     let busy = false
 
     const tick = async () => {
-      if (cancelled || busy) return
+      if (cancelled) return
+      // 上一次请求还在途时不能直接 return:onVisible 已经 clearTimeout 过,
+      // 直接返回会让轮询链彻底断掉(封成比卡停在旧值且毫无提示)
+      if (busy) {
+        timer = window.setTimeout(tick, 1000)
+        return
+      }
       busy = true
       let next = 300_000 // 休市:5 分钟探一次
       try {

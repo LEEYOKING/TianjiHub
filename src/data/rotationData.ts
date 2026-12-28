@@ -126,10 +126,6 @@ function readRule(): RotationRuleSet {
 let ruleState: RotationRuleSet = readRule()
 const ruleListeners = new Set<() => void>()
 
-export function getRotationRule(): RotationRuleSet {
-  return ruleState
-}
-
 /** 更新规则(写入 localStorage 并广播给所有轮动页) */
 export function setRotationRule(r: RotationRuleSet) {
   ruleState = r
@@ -139,10 +135,6 @@ export function setRotationRule(r: RotationRuleSet) {
     // 隐私模式/localStorage 满 — 静默,仍用内存值
   }
   ruleListeners.forEach((l) => l())
-}
-
-export function resetRotationRule() {
-  setRotationRule(DEFAULT_RULE)
 }
 
 /** 所有轮动页共用同一份规则 */

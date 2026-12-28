@@ -39,32 +39,6 @@ export function formatPrice(v: number): string {
   return v.toFixed(2)
 }
 
-export function formatYi(v: number, unit = '亿'): string {
-  if (v === null || v === undefined || isNaN(v)) return '-'
-  if (Math.abs(v) >= 10000) return `${(v / 10000).toFixed(2)}万亿`
-  return `${v.toFixed(2)}${unit}`
-}
-
-export function formatWan(v: number): string {
-  if (v === null || v === undefined || isNaN(v)) return '-'
-  return `${v.toFixed(0)}万`
-}
-
-export function formatNumber(v: number): string {
-  if (v === null || v === undefined || isNaN(v)) return '-'
-  return v.toLocaleString('zh-CN', { maximumFractionDigits: 2 })
-}
-
-/** 时间字符串 "09:25:00" 转分钟数(用于判断尾盘偷鸡) */
-export function timeToMinutes(s: string): number {
-  try {
-    const [h, m] = s.split(':').map(Number)
-    return h * 60 + m
-  } catch {
-    return -1
-  }
-}
-
 /** 'YYYY-MM-DD' → 次日 'YYYY-MM-DD'(纯日期运算,用 UTC 以免受本地时区/夏令时干扰) */
 export function nextDateStr(d: string): string {
   if (!d || d.length < 10) return ''

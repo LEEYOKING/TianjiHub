@@ -29,7 +29,9 @@ export default function DragonTiger({ data }: { data: ReportData }) {
   // Hook 必须固定在组件顶层调用：放到下面的条件分支里会破坏 hooks 顺序
   const live = useLive()
 
-  if (selectedIdx !== null) {
+  // 越界保护:live 刷新后 sorted 可能变短,selectedIdx 会指到空位,
+  // 此时直接回落到列表,避免 stock 为 undefined 后读 .interpreted 抛错白屏
+  if (selectedIdx !== null && sorted[selectedIdx]) {
     const stock = sorted[selectedIdx]
     return (
       <div>
@@ -73,6 +75,9 @@ export default function DragonTiger({ data }: { data: ReportData }) {
 
   // 过滤有 interpreted 数据的股票
   const hasInterp = sorted.filter((s) => s.interpreted).length
+  // 副标题需要的两段文案先算好，避免 JSX 里三层嵌套模板字符串
+  const interpSuffix = hasInterp < sorted.length ? `(${hasInterp} 只已解读)` : ''
+  const quoteDateSlash = dtMeta?.tradeDateSlash || idx.tradeDateSlash
 
   return (
     <div>
@@ -81,7 +86,7 @@ export default function DragonTiger({ data }: { data: ReportData }) {
         tradeDateSlash={idx.tradeDateSlash}
         _originalTradeDate={idx.tradeDate}
         liveTag="智能解读"
-        subtitle={`AI 解读主力意图 · 共 ${sorted.length} 只${hasInterp < sorted.length ? `(${hasInterp} 只已解读)` : ''}（数据截至 ${dtMeta?.tradeDateSlash || idx.tradeDateSlash} 收盘）`}
+        subtitle={`AI 解读主力意图 · 共 ${sorted.length} 只${interpSuffix}（数据截至 ${quoteDateSlash} 收盘）`}
         lastUpdatedAt={live.fetchedAt}
       />
       <div className="dt-grid">

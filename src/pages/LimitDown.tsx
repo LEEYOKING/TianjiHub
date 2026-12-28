@@ -12,6 +12,8 @@ export default function LimitDown({ data, embedded = false }: { data: ReportData
   // v2.0.7ei:分页器交互 — 10/20/50/100/page 可切换
   const [pageSize, setPageSize] = useState(50)
   const idx = data.marketOverview
+  // Hook 必须固定在组件顶层：放进下面的 {!embedded && ...} 条件分支会破坏 hooks 顺序
+  const live = useLive()
 
   const filtered = useMemo(() => {
     if (!activeLevel) return data.limitDownStocks
@@ -35,7 +37,7 @@ export default function LimitDown({ data, embedded = false }: { data: ReportData
         _originalTradeDate={idx.tradeDate}
         liveTag="收盘复盘数据"
         subtitle="跌钱梯队 · 亏钱效应传导"
-        lastUpdatedAt={useLive().fetchedAt}
+        lastUpdatedAt={live.fetchedAt}
       />}
 
       <div style={{ marginBottom: 12 }}>

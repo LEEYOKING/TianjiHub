@@ -36,14 +36,6 @@ function write(list: CalendarEvent[]) {
   window.dispatchEvent(new Event(EVT))
 }
 
-export function allEvents(): CalendarEvent[] {
-  return read()
-}
-
-export function eventsOf(date: string): CalendarEvent[] {
-  return read().filter((e) => e.date === date)
-}
-
 export function addEvent(date: string, text: string): CalendarEvent[] {
   const t = text.trim()
   if (!t) return read()

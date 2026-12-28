@@ -236,6 +236,8 @@ export default function Layout({ data, children }: Props) {
   )
 
   // 情绪温度计(PC sidebar 内 + 移动 drawer 内共用)
+  // 注意:upCount/downCount 必须用 marketOverview 的真实涨跌家数 ——
+  // 原来把涨停/跌停家数传进去,getValuationTag 的 upCount>3000、upCount>downCount*1.5 两档永远判错
   const thermometer = data.marketOverview?.marketTemperature
     ? (() => {
         const temp = data.marketOverview.marketTemperature
@@ -247,8 +249,8 @@ export default function Layout({ data, children }: Props) {
             details={temp.details}
             dimension_scores={temp.dimension_scores}
             limitUpCount={temp.details.limit_up}
-            upCount={temp.details.limit_up}
-            downCount={temp.details.limit_down}
+            upCount={data.marketOverview.upCount}
+            downCount={data.marketOverview.downCount}
           />
         )
       })()

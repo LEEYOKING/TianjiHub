@@ -615,43 +615,6 @@ export function summarizeBehavior(
   return { history, activity, returnRisk, limits, nextSteps }
 }
 
-/** 生成全市场汇总文本（确定性） */
-export function describeOverall(
-  stats: SectorStats[],
-  data: RotationData,
-  rule: RotationRuleSet,
-): string[] {
-  const win = Math.max(0, Math.min(Math.floor(rule.windowDays), data.dates.length))
-  const lines: string[] = []
-  lines.push(
-    `共分析 ${stats.length} 个板块（窗口 ${win} 个交易日，TOP ${rule.topN}，组合方式 ${rule.eventLogic}）。`,
-  )
-
-  let strong = 0
-  let weak = 0
-  let clusters = 0
-  for (const s of stats) {
-    strong += s.strongCount
-    weak += s.weakCount
-    clusters += s.clustersStrong.length
-  }
-  lines.push(`窗口内合计：强势事件 ${strong} 次，弱势事件 ${weak} 次，独立强势簇 ${clusters} 个。`)
-
-  const top = [...stats]
-    .sort(
-      (a, b) =>
-        b.score - a.score || (a.sector.id < b.sector.id ? -1 : a.sector.id > b.sector.id ? 1 : 0),
-    )
-    .slice(0, 3)
-  if (top.length > 0) {
-    lines.push(`活跃度前三：${top.map((s) => `${s.sector.name}(${s.score})`).join('、')}。`)
-  }
-  lines.push(
-    `统计口径：窗口 ${win} 个交易日，TOP ${rule.topN}，大涨阈值 +${rule.riseThreshold}%，组合方式 ${rule.eventLogic}。`,
-  )
-  return lines
-}
-
 // ===================== 内部工具 =====================
 
 function isNum(v: number | null | undefined): v is number {

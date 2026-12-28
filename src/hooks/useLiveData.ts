@@ -6,14 +6,11 @@
 import { useEffect, useState, useRef } from 'react'
 import {
   fetchLiveIndices,
-  fetchSinaIndustries,
-  fetchTodaySnapshot,
   fetchMarketSummary, // v2.0.7ea:加回 fetchMarketSummary(腾讯 qt.gtimg.cn)
   fetchEMIndustries,
   fetchEMConcepts, // v2.0.7gg:概念板块实时
   fetchEMRegions, // v2.0.7gg:地域板块实时
   fetchETFAndBondStats, // v2.0.7gg:ETF/可转债盘中实时
-  SINA_INDUSTRY_LABELS,
 } from '../data/live'
 import { getCNTodayYMD, isPostCloseSnapshot, type ReportData } from '../data/loader'
 import { calcLiveEmotionTemperature } from '../utils/marketTemperature'
@@ -122,17 +119,6 @@ export interface LiveSnapshot {
   etfStats: { up: number; down: number; flat: number } | null
   /** 可转债 涨跌分布(EM push2) */
   bondStats: { up: number; down: number; flat: number } | null
-  /** 49 个 sina 行业实时数据(60s 拉) */
-  sinaIndustries: Map<
-    string,
-    {
-      changePercent: number
-      totalTurnover: number
-      leaderName: string
-      leaderChangePercent: number
-      stockCount: number
-    } | null
-  >
   // v2.0.7ax:em 申万 90 行业(跟 ths 90 细分类 一一对应,60s 实时)
   emIndustries?: Map<
     string,
@@ -206,7 +192,6 @@ export function useLiveData(
     market: null,
     etfStats: null,
     bondStats: null,
-    sinaIndustries: new Map(),
     today: null,
     fetchedAt: 0,
     isFirstLoad: true,
@@ -385,30 +370,26 @@ export function useLiveData(
     }
     // 60s 拉慢:行业(v2.0.7ax:em 申万 90 行业,跟 ths 90 细分类 一一对应,不是 sina 49 行业聚合)
     // v2.0.7fv:slowTick 加 inflight 保护 + sticky — 失败返空 Map 时保留 prev
-    // v2.0.7fv:M3 修 — 主 hook 也拉 sinaIndustries (之前只有 useLiveDataOnce 拉,主 hook 永不变)
+    // 2026-12-28:移除 sina 49 行业拉取 —— 该数据全站零消费,却每分钟多发 49 个请求
     const slowInflightRef = { current: false }
     const slowTick = async () => {
       if (slowInflightRef.current) return
       slowInflightRef.current = true
       try {
-        const [emIndResult, emConResult, emRegResult, sinaIndResult, etfBondResult] =
-          await Promise.all([
-            safe(() => fetchEMIndustries(), new Map()),
-            safe(() => fetchEMConcepts(), new Map()),
-            safe(() => fetchEMRegions(), new Map()),
-            safe(() => fetchSinaIndustries(SINA_INDUSTRY_LABELS), new Map()),
-            safe(
-              () => fetchETFAndBondStats(etfCodesRef.current || [], bondCodesRef.current || []),
-              null,
-            ),
-          ])
+        const [emIndResult, emConResult, emRegResult, etfBondResult] = await Promise.all([
+          safe(() => fetchEMIndustries(), new Map()),
+          safe(() => fetchEMConcepts(), new Map()),
+          safe(() => fetchEMRegions(), new Map()),
+          safe(
+            () => fetchETFAndBondStats(etfCodesRef.current || [], bondCodesRef.current || []),
+            null,
+          ),
+        ])
         setSnap((prev) => ({
           ...prev,
           emIndustries: emIndResult && emIndResult.size > 0 ? emIndResult : prev.emIndustries,
           emConcepts: emConResult && emConResult.size > 0 ? emConResult : prev.emConcepts,
           emRegions: emRegResult && emRegResult.size > 0 ? emRegResult : prev.emRegions,
-          sinaIndustries:
-            sinaIndResult && sinaIndResult.size > 0 ? sinaIndResult : prev.sinaIndustries,
           etfStats: etfBondResult ? etfBondResult.etf : prev.etfStats,
           bondStats: etfBondResult ? etfBondResult.bond : prev.bondStats,
         }))
@@ -446,69 +427,6 @@ export function useLiveData(
     }
   }, [enabled, clock, staleBaseData]) // v2.0.8jk:依赖加 clock — 探针驱动,跨期进入盘中也自动重建定时器
   // v2.0.9:依赖加 staleBaseData — baseData 到位/更新为今日时重新评估盘后兜底
-
-  return snap
-}
-
-/** 仅拉 1 次的 live hook */
-export function useLiveDataOnce(enabled = true): LiveSnapshot {
-  const [snap, setSnap] = useState<LiveSnapshot>({
-    indices: [],
-    market: null,
-    etfStats: null,
-    bondStats: null,
-    sinaIndustries: new Map(),
-    emIndustries: new Map(),
-    today: null,
-    fetchedAt: 0,
-    isFirstLoad: true,
-    fastFetchedAt: 0,
-  })
-
-  useEffect(() => {
-    if (!enabled) return
-    let cancelled = false
-    const safe = async <T>(p: Promise<T>, fallback: T): Promise<T> => {
-      try {
-        return await p
-      } catch {
-        return fallback
-      }
-    }
-    ;(async () => {
-      try {
-        // v2.0.7ea:删 fetchEMMarketStats/Etf/Bond(改用 fetchMarketSummary 腾讯)
-        // — fetchEMEtfStats/fetchEMBondStats 仍然保留(在 live.ts)— 慢调用只在 em 不限流时用
-        // v2.0.7ee:传 codes(从 baseData.meta.stockCodes 读) — 拉真实 5,547 只
-        const [idxResult, mkt, sinaResult, emIndResult, todayResult] = await Promise.all([
-          fetchLiveIndices(),
-          safe(fetchMarketSummary(), null), // 改:fetchEMMarketStats → fetchMarketSummary(腾讯)
-          fetchSinaIndustries(SINA_INDUSTRY_LABELS),
-          safe(fetchEMIndustries(), new Map()),
-          safe(fetchTodaySnapshot(), null),
-        ])
-        if (cancelled) return
-        setSnap({
-          indices: idxResult,
-          market: mkt,
-          // v2.0.7ea:ETF/可转债 盘中不拉(em 限流严)— 走 baseData(etfStats/bondStats 不更新)
-          etfStats: null,
-          bondStats: null,
-          sinaIndustries: sinaResult,
-          emIndustries: emIndResult,
-          today: todayResult,
-          fetchedAt: Date.now(),
-          isFirstLoad: false,
-          fastFetchedAt: Date.now(),
-        })
-      } catch (e) {
-        console.warn('[useLiveDataOnce] error:', e)
-      }
-    })()
-    return () => {
-      cancelled = true
-    }
-  }, [enabled])
 
   return snap
 }
@@ -635,10 +553,13 @@ export function mergeLiveData(data: ReportData, live: LiveSnapshot): ReportData 
         next.marketOverview.changeDistribution = live.today.changeDistribution
       }
       // 涨跌停 — fetchTodaySnapshot 也带 limitUp/limitDown(同源 sina 9.97% 阈值)
-      if (live.today.limitUp !== undefined && live.today.limitUp > 0) {
+      // 用「涨跌家数是否有效」判断快照可信度,而不是 limitUp>0:
+      // 真实「0 跌停」的交易日会被 >0 条件跳过,页面一直显示上一交易日的跌停数
+      const snapshotTrusted = live.today.up + live.today.down > 0
+      if (snapshotTrusted && live.today.limitUp !== undefined) {
         next.marketOverview.limitUpCount = live.today.limitUp
       }
-      if (live.today.limitDown !== undefined && live.today.limitDown > 0) {
+      if (snapshotTrusted && live.today.limitDown !== undefined) {
         next.marketOverview.limitDownCount = live.today.limitDown
       }
       const mktTotalToday = live.today.up + live.today.down

@@ -152,6 +152,8 @@ const CONFIG: {
 export default function AnomalyStock({ type, data, embedded = false }: Props) {
   const cfg = CONFIG[type]
   const idx = data.marketOverview
+  // Hook 必须固定在组件顶层：放进下面的 {!embedded && ...} 条件分支会破坏 hooks 顺序
+  const live = useLive()
   // v1.9.1:全量候选股
   const candidates = data.allStrongStocks || data.breakoutStocks
   // v1.9.2:用户可自定义筛选 — input 与 list 解耦,点"筛选"按钮才过滤
@@ -196,7 +198,7 @@ export default function AnomalyStock({ type, data, embedded = false }: Props) {
         _originalTradeDate={idx.tradeDate}
         liveTag="收盘复盘数据"
         subtitle="异动选股 · 量价共振信号"
-        lastUpdatedAt={useLive().fetchedAt}
+        lastUpdatedAt={live.fetchedAt}
       />}
 
       <div

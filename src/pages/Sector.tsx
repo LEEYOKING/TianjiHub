@@ -372,14 +372,13 @@ function DetailTableCard({
     });
   };
 
-  const sortLabel =
-    sortOrder === 'desc'
-      ? '涨跌幅 ↓'
-      : sortOrder === 'asc'
-        ? '涨跌幅 ↑'
-        : sortOrder === 'netInflow'
-          ? '净流入'
-          : '成交额';
+  // 排序方式的显示文案：用查表代替多层三元，新增排序项时只需加一行
+  const SORT_LABELS: Record<string, string> = {
+    desc: '涨跌幅 ↓',
+    asc: '涨跌幅 ↑',
+    netInflow: '净流入',
+  }
+  const sortLabel = SORT_LABELS[sortOrder] ?? '成交额'
 
   // 表头/单元格 公共样式(用户 #11 反馈:列名不换行 / 字号 14px 加粗黑色居中)
   const headStyle: React.CSSProperties = {

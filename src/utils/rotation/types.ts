@@ -150,20 +150,6 @@ export function deserializeRule(s: string): RotationRuleSet | null {
   }
 }
 
-/**
- * 稳定短指纹：基于 serializeRule 做 FNV-1a 32 位哈希。
- * 规则任一字段变化 → 指纹变化；相同规则 → 永远相同（可作缓存键 / 变更检测）。
- */
-export function ruleFingerprint(r: RotationRuleSet): string {
-  const s = serializeRule(r)
-  let h = 0x811c9dc5
-  for (let i = 0; i < s.length; i++) {
-    h ^= s.charCodeAt(i)
-    h = Math.imul(h, 0x01000193) >>> 0
-  }
-  return `${RULE_PREFIX}-${h.toString(16).padStart(8, '0')}`
-}
-
 // ===================== 规则参数校验（V2.0 阶段 5，任务书 §7.6） =====================
 
 /** 一条可读的参数问题（field 便于界面定位到具体行） */
