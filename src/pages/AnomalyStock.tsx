@@ -13,6 +13,8 @@ type AnomalyType = 'breakout' | 'high-break' | 'low-position'
 interface Props {
   type: AnomalyType
   data: ReportData
+  /** 嵌入异动雷达页时隐藏自带标题 */
+  embedded?: boolean
 }
 
 // 表格列配置(用户 #11 反馈:全站统一 14px 加粗黑色居中)
@@ -147,7 +149,7 @@ const CONFIG: {
   },
 }
 
-export default function AnomalyStock({ type, data }: Props) {
+export default function AnomalyStock({ type, data, embedded = false }: Props) {
   const cfg = CONFIG[type]
   const idx = data.marketOverview
   // v1.9.1:全量候选股
@@ -188,14 +190,14 @@ export default function AnomalyStock({ type, data }: Props) {
 
   return (
     <div>
-      <PageHeader
+      {!embedded && <PageHeader
         title={cfg.title}
         tradeDateSlash={idx.tradeDateSlash}
         _originalTradeDate={idx.tradeDate}
         liveTag="收盘复盘数据"
         subtitle="异动选股 · 量价共振信号"
         lastUpdatedAt={useLive().fetchedAt}
-      />
+      />}
 
       <div
         style={{

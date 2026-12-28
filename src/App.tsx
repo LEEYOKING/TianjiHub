@@ -29,9 +29,8 @@ const lazyWithRetry = <T extends { default: React.ComponentType<any> }>(
   );
 // v2.0.7ff:按页面代码分割 — 首屏只 load Overview,其他页面 React.lazy 按路由 fetch
 const Sector = lazyWithRetry(() => import('./pages/Sector'));
-const LimitUp = lazyWithRetry(() => import('./pages/LimitUp'));
-const LimitDown = lazyWithRetry(() => import('./pages/LimitDown'));
-const AnomalyStock = lazyWithRetry(() => import('./pages/AnomalyStock'));
+const Ladder = lazyWithRetry(() => import('./pages/Ladder'));
+const AnomalyRadar = lazyWithRetry(() => import('./pages/AnomalyRadar'));
 const DragonTiger = lazyWithRetry(() => import('./pages/DragonTiger'));
 const Surgery = lazyWithRetry(() => import('./pages/Surgery'));
 const PreScan = lazyWithRetry(() => import('./pages/PreScan'));
@@ -247,16 +246,16 @@ export default function App() {
               <Route path="/" element={<Navigate to="/overview" replace />} />
               <Route path="/overview" element={<Overview data={merged} />} />
               <Route path="/sector" element={<Sector data={merged} />} />
-              <Route path="/limit-up" element={<LimitUp data={merged} />} />
-              <Route path="/limit-down" element={<LimitDown data={merged} />} />
-              <Route path="/breakout" element={<AnomalyStock type="breakout" data={merged} />} />
-              <Route
-                path="/high-break"
-                element={<AnomalyStock type="high-break" data={merged} />}
-              />
+              {/* 合并后:涨跌停梯队 / 异动雷达;旧路径保留为别名,书签不会失效 */}
+              <Route path="/ladder" element={<Ladder data={merged} />} />
+              <Route path="/limit-up" element={<Ladder data={merged} initialTab="up" />} />
+              <Route path="/limit-down" element={<Ladder data={merged} initialTab="down" />} />
+              <Route path="/anomaly" element={<AnomalyRadar data={merged} />} />
+              <Route path="/breakout" element={<AnomalyRadar data={merged} initialType="breakout" />} />
+              <Route path="/high-break" element={<AnomalyRadar data={merged} initialType="high-break" />} />
               <Route
                 path="/low-position"
-                element={<AnomalyStock type="low-position" data={merged} />}
+                element={<AnomalyRadar data={merged} initialType="low-position" />}
               />
               <Route path="/dragon-tiger" element={<DragonTiger data={merged} />} />
               <Route path="/surgery" element={<Surgery data={merged} />} />

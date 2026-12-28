@@ -6,7 +6,7 @@ import { HEAD_STYLE, CELL_STYLE } from '../components/DetailTable'
 import type { ReportData } from '../data/loader'
 import { useLive } from '../App'
 
-export default function LimitDown({ data }: { data: ReportData }) {
+export default function LimitDown({ data, embedded = false }: { data: ReportData; embedded?: boolean }) {
   const [activeLevel, setActiveLevel] = useState<string | null>(null)
   const [page, setPage] = useState(1)
   // v2.0.7ei:分页器交互 — 10/20/50/100/page 可切换
@@ -29,14 +29,14 @@ export default function LimitDown({ data }: { data: ReportData }) {
 
   return (
     <div>
-      <PageHeader
+      {!embedded && <PageHeader
         title="跌停梯队"
         tradeDateSlash={idx.tradeDateSlash}
         _originalTradeDate={idx.tradeDate}
         liveTag="收盘复盘数据"
         subtitle="跌钱梯队 · 亏钱效应传导"
         lastUpdatedAt={useLive().fetchedAt}
-      />
+      />}
 
       <div style={{ marginBottom: 12 }}>
         <Space wrap>

@@ -6,7 +6,7 @@ import { HEAD_STYLE, CELL_STYLE } from '../components/DetailTable'
 import type { ReportData } from '../data/loader'
 import { useLive } from '../App'
 
-export default function LimitUp({ data }: { data: ReportData }) {
+export default function LimitUp({ data, embedded = false }: { data: ReportData; embedded?: boolean }) {
   const [activeLevel, setActiveLevel] = useState<string | null>(null)
   const [page, setPage] = useState(1)
   // v2.0.7ei:分页器交互 — 10/20/50/100/page 可切换
@@ -26,14 +26,14 @@ export default function LimitUp({ data }: { data: ReportData }) {
 
   return (
     <div>
-      <PageHeader
+      {!embedded && <PageHeader
         title="连板天梯"
         tradeDateSlash={idx.tradeDateSlash}
         _originalTradeDate={idx.tradeDate}
         liveTag="收盘复盘数据"
         subtitle="连板梯队 · 涨停龙头股的全景画像"
         lastUpdatedAt={useLive().fetchedAt}
-      />
+      />}
 
       {/* 标签筛选 */}
       <div style={{ marginBottom: 12 }}>

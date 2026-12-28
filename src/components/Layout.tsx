@@ -144,11 +144,14 @@ export default function Layout({ data, children }: Props) {
     { key: '/rotation', label: '板块轮动档案', icon: Icons.Rotate, count: 0 },
     // 日历回溯（每日板块/个股榜单归档 + 日期对比）
     { key: '/calendar', label: '日历回溯', icon: Icons.Calendar, count: 0 },
-    { key: '/limit-up', label: '连板天梯', icon: Icons.Ladder, count: counts.limitUp },
-    { key: '/limit-down', label: '跌停梯队', icon: Icons.Down, count: counts.limitDown },
-    { key: '/breakout', label: '放量突破', icon: Icons.UpArrow, count: counts.breakout },
-    { key: '/high-break', label: '突破前高', icon: Icons.Flag, count: counts.highBreak },
-    { key: '/low-position', label: '低位放量', icon: Icons.Bolt, count: counts.lowPosition },
+    // 2026-12-24:连板天梯 + 跌停梯队 → 涨跌停梯队;三种形态 → 异动雷达
+    { key: '/ladder', label: '涨跌停梯队', icon: Icons.Ladder, count: counts.limitUp + counts.limitDown },
+    {
+      key: '/anomaly',
+      label: '异动雷达',
+      icon: Icons.Bolt,
+      count: counts.breakout + counts.highBreak + counts.lowPosition,
+    },
     { key: '/dragon-tiger', label: '龙虎榜', icon: Icons.Trophy, count: counts.dragonTiger },
     { key: '/surgery', label: '全景手术台', icon: Icons.Globe, count: 0 },
   ]
@@ -158,8 +161,14 @@ export default function Layout({ data, children }: Props) {
     <>
       {MENU.map((m) => {
         // v2.0.8kr:/rotation/sector/:id 详情页时,「板块轮动档案」保持选中
+        // 2026-12-24:合并后的新页面要接管旧路径的选中态(旧书签仍可用)
+        const ALIAS: Record<string, string[]> = {
+          '/ladder': ['/limit-up', '/limit-down'],
+          '/anomaly': ['/breakout', '/high-break', '/low-position'],
+        }
         const active =
           location.pathname === m.key ||
+          (ALIAS[m.key] || []).includes(location.pathname) ||
           (m.key === '/rotation' && location.pathname.startsWith('/rotation/'))
         // v2.0.7fh:user 反馈 #6 — 切换 tab 自动滚到新页面顶部
         // — 之前 React Router 切路由不重置 scroll,保留上页滚动位置
