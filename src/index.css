@@ -146,3 +146,8 @@ a:hover {
   .overview-stats-row > div, .overview-indices-row > div { padding: 12px 14px !important; }
 }
 
+/* 涨跌停梯队分段控件:小屏隐藏色点,把宽度让给文字与数量徽章 */
+@media (max-width: 560px) {
+  .tj-seg-dot { display: none; }
+}
+
