@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25 23:24:15",
-    "tradeDate": "20261225"
+    "generatedAt": "2026-12-28 15:30:30",
+    "tradeDate": "20261228"
   },
   "assets": [
     {
       "code": "USDCNH",
       "name": "离岸人民币",
-      "price": 6.6841,
+      "price": 6.6862,
       "changePct": 0.0,
       "series": []
     },
     {
       "code": "GC",
       "name": "纽约黄金",
-      "price": 3653.85,
-      "changePct": 0.03,
+      "price": 3610.37,
+      "changePct": -0.03,
       "series": []
     },
     {
       "code": "CL",
       "name": "WTI 原油",
-      "price": 80.6,
-      "changePct": -1.05,
+      "price": 81.16,
+      "changePct": 0.36,
       "series": []
     },
     {
