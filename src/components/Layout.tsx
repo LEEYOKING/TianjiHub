@@ -153,7 +153,6 @@ export default function Layout({ data, children }: Props) {
       count: counts.breakout + counts.highBreak + counts.lowPosition,
     },
     { key: '/dragon-tiger', label: '龙虎榜', icon: Icons.Trophy, count: counts.dragonTiger },
-    { key: '/surgery', label: '全景手术台', icon: Icons.Globe, count: 0 },
   ]
 
   // v2.0.7fd:抽 menu 渲染成函数 — PC sidebar + 移动端 drawer 复用
@@ -163,7 +162,7 @@ export default function Layout({ data, children }: Props) {
         // v2.0.8kr:/rotation/sector/:id 详情页时,「板块轮动档案」保持选中
         // 2026-12-24:合并后的新页面要接管旧路径的选中态(旧书签仍可用)
         const ALIAS: Record<string, string[]> = {
-          '/ladder': ['/limit-up', '/limit-down'],
+          '/ladder': ['/limit-up', '/limit-down', '/surgery'],
           '/anomaly': ['/breakout', '/high-break', '/low-position'],
         }
         const active =

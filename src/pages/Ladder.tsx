@@ -7,11 +7,15 @@ import type { ReportData } from '../data/loader'
 import { useLive } from '../App'
 import LimitUp from './LimitUp'
 import LimitDown from './LimitDown'
+import Surgery from './Surgery'
 import { COLOR_DOWN, COLOR_TEXT, COLOR_UP } from '../utils/format'
 
-const SEG: Array<{ k: 'up' | 'down'; label: string }> = [
+type LadderTab = 'up' | 'down' | 'seal'
+
+const SEG: Array<{ k: LadderTab; label: string }> = [
   { k: 'up', label: '连板天梯' },
   { k: 'down', label: '跌停梯队' },
+  { k: 'seal', label: '封成比评分' },
 ]
 
 export default function Ladder({
@@ -19,12 +23,14 @@ export default function Ladder({
   initialTab = 'up',
 }: {
   data: ReportData
-  initialTab?: 'up' | 'down'
+  initialTab?: LadderTab
 }) {
-  const [tab, setTab] = useState<'up' | 'down'>(initialTab)
+  const [tab, setTab] = useState<LadderTab>(initialTab)
   const idx = data.marketOverview
   const upN = data.limitUpStocks.length
   const downN = data.limitDownStocks.length
+  // 封成比卡片:盘中实时层会覆盖静态快照,这里只用于侧栏/分段计数
+  const sealN = data.surgery?.sealCards?.length || 0
   const maxBoard = data.limitUpStocks.reduce((m, s) => Math.max(m, s.consecutiveDays || 0), 0)
   const broken = idx.brokenLimitCount || 0
   const brokenRate = upN + broken > 0 ? Math.round((broken * 100) / (upN + broken)) : 0
@@ -43,7 +49,7 @@ export default function Ladder({
         tradeDateSlash={idx.tradeDateSlash}
         _originalTradeDate={idx.tradeDate}
         liveTag="收盘复盘数据"
-        subtitle="情绪两端 · 涨停连板梯队与跌停梯队"
+        subtitle="情绪两端 · 连板/跌停梯队与封成比评分"
         lastUpdatedAt={useLive().fetchedAt}
       />
 
@@ -70,7 +76,7 @@ export default function Ladder({
       <div style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
         {SEG.map((s) => {
           const active = tab === s.k
-          const n = s.k === 'up' ? upN : downN
+          const n = s.k === 'up' ? upN : s.k === 'down' ? downN : sealN
           return (
             <button
               key={s.k}
@@ -91,12 +97,10 @@ export default function Ladder({
         })}
       </div>
 
-      {/* 两个分段各自独立挂载:标签筛选/分页状态互不影响 */}
-      {tab === 'up' ? (
-        <LimitUp data={data} embedded />
-      ) : (
-        <LimitDown data={data} embedded />
-      )}
+      {/* 各分段独立挂载:标签筛选/分页状态互不影响 */}
+      {tab === 'up' && <LimitUp data={data} embedded />}
+      {tab === 'down' && <LimitDown data={data} embedded />}
+      {tab === 'seal' && <Surgery data={data} embedded />}
     </div>
   )
 }

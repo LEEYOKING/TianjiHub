@@ -32,7 +32,6 @@ const Sector = lazyWithRetry(() => import('./pages/Sector'));
 const Ladder = lazyWithRetry(() => import('./pages/Ladder'));
 const AnomalyRadar = lazyWithRetry(() => import('./pages/AnomalyRadar'));
 const DragonTiger = lazyWithRetry(() => import('./pages/DragonTiger'));
-const Surgery = lazyWithRetry(() => import('./pages/Surgery'));
 const PreScan = lazyWithRetry(() => import('./pages/PreScan'));
 const FirstBoard = lazyWithRetry(() => import('./pages/FirstBoard'));
 // v2.0.8ks:板块轮动 — 原「轮动档案 / 轮动时间轴」两页已合并为单页 /rotation
@@ -258,7 +257,7 @@ export default function App() {
                 element={<AnomalyRadar data={merged} initialType="low-position" />}
               />
               <Route path="/dragon-tiger" element={<DragonTiger data={merged} />} />
-              <Route path="/surgery" element={<Surgery data={merged} />} />
+              <Route path="/surgery" element={<Ladder data={merged} initialTab="seal" />} />
               <Route path="/prescan" element={<PreScan />} />
               <Route path="/firstboard" element={<FirstBoard data={merged} />} />
               {/* v2.0.8ks:板块轮动 — 单页档案(时间轴已并入其中);旧链接 /rotation/timeline 重定向 */}

@@ -117,14 +117,14 @@ const HelpPopover = (
   </div>
 )
 
-export default function Surgery(_props: { data?: ReportData }) {
+export default function Surgery({ data, embedded = false }: { data?: ReportData; embedded?: boolean }) {
   // 通过 useLive 拿 data(实际 props 也会传,但更稳的获取是从全局 context)
   // Surgery 数据来自 baseData.surgery(已合并到 data.json)
   // 我们需要从 useLive 找到 data(没直接暴露)— 通过 React 顶层 props 拿
   // 注:Surgery 数据 static,没法 live 更新;但页面通过父组件 props.data 拿到
   // 这里通过 context 拿不到 baseData,我们用 props
   // 改用 props
-  return <SurgeryInner data={_props.data} />
+  return <SurgeryInner data={data} embedded={embedded} />
 }
 
 /**
@@ -180,7 +180,7 @@ function useLiveSealCards() {
   return { cards, at }
 }
 
-function SurgeryInner({ data }: { data?: ReportData }) {
+function SurgeryInner({ data, embedded = false }: { data?: ReportData; embedded?: boolean }) {
   // v2.0.7fs:删 selectedCard state + Modal 弹窗("封板心电图")— user 反馈点击股票卡片不需要弹窗
   // 之前用 selectedCard state 记录点击的卡片,Modal 显示 SealCardDetail 组件
   // 现在直接删除:state/Modal/SealCardDetail 都不需要
@@ -233,7 +233,7 @@ function SurgeryInner({ data }: { data?: ReportData }) {
       {/* v2.0.7fr:复用 Overview 的 PageHeader 组件 — 修 2 个 bug:
           1. zIndex 1 < 蒙层 99,蒙层打开时 PageHeader 被盖住(之前 Surgery 自己写 zIndex 100 > 蒙层 99)
           2. 移动端 flex column(标题+tag 上,date/time 下),不再文字挤在一行 */}
-      <PageHeader
+      {!embedded && <PageHeader
         title="全景手术台"
         tradeDateSlash={displayDate}
         subtitle={
@@ -245,7 +245,15 @@ function SurgeryInner({ data }: { data?: ReportData }) {
         liveColor={isLiveNow ? '#0958D9' : '#4b5563'}
         liveBg={isLiveNow ? '#E6F4FF' : '#F0F1F2'}
         lastUpdatedAt={isLiveNow && liveAt ? liveAt : lastUpdatedAtMs}
-      />
+      />}
+
+      {embedded && (
+        <div style={{ fontSize: 12, color: '#86909C', marginBottom: 10 }}>
+          {isLiveNow
+            ? `盘中实时 · 涨停封成比每 ${refreshSec} 秒刷新 · 更新于 ${liveClock}`
+            : `收盘定稿 · 更新于 ${generatedTime}`}
+        </div>
+      )}
 
       {systemWarning && (
         <div
