@@ -988,7 +988,7 @@ export default function Rotation() {
     <div>
       <style>{AUX_CSS}</style>
       <PageHeader
-        title="板块轮动档案"
+        title="轮动档案"
         tradeDateSlash={dashToSlash(m.lastTradeDate)}
         subtitle="轮动观察 · 每日榜单 · 行为统计 · 事件热力网格 · 高级研究（可配置规则，全窗口可复算）"
         dateSuffix={
