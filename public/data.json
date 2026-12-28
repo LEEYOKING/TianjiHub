@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-28 21:31:25",
+    "generatedAt": "2026-12-29 02:06:15",
     "tradeDate": "20261228",
     "tradeDateSlash": "26/12/28",
     "nextTradeDate": "2026-12-29",
@@ -5591,30 +5591,30 @@
   "marketOverview": {
     "tradeDate": "20261228",
     "tradeDateSlash": "26/12/28",
-    "generatedAt": "2026-12-28 21:31",
+    "generatedAt": "2026-12-29 02:06",
     "marketTurnover": 11412.36,
     "turnoverDiff": -938.84,
     "marketTemperature": {
-      "temperature": 40,
-      "status": "低温分歧",
-      "statusDesc": "情绪修复,接力谨慎",
+      "temperature": 45,
+      "status": "常温震荡",
+      "statusDesc": "无明显主线,轮动快",
       "details": {
         "limit_up": 44,
         "limit_down": 46,
         "max_boards": 3,
         "broken_rate": "27%",
         "broken_count": 16,
-        "yest_perf": "+1.9%",
-        "yest_perf_value": 1.89,
-        "promote_rate": "29%",
-        "promote_rate_value": 0.29411764705882354,
+        "yest_perf": "+10.7%",
+        "yest_perf_value": 10.68,
+        "promote_rate": "13%",
+        "promote_rate_value": 0.13157894736842105,
         "limit_ratio": "1.0"
       },
       "dimension_scores": {
         "涨跌停对比": -15,
         "连板高度": 0,
         "炸板率": 5,
-        "昨日涨停今日": 5,
+        "昨日涨停今日": 10,
         "晋级率": -5
       }
     },
@@ -5696,9 +5696,9 @@
     "etfUp": 487,
     "etfDown": 1179,
     "etfFlat": 117,
-    "bondUp": 54,
-    "bondDown": 245,
-    "bondFlat": 0,
+    "bondUp": 24,
+    "bondDown": 170,
+    "bondFlat": 89,
     "etfCodes": [
       "sz159530",
       "sz159559",
@@ -7486,7 +7486,6 @@
     ],
     "bondCodes": [
       "sh110081",
-      "sh110084",
       "sh110085",
       "sh110086",
       "sh110087",
@@ -7522,7 +7521,6 @@
       "sh113048",
       "sh113049",
       "sh113051",
-      "sh113052",
       "sh113053",
       "sh113054",
       "sh113056",
@@ -7639,9 +7637,7 @@
       "sz123114",
       "sz123117",
       "sz123118",
-      "sz123119",
       "sz123122",
-      "sz123124",
       "sz123131",
       "sz123133",
       "sz123138",
@@ -7661,7 +7657,6 @@
       "sz123172",
       "sz123173",
       "sz123175",
-      "sz123176",
       "sz123178",
       "sz123179",
       "sz123180",
@@ -7671,8 +7666,6 @@
       "sz123192",
       "sz123193",
       "sz123194",
-      "sz123195",
-      "sz123196",
       "sz123199",
       "sz123207",
       "sz123209",
@@ -7683,7 +7676,6 @@
       "sz123216",
       "sz123220",
       "sz123222",
-      "sz123223",
       "sz123224",
       "sz123225",
       "sz123229",
@@ -7698,31 +7690,28 @@
       "sz123253",
       "sz123255",
       "sz123257",
-      "sz123259",
       "sz123260",
       "sz123261",
+      "sz123262",
       "sz123263",
       "sz123264",
-      "sz123265",
       "sz123266",
       "sz123267",
       "sz123268",
       "sz123269",
       "sz123270",
+      "sz123271",
       "sz123272",
       "sz123273",
       "sz123274",
       "sz123275",
-      "sz123276",
       "sz123277",
       "sz123278",
       "sz123279",
       "sz123280",
       "sz123281",
-      "sz123282",
       "sz123283",
       "sz123284",
-      "sz123285",
       "sz123286",
       "sz123287",
       "sz123288",
@@ -7739,13 +7728,11 @@
       "sz127045",
       "sz127046",
       "sz127047",
-      "sz127049",
       "sz127050",
       "sz127053",
       "sz127054",
       "sz127055",
       "sz127056",
-      "sz127059",
       "sz127060",
       "sz127061",
       "sz127062",
@@ -7758,7 +7745,6 @@
       "sz127080",
       "sz127082",
       "sz127083",
-      "sz127084",
       "sz127085",
       "sz127088",
       "sz127089",
@@ -7779,14 +7765,12 @@
       "sz127113",
       "sz127114",
       "sz127115",
-      "sz127116",
       "sz127117",
       "sz127118",
-      "sz127119",
       "sz127120"
     ],
     "mainCapitalFlow20d": {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "total_net_inflow": -63.75,
       "industries": [
         {
@@ -19928,80 +19912,38 @@
       "buyAmount": 1.41,
       "sellAmount": 1.31,
       "reason": "8家机构买卖, 成功率",
-      "isMockSeats": true,
+      "isMockSeats": false,
       "details": {
         "buys": [
           {
             "direction": "buy",
-            "seat": "机构专用",
-            "buyAmount": 0.49,
-            "sellAmount": 0.01,
-            "netAmount": 0.48
-          },
-          {
-            "direction": "buy",
-            "seat": "机构专用",
-            "buyAmount": 0.35,
-            "sellAmount": 0.01,
-            "netAmount": 0.34
-          },
-          {
-            "direction": "buy",
-            "seat": "机构专用",
-            "buyAmount": 0.25,
-            "sellAmount": 0.01,
-            "netAmount": 0.25
-          },
-          {
-            "direction": "buy",
-            "seat": "机构专用",
-            "buyAmount": 0.18,
-            "sellAmount": 0.01,
-            "netAmount": 0.18
-          },
-          {
-            "direction": "buy",
-            "seat": "机构专用",
-            "buyAmount": 0.13,
-            "sellAmount": 0.0,
-            "netAmount": 0.12
+            "seat": "平安证券股份有限公司浙江分公司",
+            "buyAmount": 0.12,
+            "sellAmount": 0.13,
+            "netAmount": -0.01
           }
         ],
         "sells": [
           {
             "direction": "sell",
-            "seat": "机构专用",
+            "seat": "国泰海通证券股份有限公司深圳深南大道京基一百证券营业部",
             "buyAmount": 0.01,
-            "sellAmount": 0.46,
-            "netAmount": -0.45
+            "sellAmount": 0.16,
+            "netAmount": -0.15
+          },
+          {
+            "direction": "sell",
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "buyAmount": 0.4,
+            "sellAmount": 0.43,
+            "netAmount": -0.02
           },
           {
             "direction": "sell",
             "seat": "机构专用",
-            "buyAmount": 0.01,
-            "sellAmount": 0.33,
-            "netAmount": -0.32
-          },
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 0.01,
-            "sellAmount": 0.24,
-            "netAmount": -0.23
-          },
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 0.01,
-            "sellAmount": 0.17,
-            "netAmount": -0.17
-          },
-          {
-            "direction": "sell",
-            "seat": "机构专用",
-            "buyAmount": 0.0,
-            "sellAmount": 0.12,
-            "netAmount": -0.11
+            "buyAmount": 1.04,
+            "sellAmount": 0.87,
+            "netAmount": 0.16
           }
         ]
       },
@@ -20012,60 +19954,35 @@
           "reason": "8家机构买卖, 成功率"
         },
         "tags": [
-          "游资合力",
-          "溢价预期"
+          "普通"
         ],
-        "summary_text": "买方前二 【机构资金】、【机构资金】 联袂买入，合计净买入 1.37 亿。卖方阵营分散，机构跟风入场，科恒股份 次日溢价预期高。",
+        "summary_text": "买卖力量分散,缺乏明确主力资金主导,建议观望。",
         "structured_buy_list": [
           {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": 48000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": 34000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": 25000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": 18000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": 12000000.0
+            "seat": "平安证券股份有限公司浙江分公司",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -1000000.0
           }
         ],
         "structured_sell_list": [
           {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -45000000.0
+            "seat": "国泰海通证券股份有限公司深圳深南大道京基一百证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -15000000.0
+          },
+          {
+            "seat": "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部",
+            "name": "普通营业部",
+            "type": "普通营业部",
+            "style": "未知",
+            "icon": "🏢",
+            "net_amount": -2000000.0
           },
           {
             "seat": "机构专用",
@@ -20073,36 +19990,10 @@
             "type": "机构",
             "style": "中长线价值",
             "icon": "🏛",
-            "net_amount": -32000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -23000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -17000000.0
-          },
-          {
-            "seat": "机构专用",
-            "name": "机构资金",
-            "type": "机构",
-            "style": "中长线价值",
-            "icon": "🏛",
-            "net_amount": -11000000.0
+            "net_amount": 16000000.0
           }
         ],
-        "force_distribution": {
-          "机构": 100.0
-        }
+        "force_distribution": {}
       }
     },
     {
@@ -24875,7 +24766,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-28 18:18:50",
+      "generatedAt": "2026-12-28 21:37:50",
       "tradeDate": "20261228",
       "tradeDateSlash": "26/12/28"
     },
