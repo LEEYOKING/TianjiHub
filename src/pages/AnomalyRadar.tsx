@@ -52,21 +52,37 @@ export default function AnomalyRadar({
               onClick={() => setType(c.k)}
               style={{
                 textAlign: 'left',
-                padding: '14px 16px',
+                padding: '15px 18px',
                 background: '#fff',
                 border: `1px solid ${active ? '#111827' : '#E5E7EB'}`,
                 boxShadow: active ? 'inset 0 0 0 1px #111827' : 'none',
                 borderRadius: 12,
                 cursor: 'pointer',
               }}>
-              <div style={{ fontSize: 13, fontWeight: 600, color: COLOR_TEXT }}>{c.label}</div>
-              <div style={{ fontSize: 22, fontWeight: 700, color: COLOR_TEXT, margin: '4px 0 2px' }}>
-                {c.n}
-                <span style={{ fontSize: 12, fontWeight: 400, color: '#86909C', marginLeft: 4 }}>
-                  只
+              {/* 标题与数量同一行:标题左对齐、数量右对齐,字号一并加大 */}
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'baseline',
+                  justifyContent: 'space-between',
+                  gap: 8,
+                }}>
+                <span style={{ fontSize: 17, fontWeight: 600, color: COLOR_TEXT }}>{c.label}</span>
+                <span
+                  style={{
+                    fontSize: 26,
+                    fontWeight: 700,
+                    lineHeight: 1,
+                    color: COLOR_TEXT,
+                    fontVariantNumeric: 'tabular-nums',
+                  }}>
+                  {c.n}
+                  <span style={{ fontSize: 13, fontWeight: 500, color: '#86909C', marginLeft: 3 }}>
+                    只
+                  </span>
                 </span>
               </div>
-              <div style={{ fontSize: 11, color: '#86909C' }}>{c.desc}</div>
+              <div style={{ fontSize: 12, color: '#86909C', marginTop: 7 }}>{c.desc}</div>
             </button>
           )
         })}
