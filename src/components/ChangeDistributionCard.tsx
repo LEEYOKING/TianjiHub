@@ -2,7 +2,7 @@
 // 11 档分桶:跌 5 / 平 1 / 涨 5,色:跌绿 / 平灰 / 涨红
 // v2.0.7bq 左右外边距 30px / 柱子宽度动态(根据容器宽自适应)
 
-import ReactECharts from 'echarts-for-react'
+import ReactECharts from './EChart'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { ReportData } from '../data/loader'
 

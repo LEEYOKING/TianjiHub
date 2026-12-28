@@ -2,7 +2,7 @@
 // v2.0.7aa 初版:60 日 融资余额 + 沪指 + 净流入柱状
 // v2.0.7ab:加右上角"当天净流入"徽章(参考 ths,红涨绿跌)
 
-import ReactECharts from 'echarts-for-react'
+import ReactECharts from './EChart'
 import { useMemo } from 'react'
 import type { ReportData } from '../data/loader'
 import type { MarginHistoryItem } from '../types'

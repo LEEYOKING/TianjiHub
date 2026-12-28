@@ -11,7 +11,7 @@
 //   · 时间轴事件数 = 摘要事件数 = 明细事件数(页面显式自检并展示)
 import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import ReactECharts from 'echarts-for-react'
+import ReactECharts from '../components/EChart'
 import { Card, PageHeader } from './Overview'
 import { TitleWithTip, tipItems } from '../components/InfoTip'
 import { RotationRuleBar, pctColor } from '../components/RotationRulePanel'

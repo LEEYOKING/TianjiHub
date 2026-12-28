@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import ReactECharts from 'echarts-for-react';
+import ReactECharts from '../components/EChart';
 import { PageHeader, Card } from './Overview';
 import { COLOR_UP, COLOR_DOWN, COLOR_TEXT, COLOR_FLAT } from '../utils/format';
 import type { ReportData } from '../data/loader';

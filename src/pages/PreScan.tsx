@@ -1,6 +1,6 @@
 import { useEffect, useState, useMemo } from 'react'
 import { Card } from 'antd'
-import ReactECharts from 'echarts-for-react'
+import ReactECharts from '../components/EChart'
 import { COLOR_UP, COLOR_DOWN } from '../utils/format'
 import { PageHeader } from './Overview'
 import { useLive } from '../App'
