@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29 05:16:21",
+    "generatedAt": "2026-12-29 07:45:57",
     "tradeDate": "20261229",
     "tradeDateSlash": "26/12/29"
   },
@@ -666,127 +666,7 @@
       "isLateSeal": false
     }
   ],
-  "bigLoser": [
-    {
-      "code": "603080",
-      "name": "新疆火炬",
-      "industry": "-",
-      "changePercent": -7.57,
-      "turnoverRate": 16.43
-    },
-    {
-      "code": "603370",
-      "name": "华新精科",
-      "industry": "-",
-      "changePercent": -9.99,
-      "turnoverRate": 16.58
-    },
-    {
-      "code": "688651",
-      "name": "盛邦安全",
-      "industry": "-",
-      "changePercent": -7.47,
-      "turnoverRate": 27.92
-    },
-    {
-      "code": "000721",
-      "name": "西安饮食",
-      "industry": "-",
-      "changePercent": -9.01,
-      "turnoverRate": 27.58
-    },
-    {
-      "code": "000795",
-      "name": "英洛华",
-      "industry": "-",
-      "changePercent": -7.32,
-      "turnoverRate": 16.94
-    },
-    {
-      "code": "001326",
-      "name": "联域股份",
-      "industry": "-",
-      "changePercent": -10.0,
-      "turnoverRate": 15.41
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "industry": "-",
-      "changePercent": -10.06,
-      "turnoverRate": 32.56
-    },
-    {
-      "code": "002104",
-      "name": "恒宝股份",
-      "industry": "-",
-      "changePercent": -7.3,
-      "turnoverRate": 33.6
-    },
-    {
-      "code": "002119",
-      "name": "康强电子",
-      "industry": "-",
-      "changePercent": -9.99,
-      "turnoverRate": 17.11
-    },
-    {
-      "code": "002172",
-      "name": "澳洋健康",
-      "industry": "-",
-      "changePercent": -9.09,
-      "turnoverRate": 15.49
-    },
-    {
-      "code": "002197",
-      "name": "证通电子",
-      "industry": "-",
-      "changePercent": -10.03,
-      "turnoverRate": 18.42
-    },
-    {
-      "code": "002467",
-      "name": "二六三",
-      "industry": "-",
-      "changePercent": -10.03,
-      "turnoverRate": 25.11
-    },
-    {
-      "code": "002583",
-      "name": "海能达",
-      "industry": "-",
-      "changePercent": -9.96,
-      "turnoverRate": 16.72
-    },
-    {
-      "code": "002696",
-      "name": "百洋股份",
-      "industry": "-",
-      "changePercent": -10.05,
-      "turnoverRate": 17.23
-    },
-    {
-      "code": "002724",
-      "name": "海洋王",
-      "industry": "-",
-      "changePercent": -8.46,
-      "turnoverRate": 19.67
-    },
-    {
-      "code": "300056",
-      "name": "中创环保",
-      "industry": "-",
-      "changePercent": -10.79,
-      "turnoverRate": 18.66
-    },
-    {
-      "code": "300608",
-      "name": "思特奇",
-      "industry": "-",
-      "changePercent": -11.13,
-      "turnoverRate": 17.83
-    }
-  ],
+  "bigLoser": [],
   "loserChain": [],
   "loserIntersection": [],
   "prevLimitUpCount": 44,
