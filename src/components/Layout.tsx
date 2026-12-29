@@ -140,10 +140,10 @@ export default function Layout({ data, children }: Props) {
   const MENU = [
     { key: '/overview', label: '大盘总览', icon: Icons.Chart, count: 0 },
     { key: '/sector', label: '板块涨跌', icon: Icons.Grid, count: 0 },
+    // 大盘日历（每日板块/个股榜单归档 + 日期对比）
+    { key: '/calendar', label: '大盘日历', icon: Icons.Calendar, count: 0 },
     // v2.0.8ks:【板块轮动档案】— 原「轮动档案 + 轮动时间轴」两页已合并为单页
     { key: '/rotation', label: '轮动档案', icon: Icons.Rotate, count: 0 },
-    // 日历回溯（每日板块/个股榜单归档 + 日期对比）
-    { key: '/calendar', label: '日历回溯', icon: Icons.Calendar, count: 0 },
     // 2026-12-24:连板天梯 + 跌停梯队 → 涨跌停梯队;三种形态 → 异动雷达
     { key: '/ladder', label: '涨跌停梯队', icon: Icons.Ladder, count: counts.limitUp + counts.limitDown },
     {

@@ -13,7 +13,7 @@
 | `/anomaly` | 异动雷达 | 放量突破 / 突破前高 / 低位放量三类信号 |
 | `/dragon-tiger` | 龙虎榜 | 席位动向与个股解读 |
 | `/rotation` | 轮动档案 | 板块轮动统计、事件热力网格、轮动关系与行为画像 |
-| `/calendar` | 日历回溯 | 按月回看每日板块榜与个股榜，支持两日对比 |
+| `/calendar` | 大盘日历 | 按月回看每日板块榜与个股榜，支持两日对比 |
 | `/prescan` | 盘前扫描 | 海外资产联动比价（不在侧栏，从总览入口进入） |
 
 旧路径 `/limit-up`、`/limit-down`、`/surgery` 均指向 `/ladder` 对应分段；`/breakout`、`/high-break`、`/low-position` 指向 `/anomaly` 对应信号。

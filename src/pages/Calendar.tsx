@@ -738,7 +738,7 @@ export default function Calendar() {
   return (
     <div>
       <PageHeader
-        title="日历回溯"
+        title="大盘日历"
         tradeDateSlash={dashToSlash(latest)}
         subtitle="按交易日回看板块与个股榜单 · 支持两天对比"
         liveTag="收盘归档"
