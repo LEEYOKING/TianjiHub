@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30 23:30:00",
+    "generatedAt": "2026-12-31 01:55:24",
     "tradeDate": "20261230",
     "tradeDateSlash": "26/12/30",
     "nextTradeDate": "2026-12-31",
@@ -5591,30 +5591,30 @@
   "marketOverview": {
     "tradeDate": "20261230",
     "tradeDateSlash": "26/12/30",
-    "generatedAt": "2026-12-30 23:30",
+    "generatedAt": "2026-12-31 01:55",
     "marketTurnover": 12577.87,
     "turnoverDiff": 860.73,
     "marketTemperature": {
-      "temperature": 20,
-      "status": "绝对冰点",
-      "statusDesc": "退潮末期,试错期",
+      "temperature": 35,
+      "status": "低温分歧",
+      "statusDesc": "情绪修复,接力谨慎",
       "details": {
         "limit_up": 41,
         "limit_down": 47,
         "max_boards": 3,
         "broken_rate": "31%",
         "broken_count": 18,
-        "yest_perf": "-1.2%",
-        "yest_perf_value": -1.24,
-        "promote_rate": "13%",
-        "promote_rate_value": 0.12727272727272726,
+        "yest_perf": "+10.8%",
+        "yest_perf_value": 10.76,
+        "promote_rate": "21%",
+        "promote_rate_value": 0.21212121212121213,
         "limit_ratio": "0.9"
       },
       "dimension_scores": {
         "涨跌停对比": -15,
         "连板高度": 0,
         "炸板率": -5,
-        "昨日涨停今日": -5,
+        "昨日涨停今日": 10,
         "晋级率": -5
       }
     },
@@ -7790,7 +7790,7 @@
       "sz127120"
     ],
     "mainCapitalFlow20d": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "total_net_inflow": -199.31,
       "industries": [
         {
@@ -25402,7 +25402,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-30 18:19:22",
+      "generatedAt": "2026-12-30 23:39:33",
       "tradeDate": "20261230",
       "tradeDateSlash": "26/12/30"
     },
