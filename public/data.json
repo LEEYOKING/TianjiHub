@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31 01:55:24",
+    "generatedAt": "2026-12-31 04:21:58",
     "tradeDate": "20261230",
     "tradeDateSlash": "26/12/30",
     "nextTradeDate": "2026-12-31",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261230",
     "tradeDateSlash": "26/12/30",
-    "generatedAt": "2026-12-31 01:55",
+    "generatedAt": "2026-12-31 04:21",
     "marketTurnover": 12577.87,
     "turnoverDiff": 860.73,
     "marketTemperature": {
@@ -25402,9 +25402,9 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-30 23:39:33",
-      "tradeDate": "20261230",
-      "tradeDateSlash": "26/12/30"
+      "generatedAt": "2026-12-31 02:07:38",
+      "tradeDate": "20261231",
+      "tradeDateSlash": "26/12/31"
     },
     "sealCards": [
       {
@@ -26228,143 +26228,9 @@
         "turnoverRate": 16.85
       }
     ],
-    "loserChain": [
-      {
-        "from": {
-          "code": "002583",
-          "name": "海能达",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "002583",
-          "name": "海能达",
-          "industry": "-",
-          "changePercent": -7.34,
-          "turnoverRate": 15.98
-        }
-      },
-      {
-        "from": {
-          "code": "002197",
-          "name": "证通电子",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "002197",
-          "name": "证通电子",
-          "industry": "-",
-          "changePercent": -8.51,
-          "turnoverRate": 28.77
-        }
-      },
-      {
-        "from": {
-          "code": "002553",
-          "name": "南方精工",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "002553",
-          "name": "南方精工",
-          "industry": "-",
-          "changePercent": -9.99,
-          "turnoverRate": 18.54
-        }
-      },
-      {
-        "from": {
-          "code": "688244",
-          "name": "永信至诚",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "688244",
-          "name": "永信至诚",
-          "industry": "-",
-          "changePercent": -16.62,
-          "turnoverRate": 22.96
-        }
-      },
-      {
-        "from": {
-          "code": "000888",
-          "name": "峨眉山Ａ",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "000888",
-          "name": "峨眉山Ａ",
-          "industry": "-",
-          "changePercent": -7.91,
-          "turnoverRate": 28.45
-        }
-      },
-      {
-        "from": {
-          "code": "603270",
-          "name": "金帝股份",
-          "consecutiveDays": 1
-        },
-        "to": {
-          "code": "603270",
-          "name": "金帝股份",
-          "industry": "-",
-          "changePercent": -9.99,
-          "turnoverRate": 18.29
-        }
-      }
-    ],
-    "loserIntersection": [
-      {
-        "code": "603270",
-        "name": "金帝股份",
-        "industry": "-",
-        "changePercent": -9.99,
-        "turnoverRate": 18.29,
-        "prevStatus": "昨日1板涨停"
-      },
-      {
-        "code": "688244",
-        "name": "永信至诚",
-        "industry": "-",
-        "changePercent": -16.62,
-        "turnoverRate": 22.96,
-        "prevStatus": "昨日1板涨停"
-      },
-      {
-        "code": "000888",
-        "name": "峨眉山Ａ",
-        "industry": "-",
-        "changePercent": -7.91,
-        "turnoverRate": 28.45,
-        "prevStatus": "昨日1板涨停"
-      },
-      {
-        "code": "002197",
-        "name": "证通电子",
-        "industry": "-",
-        "changePercent": -8.51,
-        "turnoverRate": 28.77,
-        "prevStatus": "昨日1板涨停"
-      },
-      {
-        "code": "002553",
-        "name": "南方精工",
-        "industry": "-",
-        "changePercent": -9.99,
-        "turnoverRate": 18.54,
-        "prevStatus": "昨日1板涨停"
-      },
-      {
-        "code": "002583",
-        "name": "海能达",
-        "industry": "-",
-        "changePercent": -7.34,
-        "turnoverRate": 15.98,
-        "prevStatus": "昨日1板涨停"
-      }
-    ],
-    "prevLimitUpCount": 60,
+    "loserChain": [],
+    "loserIntersection": [],
+    "prevLimitUpCount": 41,
     "systemWarning": false,
     "north": [
       {
