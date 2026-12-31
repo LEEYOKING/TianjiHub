@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-31 18:06:35",
+    "generatedAt": "2026-12-31 21:31:24",
     "tradeDate": "20261231",
     "tradeDateSlash": "26/12/31",
     "nextTradeDate": "2027-01-04",
@@ -5591,7 +5591,7 @@
   "marketOverview": {
     "tradeDate": "20261231",
     "tradeDateSlash": "26/12/31",
-    "generatedAt": "2026-12-31 18:06",
+    "generatedAt": "2026-12-31 21:31",
     "marketTurnover": 13185.95,
     "turnoverDiff": 608.08,
     "marketTemperature": {
@@ -27314,7 +27314,7 @@
   },
   "surgery": {
     "meta": {
-      "generatedAt": "2026-12-31 15:56:53",
+      "generatedAt": "2026-12-31 18:11:43",
       "tradeDate": "20261231",
       "tradeDateSlash": "26/12/31"
     },
@@ -28475,7 +28475,36 @@
         "isLateSeal": true
       }
     ],
-    "bigLoser": [],
+    "bigLoser": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "industry": "-",
+        "changePercent": -8.28,
+        "turnoverRate": 28.04
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "industry": "-",
+        "changePercent": -9.98,
+        "turnoverRate": 31.78
+      },
+      {
+        "code": "002724",
+        "name": "海洋王",
+        "industry": "-",
+        "changePercent": -9.62,
+        "turnoverRate": 16.49
+      },
+      {
+        "code": "300044",
+        "name": "*ST赛为",
+        "industry": "-",
+        "changePercent": -21.05,
+        "turnoverRate": 25.19
+      }
+    ],
     "loserChain": [],
     "loserIntersection": [],
     "prevLimitUpCount": 41,
